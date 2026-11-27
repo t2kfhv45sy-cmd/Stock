@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Kicks&amp;Threads Stock</title>
+<title>Kicks&amp;Threads · Black Friday</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Kicks&amp;Threads · sneakers disponibili ora: modelli, taglie e condizioni. Prezzo e foto in DM su Instagram.">
-<meta property="og:title" content="Kicks&amp;Threads · Stock">
+<meta name="description" content="Kicks&amp;Threads · Black Friday 2026: le paia dei 4 drop e quelle fuori drop, con taglie e condizioni. Prezzo e foto in DM su Instagram.">
+<meta property="og:title" content="Kicks&amp;Threads · Black Friday">
 <meta property="og:description" content="Sneakers disponibili ora a Torino o con spedizione. Prezzo e foto in DM.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
 <meta property="og:image" content="https://t2kfhv45sy-cmd.github.io/Stock/img/logo.webp">
@@ -66,6 +66,7 @@ select.in{appearance:none;background-image:linear-gradient(45deg,transparent 50%
 @media (max-width:760px){.nav,#cols{display:none}.bar .in-w{font-size:11px;letter-spacing:.04em}.bar span,.bar b:nth-of-type(2){display:none}}
 
 main{display:grid;gap:28px;padding-block:28px 40px}
+.bf-h{background:var(--slab);color:var(--slab-ink);border-radius:var(--r-card);padding:clamp(20px,4vw,36px);display:grid;gap:8px}.bf-h .lbl,.bf-h .sub{color:var(--slab-mut)}.bf-h .h1{color:#fff}
 .page-h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
 .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .iv-sub{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px}
@@ -90,7 +91,7 @@ main{display:grid;gap:28px;padding-block:28px 40px}
 .tile{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:8px;min-width:0;position:relative}
 .tile .ph{aspect-ratio:1/1;max-width:100%;padding:10%;position:relative;transition:background-size .3s cubic-bezier(.16,1,.3,1)}
 .tile:hover .ph{background-size:108%}
-.tile .ph .pill{position:absolute;right:8px;top:8px}
+.tile .ph .tags{position:absolute;right:8px;top:8px;left:8px;display:flex;flex-direction:column;align-items:flex-end;gap:4px}.tile .ph .pill.nota{background:var(--slab);color:var(--slab-ink);white-space:normal;height:auto;min-height:22px;padding:3px 7px;text-align:right;line-height:1.3}
 .tile .qv{position:absolute;right:8px;bottom:8px;opacity:0;transition:opacity .15s}
 .tile:hover .qv,.tile:focus-visible .qv{opacity:1}
 @media (hover:none){.tile .qv{display:none}}
@@ -221,7 +222,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 </style>
 </head>
 <body>
-<div class="bar gut"><div class="in-w"><b>Meet a Torino e dintorni</b><span>·</span><b>Spedizione in tutta Italia</b><span>·</span><b>Prezzo e foto delle condizioni in DM</b></div></div>
+<div class="bar gut"><div class="in-w"><b>Black Friday · fino a lunedì 30 novembre</b><span>·</span><b>Meet a Torino o spedizione in tutta Italia</b><span>·</span><b>Prezzo BF e foto in DM</b></div></div>
 <header class="top gut"><div class="in-w">
   <a class="brand" href="#stock"><img src="img/logo.webp" alt="">Kicks&amp;Threads</a>
   <nav class="nav" aria-label="Sezioni"><a href="#stock">Stock</a><a href="#source">Source</a><a href="#trade">Trade</a><a href="#come">Come funziona</a></nav>
@@ -232,6 +233,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 
 <main class="gut"><div class="in-w" style="display:grid;gap:28px">
   <section id="stock" style="display:grid;gap:18px;scroll-margin-top:80px">
+    <div class="bf-h"><span class="lbl">Speciale</span><h1 class="h h1">Black Friday 2026</h1><p class="sub">Tutte le paia uscite nei 4 drop del canale, più quelle fuori drop. Prezzo Black Friday e foto delle condizioni in DM fino a lunedì 30.</p></div>
     <div class="page-h"><div><span class="lbl" id="upd">Stock</span></div>
       <div class="tools"><span class="tl"><span class="lbl">Condizione</span><div class="seg" role="group" aria-label="Condizione" id="cond"></div></span><span class="tl"><span class="lbl">Ordina</span><div class="seg" role="group" aria-label="Ordina" id="ord"></div></span></div></div>
     <nav class="iv-sub" aria-label="Linee" id="lines"></nav>
@@ -285,7 +287,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
   let fv = "", lddOpen = false, sq = "", stab = "all", L = [], Z = [], US = {}, line = "Tutte", size = "", cond = "all", ord = "line", cols = 4, M = [], cur = -1, pick = -1, back = null;
   const ver = d => encodeURIComponent(d || "");
   // foto: prima la propria (img/<slug>.webp), poi StockX; l'anteprima passa window.IMG
-  const photo = p => (window.IMG && window.IMG[p.slug]) || `img/${p.slug}.webp?v=${ver(window.VER)}`;
+  const photo = p => (window.IMG && window.IMG[p.slug]) || `img/${p.img || p.slug}.webp?v=${ver(window.VER)}`;
   const bg = p => `background-image:url('${photo(p)}')${p.foto ? `,url('${p.foto}')` : ""}`;
 
   // tema: segue il telefono finché il visitatore non sceglie; la scelta resta solo nel suo browser
@@ -309,13 +311,13 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     // pannello Filtra e ordina (telefono): stessi bottoni dei filtri, quindi stessi click
     // pannello Filtra e ordina (telefono, come Kith): ordine a riquadri, filtri in righe con dettaglio, «Applica»
     const CL = { all: "Tutte", ds: "Nuove", used: "Usate" }, CH = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>';
-    const O = { l: ["Linea", lines.map(l => [l, l]), "l", line], z: ["Taglia", [["", "Tutte"], ...Z.filter(z => avail.has(z)).map(z => [z, "EU " + z + (US[z] ? " · US " + US[z] : "")])], "z", size], c: ["Condizione", Object.entries(CL), "c", cond] };
+    const O = { l: ["Drop", lines.map(l => [l, l]), "l", line], z: ["Taglia", [["", "Tutte"], ...Z.filter(z => avail.has(z)).map(z => [z, "EU " + z + (US[z] ? " · US " + US[z] : "")])], "z", size], c: ["Condizione", Object.entries(CL), "c", cond] };
     const fr = k => `<button class="fr" data-fv="${k}"><span>${O[k][0]}</span><span class="fv">${esc(k === "z" ? (size ? "EU " + size : "Tutte") : k === "c" ? CL[cond] : line)}</span>${CH}</button>`;
     $("fb").innerHTML = fv ? `<button class="fback" data-fv=""><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>${O[fv][0]}</button><div class="mlist">${O[fv][1].map(([x, l]) => `<button class="mrow" data-${O[fv][2]}="${esc(x)}" data-fback aria-pressed="${x === O[fv][3]}"><span>${esc(l)}</span>${x === O[fv][3] ? "✓" : ""}</button>`).join("")}</div>`
       : `<section><span class="lbl">Ordina</span><div class="sortg">${[["line", "Linea"], ["name", "A–Z"], ["name_desc", "Z–A"]].map(([x, l]) => `<button data-o="${x}" aria-pressed="${x === ord}">${l}</button>`).join("")}</div></section>
         <section><div class="fh"><span class="lbl">Filtra</span><button class="link2" data-reset>Azzera tutto</button></div><div class="fl">${fr("z")}${fr("c")}</div></section>`;
-    $("ldd").innerHTML = `${esc(line === "Tutte" ? "Tutte le linee" : line)} ${lddOpen ? "▴" : "▾"}`;
-    $("lddl").hidden = !lddOpen; $("ldd").setAttribute("aria-expanded", lddOpen); $("lddl").innerHTML = lines.map(l => `<button data-l="${esc(l)}" data-lddc aria-pressed="${l === line}">${esc(l === "Tutte" ? "Tutte le linee" : l)}</button>`).join("");
+    $("ldd").innerHTML = `${esc(line === "Tutte" ? "Tutti i drop" : line)} ${lddOpen ? "▴" : "▾"}`;
+    $("lddl").hidden = !lddOpen; $("ldd").setAttribute("aria-expanded", lddOpen); $("lddl").innerHTML = lines.map(l => `<button data-l="${esc(l)}" data-lddc aria-pressed="${l === line}">${esc(l === "Tutte" ? "Tutti i drop" : l)}</button>`).join("");
     $("fgo").textContent = `Mostra ${M.length} ${M.length === 1 ? "modello" : "modelli"}`; // i filtri valgono subito: il bottone dice cosa vedrai
     if (!$("ms").hidden) search();
     seg("cond", [["all", "Tutte"], ["ds", "Nuove"], ["used", "Usate"]], cond, "c");
@@ -324,7 +326,8 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     $("cnt").textContent = `${M.length} ${M.length === 1 ? "modello" : "modelli"} · ${n} ${n === 1 ? "taglia" : "taglie"}${size ? " · EU " + size : ""}`;
     $("grid").style.setProperty("--cols", cols);
     $("grid").innerHTML = M.map((p, i) => { const tz = p.taglie.map(t => t.eu), cs = [...new Set(p.taglie.map(t => t.cond))].join(", ");
-      const tag = p.taglie.every(t => t.arrivo) ? '<span class="pill acc">In arrivo</span>' : p.lotto === 1 ? '<span class="pill acc">Ultimo paio</span>' : "";
+      const tag0 = p.taglie.every(t => t.arrivo) ? '<span class="pill acc">In arrivo</span>' : p.lotto === 1 ? '<span class="pill acc">Ultimo paio</span>' : p.drop && line === "Tutte" ? `<span class="pill${p.drop.startsWith("Drop") ? " acc" : ""}">${esc(p.drop)}</span>` : "";
+      const tag = tag0 || p.nota ? `<span class="tags">${tag0}${p.nota ? `<span class="pill nota">${esc(p.nota)}</span>` : ""}</span>` : ""; // nota: es. «Colorazioni disponibili in DM» sotto il drop
       return `<button class="tile" data-i="${i}" aria-label="Vista rapida: ${esc(p.nome)}"><span class="ph" style="${bg(p)}">${tag}<span class="btn sm sec qv" aria-hidden="true">Vista rapida</span></span>
         <span class="ft"><b>${esc(p.nome)}</b><span class="lbl">EU ${tz.map(z => z === size ? `<b>${esc(z)}</b>` : esc(z)).join(", ")} · ${esc(cs)}</span></span></button>`; }).join("")
       || `<div class="none"><b>La EU ${esc(size)} adesso non c'è${line !== "Tutte" ? " in " + esc(line) : ""}.</b><p class="sub" style="margin:0">Disponibile su richiesta con il Source service, indicando modello e taglia.</p><a class="btn" data-dm="miss" href="${IG}" target="_blank" rel="noopener">Richiesta su Instagram</a></div>`;
@@ -421,10 +424,10 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 
   function start(data) {
     window.VER = data.aggiornato;
-    L = (data.paia || []).filter(p => p.taglie && p.taglie.length).map(p => ({ ...p, line: lineOf(p.nome) }));
+    L = (data.paia || []).filter(p => p.taglie && p.taglie.length).map(p => ({ ...p, line: p.drop || lineOf(p.nome) })); // Black Friday: i drop al posto delle linee
     Z = [...new Set(L.flatMap(p => p.taglie.map(t => t.eu)))].sort((a, b) => a - b);
     L.forEach(p => p.taglie.forEach(t => { if (t.us) US[t.eu] = t.us; }));
-    if (data.aggiornato) $("upd").textContent = "Kicks&Threads · Torino · stock aggiornato il " + new Date(data.aggiornato).toLocaleDateString("it-IT", { day: "numeric", month: "long" });
+    if (data.aggiornato) $("upd").textContent = "Kicks&Threads · Torino · aggiornato il " + new Date(data.aggiornato).toLocaleDateString("it-IT", { day: "numeric", month: "long" });
     draw();
     const h = location.hash.match(/^#p-(.+)$/); if (h) { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} const i = M.findIndex(p => p.slug === h[1]); if (i >= 0) qv(i); }
   }

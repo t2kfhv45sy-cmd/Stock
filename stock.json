@@ -1,263 +1,1064 @@
 {
- "aggiornato": "2026-11-20T16:05:00+01:00",
+ "aggiornato": "2026-11-27T22:30:00+01:00",
  "paia": [
   {
-   "nome": "Jordan 1 High OG Union LA Black Toe",
-   "slug": "jordan-1-high-union-la-black-toe",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "us": "9",
-     "cond": "9.5/10"
-    }
-   ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-High-Union-Los-Angeles-Black-Toe-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 1 High OG VAA Alaska",
-   "slug": "jordan-1-high-vaa-alaska",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "us": "9",
-     "cond": "DS"
-    },
-    {
-     "eu": "44",
-     "us": "10",
-     "cond": "DS"
-    },
-    {
-     "eu": "45",
-     "us": "11",
-     "cond": "DS"
-    }
-   ],
-   "lotto": 4,
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-High-Off-White-Alaska-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 1 Low OG Nigel Sylvester Nitro",
-   "slug": "jordan-1-low-nigel-sylvester-nitro",
+   "nome": "Jordan 1 High OG Chicago Lost & Found",
+   "slug": "jordan-1-high-og-chicago-lost-found-drop-1",
+   "drop": "Drop 1",
    "taglie": [
     {
      "eu": "43",
-     "us": "9.5",
      "cond": "DS",
-     "arrivo": true
+     "us": "9.5"
     }
    ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-Nigel-Sylvester-Nitro-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Canary Yellow",
-   "slug": "jordan-1-low-travis-scott-canary-yellow",
-   "taglie": [
-    {
-     "eu": "40.5",
-     "us": "7.5",
-     "cond": "VNDS"
-    }
-   ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-SP-Travis-Scott-Canary-Womens-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Fragment",
-   "slug": "jordan-1-low-travis-scott-fragment",
-   "taglie": [
-    {
-     "eu": "44",
-     "us": "10",
-     "cond": "9.5/10"
-    }
-   ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Low-fragment-design-x-Travis-Scott-Product.jpg?w=800&fm=jpg"
+   "img": "bf/chicago"
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Mocha",
-   "slug": "jordan-1-low-travis-scott-mocha",
+   "slug": "jordan-1-low-og-travis-scott-mocha-drop-1",
+   "drop": "Drop 1",
    "taglie": [
     {
      "eu": "42.5",
-     "us": "9",
-     "cond": "DS"
+     "cond": "DS",
+     "us": "9"
     }
    ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-Travis-Scott-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Phantom",
-   "slug": "jordan-1-low-travis-scott-phantom",
-   "taglie": [
-    {
-     "eu": "43",
-     "us": "9.5",
-     "cond": "VNDS"
-    }
-   ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-SP-Travis-Scott-Black-Phantom-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Reverse Mocha",
-   "slug": "jordan-1-low-travis-scott-reverse-mocha",
-   "taglie": [
-    {
-     "eu": "41",
-     "us": "8",
-     "cond": "9.5/10"
-    }
-   ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-SP-Travis-Scott-Reverse-Mocha_V2-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Shy Pink",
-   "slug": "jordan-1-low-travis-scott-shy-pink",
-   "taglie": [
-    {
-     "eu": "42",
-     "us": "8.5",
-     "cond": "DS"
-    },
-    {
-     "eu": "43",
-     "us": "9.5",
-     "cond": "DS"
-    },
-    {
-     "eu": "44",
-     "us": "10",
-     "cond": "DS"
-    },
-    {
-     "eu": "46",
-     "us": "12",
-     "cond": "DS"
-    }
-   ],
-   "lotto": 5,
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-SP-Travis-Scott-Shy-Pink-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Tropical Pink",
-   "slug": "jordan-1-low-travis-scott-tropical-pink",
-   "taglie": [
-    {
-     "eu": "42",
-     "us": "8.5",
-     "cond": "DS"
-    },
-    {
-     "eu": "42.5",
-     "us": "9",
-     "cond": "DS"
-    },
-    {
-     "eu": "44",
-     "us": "10",
-     "cond": "DS"
-    },
-    {
-     "eu": "44.5",
-     "us": "10.5",
-     "cond": "DS"
-    },
-    {
-     "eu": "45",
-     "us": "11",
-     "cond": "DS"
-    },
-    {
-     "eu": "45.5",
-     "us": "11.5",
-     "cond": "DS"
-    },
-    {
-     "eu": "46",
-     "us": "12",
-     "cond": "DS"
-    }
-   ],
-   "lotto": 12,
-   "foto": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-SP-Travis-Scott-Sail-Tropical-Pink-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 4 SB Pine Green",
-   "slug": "jordan-4-sb-pine-green",
-   "taglie": [
-    {
-     "eu": "44",
-     "us": "10",
-     "cond": "DS"
-    }
-   ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-4-Retro-SB-Pine-Green-Product.jpg?w=800&fm=jpg"
-  },
-  {
-   "nome": "Jordan 4 x Off-White Sail",
-   "slug": "jordan-4-x-off-white-sail",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "us": "9",
-     "cond": "DS"
-    }
-   ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-4-Retro-Off-White-Sail-W-Product.jpg?w=800&fm=jpg"
+   "img": "bf/mocha-low"
   },
   {
    "nome": "Jumpman Jack Travis Scott Sail",
-   "slug": "jumpman-jack-travis-scott-sail",
+   "slug": "jumpman-jack-travis-scott-sail-drop-1",
+   "drop": "Drop 1",
    "taglie": [
     {
      "eu": "42",
-     "us": "8.5",
-     "cond": "9.5/10"
+     "cond": "9.5/10",
+     "us": "8.5"
     }
    ],
-   "foto": "https://images.stockx.com/images/Air-Jordan-Cut-The-Check-TR-Travis-Scott-Sail-Product.jpg?w=800&fm=jpg"
+   "img": "bf/jj-sail"
   },
   {
    "nome": "Nike Air Force 1 Travis Scott Cactus Jack",
-   "slug": "nike-air-force-1-travis-scott-cactus-jack",
+   "slug": "nike-air-force-1-travis-scott-cactus-jack-drop-1",
+   "drop": "Drop 1",
    "taglie": [
-    {
-     "eu": "45",
-     "us": "11",
-     "cond": "DS",
-     "arrivo": true
-    },
     {
      "eu": "45.5",
-     "us": "11.5",
-     "cond": "PADS"
+     "cond": "PADS",
+     "us": "11.5"
     }
    ],
-   "foto": "https://images.stockx.com/images/Nike-Air-Force-1-Low-Travis-Scott-Cactus-Jack-Product.jpg?w=800&fm=jpg",
-   "lotto": 2
-  },
-  {
-   "nome": "Nike Dunk SB Strangelove",
-   "slug": "nike-dunk-sb-strangelove",
-   "taglie": [
-    {
-     "eu": "43",
-     "us": "9.5",
-     "cond": "DS"
-    }
-   ],
-   "foto": "https://images.stockx.com/images/Nike-SB-Dunk-Low-StrangeLove-Skateboards-Product.jpg?w=800&fm=jpg"
+   "img": "bf/cactus"
   },
   {
    "nome": "Nike SB Dunk Low Supreme 94 Black",
-   "slug": "nike-sb-dunk-low-supreme-94-black",
+   "slug": "nike-sb-dunk-low-supreme-94-black-drop-1",
+   "drop": "Drop 1",
    "taglie": [
     {
      "eu": "43",
-     "us": "9.5",
-     "cond": "9.5/10"
+     "cond": "9.5/10",
+     "us": "9.5"
     }
    ],
-   "foto": "https://images.stockx.com/images/Nike-SB-Dunk-Low-Supreme-94-Black-Product.jpg?w=800&fm=jpg"
+   "img": "bf/sup-black"
+  },
+  {
+   "nome": "Nike SB Dunk Low Supreme 94 Purple",
+   "slug": "nike-sb-dunk-low-supreme-94-purple-drop-1",
+   "drop": "Drop 1",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/sup-purple"
+  },
+  {
+   "nome": "Nike SB Dunk Low Travis Scott",
+   "slug": "nike-sb-dunk-low-travis-scott-drop-1",
+   "drop": "Drop 1",
+   "taglie": [
+    {
+     "eu": "45.5",
+     "cond": "DS",
+     "us": "11.5"
+    }
+   ],
+   "img": "bf/sb-travis"
+  },
+  {
+   "nome": "Nike SB Dunk Low Verdy",
+   "slug": "nike-sb-dunk-low-verdy-drop-1",
+   "drop": "Drop 1",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/verdy"
+  },
+  {
+   "nome": "Jordan 1 High OG Chicago Lost & Found",
+   "slug": "jordan-1-high-og-chicago-lost-found-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/chicago"
+  },
+  {
+   "nome": "Jordan 1 High OG VAA Alaska",
+   "slug": "jordan-1-high-og-vaa-alaska-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    },
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/alaska"
+  },
+  {
+   "nome": "Jordan 1 High OG Union LA x Fragment Varsity Red",
+   "slug": "jordan-1-high-og-union-la-x-fragment-varsity-red-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "DS",
+     "us": "8"
+    },
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    },
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    },
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    },
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5"
+    }
+   ],
+   "img": "bf/varsity"
+  },
+  {
+   "nome": "Jordan 3 J Balvin Medellín",
+   "slug": "jordan-3-j-balvin-medell-n-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "VNDS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/medellin"
+  },
+  {
+   "nome": "Jordan 3 Seoul 2.0",
+   "slug": "jordan-3-seoul-2-0-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "DS",
+     "us": "8"
+    },
+    {
+     "eu": "42",
+     "cond": "DS",
+     "us": "8.5"
+    },
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    },
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5"
+    },
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11"
+    }
+   ],
+   "img": "bf/seoul"
+  },
+  {
+   "nome": "Jordan 3 White Cement Reimagined",
+   "slug": "jordan-3-white-cement-reimagined-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "DS",
+     "us": "8.5"
+    }
+   ],
+   "img": "bf/wcr"
+  },
+  {
+   "nome": "Nike Air Max 1 Patta Waves Black",
+   "slug": "nike-air-max-1-patta-waves-black-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "VNDS",
+     "us": "9"
+    }
+   ],
+   "img": "bf/patta-black"
+  },
+  {
+   "nome": "Nike Air Max 1/97 Sean Wotherspoon",
+   "slug": "nike-air-max-1-97-sean-wotherspoon-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "PADS",
+     "us": "8.5"
+    }
+   ],
+   "img": "bf/sw"
+  },
+  {
+   "nome": "Nike SB Dunk Low Orange Lobster",
+   "slug": "nike-sb-dunk-low-orange-lobster-drop-2",
+   "drop": "Drop 2",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "9.5/10",
+     "us": "9.5"
+    },
+    {
+     "eu": "45",
+     "cond": "VNDS",
+     "us": "11"
+    }
+   ],
+   "img": "bf/lobster"
+  },
+  {
+   "nome": "Jordan 1 Low OG Nigel Sylvester Nitro",
+   "slug": "jordan-1-low-og-nigel-sylvester-nitro-drop-3",
+   "drop": "Drop 3",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5",
+     "arrivo": true
+    }
+   ],
+   "img": "bf/nitro"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Reverse Mocha",
+   "slug": "jordan-1-low-og-travis-scott-reverse-mocha-drop-3",
+   "drop": "Drop 3",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "9.5/10",
+     "us": "8"
+    }
+   ],
+   "img": "bf/revmocha"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Shy Pink",
+   "slug": "jordan-1-low-og-travis-scott-shy-pink-drop-3",
+   "drop": "Drop 3",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "DS",
+     "us": "8.5"
+    },
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    },
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    },
+    {
+     "eu": "46",
+     "cond": "DS",
+     "us": "12"
+    }
+   ],
+   "img": "bf/shy"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Tropical Pink",
+   "slug": "jordan-1-low-og-travis-scott-tropical-pink-drop-3",
+   "drop": "Drop 3",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "DS",
+     "us": "8.5"
+    },
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    },
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    },
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5"
+    },
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11"
+    },
+    {
+     "eu": "45.5",
+     "cond": "DS",
+     "us": "11.5"
+    },
+    {
+     "eu": "46",
+     "cond": "DS",
+     "us": "12"
+    }
+   ],
+   "img": "bf/tropical"
+  },
+  {
+   "nome": "Jordan 3 Fragment",
+   "slug": "jordan-3-fragment-drop-3",
+   "drop": "Drop 3",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "VNDS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/j3frag"
+  },
+  {
+   "nome": "Jordan 3 J Balvin Medellín",
+   "slug": "jordan-3-j-balvin-medell-n-drop-3",
+   "drop": "Drop 3",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "DS",
+     "us": "8"
+    }
+   ],
+   "img": "bf/medellin"
+  },
+  {
+   "nome": "Jumpman Jack Travis Scott Green Spark",
+   "slug": "jumpman-jack-travis-scott-green-spark-drop-3",
+   "drop": "Drop 3",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "DS",
+     "us": "8.5"
+    },
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    },
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11"
+    },
+    {
+     "eu": "45.5",
+     "cond": "DS",
+     "us": "11.5"
+    }
+   ],
+   "img": "bf/greenspark"
+  },
+  {
+   "nome": "Nike Air Force 1 Travis Scott Cactus Jack",
+   "slug": "nike-air-force-1-travis-scott-cactus-jack-drop-3",
+   "drop": "Drop 3",
+   "taglie": [
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11",
+     "arrivo": true
+    }
+   ],
+   "img": "bf/cactus"
+  },
+  {
+   "nome": "Jordan 1 High OG Travis Scott Mocha",
+   "slug": "jordan-1-high-og-travis-scott-mocha-drop-4",
+   "drop": "Drop 4",
+   "taglie": [
+    {
+     "eu": "45.5",
+     "cond": "9+/10",
+     "us": "11.5"
+    }
+   ],
+   "img": "bf/high-mocha"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Canary Yellow",
+   "slug": "jordan-1-low-og-travis-scott-canary-yellow-drop-4",
+   "drop": "Drop 4",
+   "taglie": [
+    {
+     "eu": "40.5",
+     "cond": "VNDS",
+     "us": "7.5"
+    }
+   ],
+   "img": "bf/canary"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Medium Olive",
+   "slug": "jordan-1-low-og-travis-scott-medium-olive-drop-4",
+   "drop": "Drop 4",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "9.5/10",
+     "us": "9.5"
+    },
+    {
+     "eu": "44",
+     "cond": "9.5/10",
+     "us": "10"
+    }
+   ],
+   "img": "bf/olive"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Phantom",
+   "slug": "jordan-1-low-og-travis-scott-phantom-drop-4",
+   "drop": "Drop 4",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "VNDS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/phantom"
+  },
+  {
+   "nome": "Jordan 3 J Balvin Rio",
+   "slug": "jordan-3-j-balvin-rio-drop-4",
+   "drop": "Drop 4",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/rio"
+  },
+  {
+   "nome": "Jordan 4 UNC",
+   "slug": "jordan-4-unc-drop-4",
+   "drop": "Drop 4",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "9.5/10",
+     "us": "10"
+    }
+   ],
+   "img": "bf/unc"
+  },
+  {
+   "nome": "Jumpman Jack Travis Scott Chase B",
+   "slug": "jumpman-jack-travis-scott-chase-b-drop-4",
+   "drop": "Drop 4",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    },
+    {
+     "eu": "45.5",
+     "cond": "DS",
+     "us": "11.5"
+    }
+   ],
+   "img": "bf/chaseb"
+  },
+  {
+   "nome": "Jumpman Jack Travis Scott Sail",
+   "slug": "jumpman-jack-travis-scott-sail-drop-4",
+   "drop": "Drop 4",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "VNDS",
+     "us": "8"
+    }
+   ],
+   "img": "bf/jj-sail"
+  },
+  {
+   "nome": "Jordan 1 High OG Chicago Lost & Found",
+   "slug": "jordan-1-high-og-chicago-lost-found-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "45",
+     "cond": "9.5/10",
+     "us": "11"
+    }
+   ],
+   "img": "bf/chicago"
+  },
+  {
+   "nome": "Jordan 1 High OG Travis Scott Mocha",
+   "slug": "jordan-1-high-og-travis-scott-mocha-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "VNDS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/high-mocha"
+  },
+  {
+   "nome": "Jordan 1 High OG Union LA Black Toe",
+   "slug": "jordan-1-high-og-union-la-black-toe-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "9.5/10",
+     "us": "9"
+    }
+   ],
+   "img": "bf/blacktoe"
+  },
+  {
+   "nome": "Jordan 1 High OG Union LA x Fragment Sport Royale",
+   "slug": "jordan-1-high-og-union-la-x-fragment-sport-royale-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    },
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/sportroyale"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Fragment",
+   "slug": "jordan-1-low-og-travis-scott-fragment-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "9.5/10",
+     "us": "8.5"
+    }
+   ],
+   "img": "bf/fraglow"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Fragment 2.0",
+   "slug": "jordan-1-low-og-travis-scott-fragment-2-0-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44.5",
+     "cond": "9.5/10",
+     "us": "10.5"
+    }
+   ],
+   "img": "bf/frag2"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Medium Olive",
+   "slug": "jordan-1-low-og-travis-scott-medium-olive-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5"
+    }
+   ],
+   "img": "bf/olive"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Phantom",
+   "slug": "jordan-1-low-og-travis-scott-phantom-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "9.5/10",
+     "us": "8"
+    },
+    {
+     "eu": "42.5",
+     "cond": "9/10",
+     "us": "9"
+    },
+    {
+     "eu": "44",
+     "cond": "PADS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/phantom"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Reverse Mocha",
+   "slug": "jordan-1-low-og-travis-scott-reverse-mocha-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "VNDS",
+     "us": "8"
+    }
+   ],
+   "img": "bf/revmocha"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Velvet Brown",
+   "slug": "jordan-1-low-og-travis-scott-velvet-brown-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "VNDS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/velvet"
+  },
+  {
+   "nome": "Jordan 3 A Ma Maniere",
+   "slug": "jordan-3-a-ma-maniere-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "VNDS",
+     "us": "9"
+    }
+   ],
+   "img": "bf/amm"
+  },
+  {
+   "nome": "Jordan 3 J Balvin Medellín",
+   "slug": "jordan-3-j-balvin-medell-n-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11",
+     "arrivo": true
+    }
+   ],
+   "img": "bf/medellin"
+  },
+  {
+   "nome": "Jordan 4 Fire Red",
+   "slug": "jordan-4-fire-red-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "9.5/10",
+     "us": "8.5"
+    },
+    {
+     "eu": "45",
+     "cond": "VNDS",
+     "us": "11"
+    },
+    {
+     "eu": "46",
+     "cond": "9.5/10",
+     "us": "12"
+    }
+   ],
+   "img": "bf/firered"
+  },
+  {
+   "nome": "Jordan 4 SB Pine Green",
+   "slug": "jordan-4-sb-pine-green-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/pine"
+  },
+  {
+   "nome": "Jordan 4 x Off-White Sail",
+   "slug": "jordan-4-x-off-white-sail-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    }
+   ],
+   "img": "bf/owsail"
+  },
+  {
+   "nome": "Nike SB Dunk Low Big Money Savings",
+   "slug": "nike-sb-dunk-low-big-money-savings-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "45",
+     "cond": "VNDS",
+     "us": "11"
+    }
+   ],
+   "img": "bf/bms"
+  },
+  {
+   "nome": "Nike SB Dunk Low Futura Laboratories",
+   "slug": "nike-sb-dunk-low-futura-laboratories-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/futura"
+  },
+  {
+   "nome": "Nike SB Dunk Low Grateful Dead Yellow",
+   "slug": "nike-sb-dunk-low-grateful-dead-yellow-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    },
+    {
+     "eu": "44",
+     "cond": "9.5/10",
+     "us": "10"
+    }
+   ],
+   "img": "bf/gd"
+  },
+  {
+   "nome": "Nike SB Dunk Low Mummy",
+   "slug": "nike-sb-dunk-low-mummy-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/mummy"
+  },
+  {
+   "nome": "Nike SB Dunk Low Orange Lobster",
+   "slug": "nike-sb-dunk-low-orange-lobster-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    }
+   ],
+   "img": "bf/lobster"
+  },
+  {
+   "nome": "Nike SB Dunk Low Parra Abstract",
+   "slug": "nike-sb-dunk-low-parra-abstract-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "9.5/10",
+     "us": "9.5"
+    },
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5"
+    }
+   ],
+   "img": "bf/parra"
+  },
+  {
+   "nome": "Nike SB Dunk Low Powerpuff Green",
+   "slug": "nike-sb-dunk-low-powerpuff-green-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "45",
+     "cond": "9.5/10",
+     "us": "11"
+    }
+   ],
+   "img": "bf/powerpuff"
+  },
+  {
+   "nome": "Nike SB Dunk Low Strangelove",
+   "slug": "nike-sb-dunk-low-strangelove-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    },
+    {
+     "eu": "45",
+     "cond": "VNDS",
+     "us": "11"
+    }
+   ],
+   "img": "bf/strangelove"
+  },
+  {
+   "nome": "Nike SB Dunk Low Tightbooth",
+   "slug": "nike-sb-dunk-low-tightbooth-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "45.5",
+     "cond": "VNDS",
+     "us": "11.5"
+    }
+   ],
+   "img": "bf/tightbooth"
+  },
+  {
+   "nome": "Nike SB Dunk Low What The Paul",
+   "slug": "nike-sb-dunk-low-what-the-paul-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5"
+    }
+   ],
+   "img": "bf/wtp"
+  },
+  {
+   "nome": "Nike SB Dunk Low Yuto Horigome Wolf Grey",
+   "slug": "nike-sb-dunk-low-yuto-horigome-wolf-grey-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "PADS",
+     "us": "10"
+    },
+    {
+     "eu": "44.5",
+     "cond": "9+/10",
+     "us": "10.5"
+    }
+   ],
+   "img": "bf/yuto"
+  },
+  {
+   "nome": "Nike Air Max 1 OG Big Bubble University Red",
+   "slug": "nike-air-max-1-og-big-bubble-university-red-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    }
+   ],
+   "img": "bf/bigbubble"
+  },
+  {
+   "nome": "Nike Air Max 1 Patta Waves Aqua",
+   "slug": "nike-air-max-1-patta-waves-aqua-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "9+/10",
+     "us": "8"
+    }
+   ],
+   "img": "bf/aqua"
+  },
+  {
+   "nome": "Nike Air Max 1 Patta White Crimson",
+   "slug": "nike-air-max-1-patta-white-crimson-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5"
+    }
+   ],
+   "img": "bf/crimson"
+  },
+  {
+   "nome": "Nike Air Max 1 Travis Scott Saturn Gold",
+   "slug": "nike-air-max-1-travis-scott-saturn-gold-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    }
+   ],
+   "img": "bf/saturn"
+  },
+  {
+   "nome": "Jumpman Jack Travis Scott Sail",
+   "slug": "jumpman-jack-travis-scott-sail-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11"
+    }
+   ],
+   "img": "bf/jj-sail"
+  },
+  {
+   "nome": "Golden Goose Ballstar",
+   "slug": "golden-goose-ballstar-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "36",
+     "cond": "DS"
+    },
+    {
+     "eu": "39",
+     "cond": "DS"
+    },
+    {
+     "eu": "43",
+     "cond": "DS"
+    }
+   ],
+   "img": "bf/gg-ballstar",
+   "nota": "Colorazioni disponibili in DM"
+  },
+  {
+   "nome": "Golden Goose Stardan",
+   "slug": "golden-goose-stardan-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "39",
+     "cond": "DS"
+    }
+   ],
+   "img": "bf/gg-stardan",
+   "nota": "Colorazioni disponibili in DM"
+  },
+  {
+   "nome": "Golden Goose Superstar",
+   "slug": "golden-goose-superstar-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "37",
+     "cond": "DS"
+    },
+    {
+     "eu": "38",
+     "cond": "DS"
+    },
+    {
+     "eu": "39",
+     "cond": "DS"
+    },
+    {
+     "eu": "45",
+     "cond": "DS"
+    }
+   ],
+   "img": "bf/gg-superstar",
+   "nota": "Colorazioni disponibili in DM"
   }
  ]
 }
