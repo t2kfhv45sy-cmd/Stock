@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27T22:36:00+01:00",
+ "aggiornato": "2026-11-27T22:59:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -214,19 +214,6 @@
     }
    ],
    "img": "bf/seoul"
-  },
-  {
-   "nome": "Jordan 3 White Cement Reimagined",
-   "slug": "jordan-3-white-cement-reimagined-drop-2",
-   "drop": "Drop 2",
-   "taglie": [
-    {
-     "eu": "42",
-     "cond": "DS",
-     "us": "8.5"
-    }
-   ],
-   "img": "bf/wcr"
   },
   {
    "nome": "Nike Air Max 1 Patta Waves Black",
