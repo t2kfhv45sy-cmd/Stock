@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T20:14:00+01:00",
+ "aggiornato": "2026-11-28T22:12:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -749,19 +749,6 @@
     }
    ],
    "img": "bf/bms"
-  },
-  {
-   "nome": "Nike SB Dunk Low Futura Laboratories",
-   "slug": "nike-sb-dunk-low-futura-laboratories-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "44",
-     "cond": "DS",
-     "us": "10"
-    }
-   ],
-   "img": "bf/futura"
   },
   {
    "nome": "Nike SB Dunk Low Grateful Dead Yellow",
