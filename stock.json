@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T19:50:00+01:00",
+ "aggiornato": "2026-11-28T20:14:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -419,19 +419,6 @@
     }
    ],
    "img": "bf/cactus"
-  },
-  {
-   "nome": "Jordan 1 High OG Travis Scott Mocha",
-   "slug": "jordan-1-high-og-travis-scott-mocha-drop-4",
-   "drop": "Drop 4",
-   "taglie": [
-    {
-     "eu": "45.5",
-     "cond": "9+/10",
-     "us": "11.5"
-    }
-   ],
-   "img": "bf/high-mocha"
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Canary Yellow",
