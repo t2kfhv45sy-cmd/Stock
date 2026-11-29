@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T22:12:00+01:00",
+ "aggiornato": "2026-11-29T01:25:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -517,19 +517,6 @@
    "img": "bf/jj-sail"
   },
   {
-   "nome": "Jordan 1 High OG Chicago Lost & Found",
-   "slug": "jordan-1-high-og-chicago-lost-found-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "45",
-     "cond": "9.5/10",
-     "us": "11"
-    }
-   ],
-   "img": "bf/chicago"
-  },
-  {
    "nome": "Jordan 1 High OG Travis Scott Mocha",
    "slug": "jordan-1-high-og-travis-scott-mocha-fuori-drop",
    "drop": "Fuori drop",
@@ -725,19 +712,6 @@
    "img": "bf/pine"
   },
   {
-   "nome": "Jordan 4 x Off-White Sail",
-   "slug": "jordan-4-x-off-white-sail-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "DS",
-     "us": "9"
-    }
-   ],
-   "img": "bf/owsail"
-  },
-  {
    "nome": "Nike SB Dunk Low Big Money Savings",
    "slug": "nike-sb-dunk-low-big-money-savings-fuori-drop",
    "drop": "Fuori drop",
@@ -886,6 +860,19 @@
     }
    ],
    "img": "bf/yuto"
+  },
+  {
+   "nome": "Nike SB Dunk Low Travis Scott",
+   "slug": "nike-sb-dunk-low-travis-scott-fuori-drop",
+   "drop": "Fuori drop",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/sb-travis"
   },
   {
    "nome": "Nike Air Max 1 OG Big Bubble University Red",
