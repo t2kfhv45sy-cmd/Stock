@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T01:25:00+01:00",
+ "aggiornato": "2026-11-29T11:25:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -585,19 +585,6 @@
     }
    ],
    "img": "bf/frag2"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Medium Olive",
-   "slug": "jordan-1-low-og-travis-scott-medium-olive-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "44.5",
-     "cond": "DS",
-     "us": "10.5"
-    }
-   ],
-   "img": "bf/olive"
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Phantom",
