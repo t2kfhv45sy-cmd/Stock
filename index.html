@@ -233,7 +233,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 
 <main class="gut"><div class="in-w" style="display:grid;gap:28px">
   <section id="stock" style="display:grid;gap:18px;scroll-margin-top:80px">
-    <div class="bf-h"><span class="lbl">Speciale</span><h1 class="h h1">Black Friday 2026</h1><p class="sub">Tutte le paia uscite nei 4 drop del canale, più quelle fuori drop. Prezzo Black Friday e foto delle condizioni in DM fino a lunedì 30.</p></div>
+    <div class="bf-h"><span class="lbl">Speciale</span><h1 class="h h1">Black Friday 2026</h1><p class="sub">Tutte le paia uscite nei 4 drop del canale e nello Special drop, più quelle fuori drop. Prezzo Black Friday e foto delle condizioni in DM fino a lunedì 30.</p></div>
     <div class="page-h"><div><span class="lbl" id="upd">Stock</span></div>
       <div class="tools"><span class="tl"><span class="lbl">Condizione</span><div class="seg" role="group" aria-label="Condizione" id="cond"></div></span><span class="tl"><span class="lbl">Ordina</span><div class="seg" role="group" aria-label="Ordina" id="ord"></div></span></div></div>
     <nav class="iv-sub" aria-label="Linee" id="lines"></nav>
@@ -298,10 +298,11 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
   const seg = (id, list, v, key) => { $(id).innerHTML = list.map(([x, l]) => `<button data-${key}="${x}" aria-pressed="${String(x) === String(v)}">${l}</button>`).join(""); };
 
   function draw() {
-    const lines = ["Tutte", ...new Set(L.map(p => p.line))].sort((a, b) => a === "Tutte" ? -1 : b === "Tutte" ? 1 : a.localeCompare(b));
+    const lk = l => l === "Fuori drop" ? "zzz" : l; // Fuori drop sempre in fondo, dopo lo Special drop
+    const lines = ["Tutte", ...new Set(L.map(p => p.line))].sort((a, b) => a === "Tutte" ? -1 : b === "Tutte" ? 1 : lk(a).localeCompare(lk(b)));
     const base = L.filter(p => line === "Tutte" || p.line === line).map(p => ({ ...p, taglie: p.taglie.filter(t => cond === "all" || (cond === "used") === used(t.cond)) })).filter(p => p.taglie.length);
     M = base.filter(p => !size || p.taglie.some(t => t.eu === size));
-    M.sort(ord === "name" ? (a, b) => a.nome.localeCompare(b.nome) : ord === "name_desc" ? (a, b) => b.nome.localeCompare(a.nome) : ord === "sizes" ? (a, b) => b.taglie.length - a.taglie.length : (a, b) => a.line.localeCompare(b.line) || a.nome.localeCompare(b.nome));
+    M.sort(ord === "name" ? (a, b) => a.nome.localeCompare(b.nome) : ord === "name_desc" ? (a, b) => b.nome.localeCompare(a.nome) : ord === "sizes" ? (a, b) => b.taglie.length - a.taglie.length : (a, b) => lk(a.line).localeCompare(lk(b.line)) || a.nome.localeCompare(b.nome));
     const avail = new Set(base.flatMap(p => p.taglie.map(t => t.eu)));
     $("lines").innerHTML = lines.map(l => `<button data-l="${esc(l)}" aria-pressed="${l === line}">${esc(l)}<sup>${l === "Tutte" ? L.length : L.filter(p => p.line === l).length}</sup></button>`).join("");
     $("sz").innerHTML = Z.map(z => `<button data-z="${z}" aria-pressed="${z === size}" class="${avail.has(z) ? "" : "off"}" aria-label="EU ${z}${avail.has(z) ? "" : ", non disponibile"}">${z}<small>US ${esc(US[z] || "–")}</small></button>`).join("");
@@ -326,7 +327,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     $("cnt").textContent = `${M.length} ${M.length === 1 ? "modello" : "modelli"} · ${n} ${n === 1 ? "taglia" : "taglie"}${size ? " · EU " + size : ""}`;
     $("grid").style.setProperty("--cols", cols);
     $("grid").innerHTML = M.map((p, i) => { const tz = p.taglie.map(t => t.eu), cs = [...new Set(p.taglie.map(t => t.cond))].join(", ");
-      const tag0 = p.taglie.every(t => t.arrivo) ? '<span class="pill acc">In arrivo</span>' : p.lotto === 1 ? '<span class="pill acc">Ultimo paio</span>' : p.drop && line === "Tutte" ? `<span class="pill${p.drop.startsWith("Drop") ? " acc" : ""}">${esc(p.drop)}</span>` : "";
+      const tag0 = p.taglie.every(t => t.arrivo) ? '<span class="pill acc">In arrivo</span>' : p.lotto === 1 ? '<span class="pill acc">Ultimo paio</span>' : p.drop && line === "Tutte" ? `<span class="pill${p.drop !== "Fuori drop" ? " acc" : ""}">${esc(p.drop)}</span>` : "";
       const tag = tag0 || p.nota ? `<span class="tags">${tag0}${p.nota ? `<span class="pill nota">${esc(p.nota)}</span>` : ""}</span>` : ""; // nota: es. «Colorazioni disponibili in DM» sotto il drop
       return `<button class="tile" data-i="${i}" aria-label="Vista rapida: ${esc(p.nome)}"><span class="ph" style="${bg(p)}">${tag}<span class="btn sm sec qv" aria-hidden="true">Vista rapida</span></span>
         <span class="ft"><b>${esc(p.nome)}</b><span class="lbl">EU ${tz.map(z => z === size ? `<b>${esc(z)}</b>` : esc(z)).join(", ")} · ${esc(cs)}</span></span></button>`; }).join("")
@@ -339,7 +340,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     $("stabs").innerHTML = [["all", "Tutte"], ["ds", "Nuove"], ["used", "Usate"]].map(([x, l]) => `<button data-st="${x}" aria-pressed="${x === stab}">${l}</button>`).join("");
     const q = sq.trim().toLowerCase(), ok = t => stab === "all" || (stab === "used") === used(t.cond);
     const R = L.filter(p => p.taglie.some(ok) && (!q || (p.nome + " " + p.taglie.map(t => t.eu).join(" ")).toLowerCase().includes(q)));
-    const lines = [...new Set(L.map(p => p.line))].sort();
+    const lines = [...new Set(L.map(p => p.line))].sort((a, b) => (a === "Fuori drop" ? "zzz" : a).localeCompare(b === "Fuori drop" ? "zzz" : b));
     $("sb").innerHTML = q ? (R.map(p => `<button class="mres" data-r="${esc(p.slug)}"><span class="ph" style="${bg(p)}"></span><span><b>${esc(p.nome)}</b><span>EU ${esc(p.taglie.filter(ok).map(t => t.eu).join(", "))}</span></span></button>`).join("")
         || `<p class="sub">Nessun paio per «${esc(sq)}». <a class="link" data-dm="src" href="${IG}" target="_blank" rel="noopener">Richiesta con il Source service</a></p>`)
       : `<div class="mlist"><button class="mrow" data-sl="Tutte"><span>Tutto lo stock<small>${L.length}</small></span>${CHEV}</button>${lines.map(l => `<button class="mrow" data-sl="${esc(l)}"><span>${esc(l)}<small>${L.filter(p => p.line === l && p.taglie.some(ok)).length}</small></span>${CHEV}</button>`).join("")}</div>`;

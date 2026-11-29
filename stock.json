@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T11:25:00+01:00",
+ "aggiornato": "2026-11-29T13:30:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -517,6 +517,139 @@
    "img": "bf/jj-sail"
   },
   {
+   "nome": "Jordan 1 Low OG Travis Scott Fragment",
+   "slug": "jordan-1-low-og-travis-scott-fragment-special-drop",
+   "drop": "Special drop",
+   "img": "bf/fraglow",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "9.5/10",
+     "us": "8.5"
+    }
+   ]
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Fragment 2.0",
+   "slug": "jordan-1-low-og-travis-scott-fragment-2-0-special-drop",
+   "drop": "Special drop",
+   "img": "bf/frag2",
+   "taglie": [
+    {
+     "eu": "44.5",
+     "cond": "9.5/10",
+     "us": "10.5"
+    }
+   ]
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Reverse Mocha",
+   "slug": "jordan-1-low-og-travis-scott-reverse-mocha-special-drop",
+   "drop": "Special drop",
+   "img": "bf/revmocha",
+   "taglie": [
+    {
+     "eu": "41",
+     "cond": "VNDS",
+     "us": "8"
+    }
+   ]
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Velvet Brown",
+   "slug": "jordan-1-low-og-travis-scott-velvet-brown-special-drop",
+   "drop": "Special drop",
+   "img": "bf/velvet",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "VNDS",
+     "us": "9.5"
+    }
+   ]
+  },
+  {
+   "nome": "Jordan 3 J Balvin Medellín",
+   "slug": "jordan-3-j-balvin-medell-n-special-drop",
+   "drop": "Special drop",
+   "img": "bf/medellin",
+   "taglie": [
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11",
+     "arrivo": true
+    }
+   ]
+  },
+  {
+   "nome": "Nike SB Dunk Low Orange Lobster",
+   "slug": "nike-sb-dunk-low-orange-lobster-special-drop",
+   "drop": "Special drop",
+   "img": "bf/lobster",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    }
+   ]
+  },
+  {
+   "nome": "Nike Air Max 1 Travis Scott Saturn Gold",
+   "slug": "nike-air-max-1-travis-scott-saturn-gold-special-drop",
+   "drop": "Special drop",
+   "img": "bf/saturn",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    }
+   ]
+  },
+  {
+   "nome": "Jumpman Jack Travis Scott Sail",
+   "slug": "jumpman-jack-travis-scott-sail-special-drop",
+   "drop": "Special drop",
+   "img": "bf/jj-sail",
+   "taglie": [
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11"
+    }
+   ]
+  },
+  {
+   "nome": "Nike Air Force 1 Travis Scott x GTA VI White Fire Pink",
+   "slug": "nike-air-force-1-travis-scott-x-gta-vi-white-fire-pink-special-drop",
+   "drop": "Special drop",
+   "img": "bf/gta-white",
+   "taglie": [
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5",
+     "arrivo": true
+    }
+   ]
+  },
+  {
+   "nome": "Nike Air Force 1 Travis Scott x GTA VI Black Fire Pink",
+   "slug": "nike-air-force-1-travis-scott-x-gta-vi-black-fire-pink-special-drop",
+   "drop": "Special drop",
+   "img": "bf/gta-black",
+   "taglie": [
+    {
+     "eu": "44.5",
+     "cond": "DS",
+     "us": "10.5",
+     "arrivo": true
+    }
+   ]
+  },
+  {
    "nome": "Jordan 1 High OG Travis Scott Mocha",
    "slug": "jordan-1-high-og-travis-scott-mocha-fuori-drop",
    "drop": "Fuori drop",
@@ -561,32 +694,6 @@
    "img": "bf/sportroyale"
   },
   {
-   "nome": "Jordan 1 Low OG Travis Scott Fragment",
-   "slug": "jordan-1-low-og-travis-scott-fragment-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "42",
-     "cond": "9.5/10",
-     "us": "8.5"
-    }
-   ],
-   "img": "bf/fraglow"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Fragment 2.0",
-   "slug": "jordan-1-low-og-travis-scott-fragment-2-0-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "44.5",
-     "cond": "9.5/10",
-     "us": "10.5"
-    }
-   ],
-   "img": "bf/frag2"
-  },
-  {
    "nome": "Jordan 1 Low OG Travis Scott Phantom",
    "slug": "jordan-1-low-og-travis-scott-phantom-fuori-drop",
    "drop": "Fuori drop",
@@ -610,32 +717,6 @@
    "img": "bf/phantom"
   },
   {
-   "nome": "Jordan 1 Low OG Travis Scott Reverse Mocha",
-   "slug": "jordan-1-low-og-travis-scott-reverse-mocha-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "41",
-     "cond": "VNDS",
-     "us": "8"
-    }
-   ],
-   "img": "bf/revmocha"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Velvet Brown",
-   "slug": "jordan-1-low-og-travis-scott-velvet-brown-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "43",
-     "cond": "VNDS",
-     "us": "9.5"
-    }
-   ],
-   "img": "bf/velvet"
-  },
-  {
    "nome": "Jordan 3 A Ma Maniere",
    "slug": "jordan-3-a-ma-maniere-fuori-drop",
    "drop": "Fuori drop",
@@ -647,20 +728,6 @@
     }
    ],
    "img": "bf/amm"
-  },
-  {
-   "nome": "Jordan 3 J Balvin Medellín",
-   "slug": "jordan-3-j-balvin-medell-n-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "45",
-     "cond": "DS",
-     "us": "11",
-     "arrivo": true
-    }
-   ],
-   "img": "bf/medellin"
   },
   {
    "nome": "Jordan 4 Fire Red",
@@ -743,19 +810,6 @@
    "img": "bf/mummy"
   },
   {
-   "nome": "Nike SB Dunk Low Orange Lobster",
-   "slug": "nike-sb-dunk-low-orange-lobster-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "DS",
-     "us": "9"
-    }
-   ],
-   "img": "bf/lobster"
-  },
-  {
    "nome": "Nike SB Dunk Low Parra Abstract",
    "slug": "nike-sb-dunk-low-parra-abstract-fuori-drop",
    "drop": "Fuori drop",
@@ -791,11 +845,6 @@
    "slug": "nike-sb-dunk-low-strangelove-fuori-drop",
    "drop": "Fuori drop",
    "taglie": [
-    {
-     "eu": "43",
-     "cond": "DS",
-     "us": "9.5"
-    },
     {
      "eu": "45",
      "cond": "VNDS",
@@ -899,32 +948,6 @@
     }
    ],
    "img": "bf/crimson"
-  },
-  {
-   "nome": "Nike Air Max 1 Travis Scott Saturn Gold",
-   "slug": "nike-air-max-1-travis-scott-saturn-gold-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "DS",
-     "us": "9"
-    }
-   ],
-   "img": "bf/saturn"
-  },
-  {
-   "nome": "Jumpman Jack Travis Scott Sail",
-   "slug": "jumpman-jack-travis-scott-sail-fuori-drop",
-   "drop": "Fuori drop",
-   "taglie": [
-    {
-     "eu": "45",
-     "cond": "DS",
-     "us": "11"
-    }
-   ],
-   "img": "bf/jj-sail"
   },
   {
    "nome": "Golden Goose Ballstar",
