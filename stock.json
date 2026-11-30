@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T23:55:00+01:00",
+ "aggiornato": "2026-11-30T19:45:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -451,19 +451,6 @@
    "img": "bf/gta-black"
   },
   {
-   "nome": "Nike Air Force 1 Travis Scott x GTA VI White Fire Pink",
-   "slug": "nike-air-force-1-travis-scott-x-gta-vi-white-fire-pink",
-   "taglie": [
-    {
-     "eu": "44.5",
-     "cond": "DS",
-     "us": "10.5",
-     "arrivo": true
-    }
-   ],
-   "img": "bf/gta-white"
-  },
-  {
    "nome": "Nike Air Max 1 Patta Waves Black",
    "slug": "nike-air-max-1-patta-waves-black",
    "taglie": [
@@ -544,18 +531,6 @@
     }
    ],
    "img": "bf/sup-purple"
-  },
-  {
-   "nome": "Nike SB Dunk Low Travis Scott",
-   "slug": "nike-sb-dunk-low-travis-scott",
-   "taglie": [
-    {
-     "eu": "45.5",
-     "cond": "DS",
-     "us": "11.5"
-    }
-   ],
-   "img": "bf/sb-travis"
   },
   {
    "nome": "Nike SB Dunk Low Verdy",
