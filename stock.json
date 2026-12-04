@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T23:50:00+01:00",
+ "aggiornato": "2026-12-04T15:05:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -222,19 +222,9 @@
    "slug": "jordan-1-low-og-travis-scott-tropical-pink",
    "taglie": [
     {
-     "eu": "42",
-     "cond": "DS",
-     "us": "8.5"
-    },
-    {
      "eu": "42.5",
      "cond": "DS",
      "us": "9"
-    },
-    {
-     "eu": "44",
-     "cond": "DS",
-     "us": "10"
     },
     {
      "eu": "44.5",
@@ -346,13 +336,14 @@
    "img": "bf/pine"
   },
   {
-   "nome": "Jordan 4 UNC",
+   "nome": "Jordan 4 Retro University Blue",
    "slug": "jordan-4-unc",
    "taglie": [
     {
      "eu": "44",
      "cond": "9.5/10",
-     "us": "10"
+     "us": "10",
+     "arrivo": true
     }
    ],
    "img": "bf/unc"
@@ -423,43 +414,12 @@
    "slug": "nike-air-force-1-travis-scott-cactus-jack",
    "taglie": [
     {
-     "eu": "45",
-     "cond": "DS",
-     "us": "11",
-     "arrivo": true
-    },
-    {
      "eu": "45.5",
      "cond": "PADS",
      "us": "11.5"
     }
    ],
    "img": "bf/cactus"
-  },
-  {
-   "nome": "Nike Air Force 1 Travis Scott x GTA VI Black Fire Pink",
-   "slug": "nike-air-force-1-travis-scott-x-gta-vi-black-fire-pink",
-   "taglie": [
-    {
-     "eu": "44.5",
-     "cond": "DS",
-     "us": "10.5",
-     "arrivo": true
-    }
-   ],
-   "img": "bf/gta-black"
-  },
-  {
-   "nome": "Nike Air Max 1 Patta Waves Black",
-   "slug": "nike-air-max-1-patta-waves-black",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "VNDS",
-     "us": "9"
-    }
-   ],
-   "img": "bf/patta-black"
   },
   {
    "nome": "Nike Air Max 1/97 Sean Wotherspoon",
@@ -530,18 +490,6 @@
     }
    ],
    "img": "bf/sup-purple"
-  },
-  {
-   "nome": "Nike SB Dunk Low Verdy",
-   "slug": "nike-sb-dunk-low-verdy",
-   "taglie": [
-    {
-     "eu": "43",
-     "cond": "DS",
-     "us": "9.5"
-    }
-   ],
-   "img": "bf/verdy"
   }
  ]
 }
