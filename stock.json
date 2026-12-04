@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T15:05:00+01:00",
+ "aggiornato": "2026-12-04T16:15:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -131,6 +131,18 @@
     }
    ],
    "img": "bf/canary"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Fragment",
+   "slug": "jordan-1-low-og-travis-scott-fragment",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "VNDS",
+     "us": "8.5"
+    }
+   ],
+   "img": "bf/fraglow"
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Medium Olive",
@@ -324,18 +336,6 @@
    "img": "bf/seoul"
   },
   {
-   "nome": "Jordan 4 SB Pine Green",
-   "slug": "jordan-4-sb-pine-green",
-   "taglie": [
-    {
-     "eu": "44",
-     "cond": "DS",
-     "us": "10"
-    }
-   ],
-   "img": "bf/pine"
-  },
-  {
    "nome": "Jordan 4 Retro University Blue",
    "slug": "jordan-4-unc",
    "taglie": [
@@ -347,6 +347,18 @@
     }
    ],
    "img": "bf/unc"
+  },
+  {
+   "nome": "Jordan 4 SB Pine Green",
+   "slug": "jordan-4-sb-pine-green",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10"
+    }
+   ],
+   "img": "bf/pine"
   },
   {
    "nome": "Jumpman Jack Travis Scott Chase B",
