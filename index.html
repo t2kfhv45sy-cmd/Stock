@@ -96,6 +96,7 @@ main{display:grid;gap:28px;padding-block:28px 40px}
 @media (hover:none){.tile .qv{display:none}}
 .tile .ft{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:0 2px}
 .tile .ft b{font-weight:600;font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile .ft .lbl b{display:inline;font-size:inherit;color:var(--ink)}
 .tile .ft .v{font-weight:600;font-size:13px;color:var(--mut);white-space:nowrap}
 .tile .ft .lbl{grid-column:1/-1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.tile .ft .lbl b{color:var(--ink)}
 .tile:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
@@ -235,7 +236,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     <div class="page-h"><div><span class="lbl" id="upd">Stock</span></div>
       <div class="tools"><span class="tl"><span class="lbl">Condizione</span><div class="seg" role="group" aria-label="Condizione" id="cond"></div></span><span class="tl"><span class="lbl">Ordina</span><div class="seg" role="group" aria-label="Ordina" id="ord"></div></span></div></div>
     <nav class="iv-sub" aria-label="Linee" id="lines"></nav>
-    <div class="sizes"><div class="head"><span class="lbl">Taglia (EU)</span><button class="link" id="clr" hidden>Togli filtro</button></div><div class="iv-sz" id="sz" role="group" aria-label="Taglia"></div></div>
+    <div class="sizes"><div class="head"><span class="lbl">Taglia (EU) · anche più di una</span><button class="link" id="clr" hidden>Togli filtro</button></div><div class="iv-sz" id="sz" role="group" aria-label="Taglia"></div></div>
     <div class="count"><button class="ltt m-only" data-ldd id="ldd" aria-expanded="false" aria-controls="lddl"></button><span class="lbl" id="cnt"></span><button class="link" data-reset id="rst" hidden>Azzera</button></div>
     <div class="ldd" id="lddl" hidden></div>
     <div class="iv-grid" id="grid" aria-live="polite"></div>
@@ -282,7 +283,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
   const LINES = [[/jordan 1 (retro )?high/i, "Jordan 1 High"], [/jordan 1 (retro )?low/i, "Jordan 1 Low"], [/jordan 3/i, "Jordan 3"], [/jordan 4/i, "Jordan 4"], [/dunk/i, "Dunk / SB Dunk"], [/air max/i, "Air Max"]];
   const lineOf = n => (LINES.find(([r]) => r.test(n)) || [0, "Altro"])[1];
   const used = c => !/^(DS|PADS)?$/i.test(String(c || "").trim());
-  let fv = "", lddOpen = false, sq = "", stab = "all", L = [], Z = [], US = {}, line = "Tutte", size = "", cond = "all", ord = "line", cols = 4, M = [], cur = -1, pick = -1, back = null;
+  let fv = "", lddOpen = false, sq = "", stab = "all", L = [], Z = [], US = {}, line = "Tutte", SZ = new Set(), cond = "all", ord = "line", cols = 4, M = [], cur = -1, pick = -1, back = null;
   const ver = d => encodeURIComponent(d || "");
   // foto: prima la propria (img/<slug>.webp), poi StockX; l'anteprima passa window.IMG
   const photo = p => (window.IMG && window.IMG[p.slug]) || `img/${p.img || p.slug}.webp?v=${ver(window.VER)}`;
@@ -295,23 +296,25 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
   async function copy(msg, ok) { try { await navigator.clipboard.writeText(msg); toast(ok); } catch (e) { toast(msg); } }
   const seg = (id, list, v, key) => { $(id).innerHTML = list.map(([x, l]) => `<button data-${key}="${x}" aria-pressed="${String(x) === String(v)}">${l}</button>`).join(""); };
 
+  const szTxt = () => "EU " + [...SZ].sort((a, b) => a - b).join(", ");
+  const on = (k, x) => k === "z" ? (x ? SZ.has(x) : !SZ.size) : k === "c" ? x === cond : x === line;
   function draw() {
     const lines = ["Tutte", ...new Set(L.map(p => p.line))].sort((a, b) => a === "Tutte" ? -1 : b === "Tutte" ? 1 : a.localeCompare(b));
     const base = L.filter(p => line === "Tutte" || p.line === line).map(p => ({ ...p, taglie: p.taglie.filter(t => cond === "all" || (cond === "used") === used(t.cond)) })).filter(p => p.taglie.length);
-    M = base.filter(p => !size || p.taglie.some(t => t.eu === size));
+    M = base.filter(p => !SZ.size || p.taglie.some(t => SZ.has(t.eu))); // 05/12: più taglie insieme, basta che il modello ne abbia una
     M.sort(ord === "name" ? (a, b) => a.nome.localeCompare(b.nome) : ord === "name_desc" ? (a, b) => b.nome.localeCompare(a.nome) : ord === "sizes" ? (a, b) => b.taglie.length - a.taglie.length : (a, b) => a.line.localeCompare(b.line) || a.nome.localeCompare(b.nome));
     const avail = new Set(base.flatMap(p => p.taglie.map(t => t.eu)));
     $("lines").innerHTML = lines.map(l => `<button data-l="${esc(l)}" aria-pressed="${l === line}">${esc(l)}<sup>${l === "Tutte" ? L.length : L.filter(p => p.line === l).length}</sup></button>`).join("");
-    $("sz").innerHTML = Z.map(z => `<button data-z="${z}" aria-pressed="${z === size}" class="${avail.has(z) ? "" : "off"}" aria-label="EU ${z}${avail.has(z) ? "" : ", non disponibile"}">${z}<small>US ${esc(US[z] || "–")}</small></button>`).join("");
-    $("clr").hidden = !size;
-    const act = [line !== "Tutte" && line, size && "EU " + size, cond !== "all" && (cond === "ds" ? "Nuove" : "Usate")].filter(Boolean);
+    $("sz").innerHTML = Z.map(z => `<button data-z="${z}" aria-pressed="${SZ.has(z)}" class="${avail.has(z) ? "" : "off"}" aria-label="EU ${z}${avail.has(z) ? "" : ", non disponibile"}">${z}<small>US ${esc(US[z] || "–")}</small></button>`).join("");
+    $("clr").hidden = !SZ.size;
+    const act = [line !== "Tutte" && line, SZ.size && szTxt(), cond !== "all" && (cond === "ds" ? "Nuove" : "Usate")].filter(Boolean);
     $("fN").textContent = act.length ? " · " + act.length : ""; $("rst").hidden = !act.length;
     // pannello Filtra e ordina (telefono): stessi bottoni dei filtri, quindi stessi click
     // pannello Filtra e ordina (telefono, come Kith): ordine a riquadri, filtri in righe con dettaglio, «Applica»
     const CL = { all: "Tutte", ds: "Nuove", used: "Usate" }, CH = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>';
-    const O = { l: ["Linea", lines.map(l => [l, l]), "l", line], z: ["Taglia", [["", "Tutte"], ...Z.filter(z => avail.has(z)).map(z => [z, "EU " + z + (US[z] ? " · US " + US[z] : "")])], "z", size], c: ["Condizione", Object.entries(CL), "c", cond] };
-    const fr = k => `<button class="fr" data-fv="${k}"><span>${O[k][0]}</span><span class="fv">${esc(k === "z" ? (size ? "EU " + size : "Tutte") : k === "c" ? CL[cond] : line)}</span>${CH}</button>`;
-    $("fb").innerHTML = fv ? `<button class="fback" data-fv=""><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>${O[fv][0]}</button><div class="mlist">${O[fv][1].map(([x, l]) => `<button class="mrow" data-${O[fv][2]}="${esc(x)}" data-fback aria-pressed="${x === O[fv][3]}"><span>${esc(l)}</span>${x === O[fv][3] ? "✓" : ""}</button>`).join("")}</div>`
+    const O = { l: ["Linea", lines.map(l => [l, l]), "l", line], z: ["Taglia", [["", "Tutte"], ...Z.filter(z => avail.has(z)).map(z => [z, "EU " + z + (US[z] ? " · US " + US[z] : "")])], "z", ""], c: ["Condizione", Object.entries(CL), "c", cond] };
+    const fr = k => `<button class="fr" data-fv="${k}"><span>${O[k][0]}</span><span class="fv">${esc(k === "z" ? (SZ.size ? szTxt() : "Tutte") : k === "c" ? CL[cond] : line)}</span>${CH}</button>`;
+    $("fb").innerHTML = fv ? `<button class="fback" data-fv=""><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>${O[fv][0]}</button><div class="mlist">${O[fv][1].map(([x, l]) => `<button class="mrow" data-${O[fv][2]}="${esc(x)}"${fv === "z" ? "" : " data-fback"} aria-pressed="${on(fv, x)}"><span>${esc(l)}</span>${on(fv, x) ? "✓" : ""}</button>`).join("")}</div>`
       : `<section><span class="lbl">Ordina</span><div class="sortg">${[["line", "Linea"], ["name", "A–Z"], ["name_desc", "Z–A"]].map(([x, l]) => `<button data-o="${x}" aria-pressed="${x === ord}">${l}</button>`).join("")}</div></section>
         <section><div class="fh"><span class="lbl">Filtra</span><button class="link2" data-reset>Azzera tutto</button></div><div class="fl">${fr("z")}${fr("c")}</div></section>`;
     $("ldd").innerHTML = `${esc(line === "Tutte" ? "Tutte le linee" : line)} ${lddOpen ? "▴" : "▾"}`;
@@ -320,14 +323,14 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     if (!$("ms").hidden) search();
     seg("cond", [["all", "Tutte"], ["ds", "Nuove"], ["used", "Usate"]], cond, "c");
     seg("ord", [["line", "Linea"], ["name", "Nome"]], ord, "o");
-    const n = M.reduce((a, p) => a + (size ? p.taglie.filter(t => t.eu === size).length : p.taglie.length), 0);
-    $("cnt").textContent = `${M.length} ${M.length === 1 ? "modello" : "modelli"} · ${n} ${n === 1 ? "taglia" : "taglie"}${size ? " · EU " + size : ""}`;
+    const n = M.reduce((a, p) => a + (SZ.size ? p.taglie.filter(t => SZ.has(t.eu)).length : p.taglie.length), 0);
+    $("cnt").textContent = `${M.length} ${M.length === 1 ? "modello" : "modelli"} · ${n} ${n === 1 ? "taglia" : "taglie"}${SZ.size ? " · " + szTxt() : ""}`;
     $("grid").style.setProperty("--cols", cols);
     $("grid").innerHTML = M.map((p, i) => { const tz = p.taglie.map(t => t.eu), cs = [...new Set(p.taglie.map(t => t.cond))].join(", ");
       const tag = p.taglie.every(t => t.arrivo) ? '<span class="pill acc">In arrivo</span>' : p.lotto === 1 ? '<span class="pill acc">Ultimo paio</span>' : "";
       return `<button class="tile" data-i="${i}" aria-label="Vista rapida: ${esc(p.nome)}"><span class="ph" style="${bg(p)}">${tag}<span class="btn sm sec qv" aria-hidden="true">Vista rapida</span></span>
-        <span class="ft"><b>${esc(p.nome)}</b><span class="lbl">EU ${tz.map(z => z === size ? `<b>${esc(z)}</b>` : esc(z)).join(", ")} · ${esc(cs)}</span></span></button>`; }).join("")
-      || `<div class="none"><b>La EU ${esc(size)} adesso non c'è${line !== "Tutte" ? " in " + esc(line) : ""}.</b><p class="sub" style="margin:0">Disponibile su richiesta con il Source service, indicando modello e taglia.</p><a class="btn" data-dm="miss" href="${IG}" target="_blank" rel="noopener">Richiesta su Instagram</a></div>`;
+        <span class="ft"><b>${esc(p.nome)}</b><span class="lbl">EU ${tz.map(z => SZ.has(z) ? `<b>${esc(z)}</b>` : esc(z)).join(", ")} · ${esc(cs)}</span></span></button>`; }).join("")
+      || `<div class="none"><b>${SZ.size > 1 ? "Le taglie " + esc(szTxt().replace(/EU /g, "")) + " adesso non ci sono" : "La EU " + esc([...SZ][0] || "") + " adesso non c'è"}${line !== "Tutte" ? " in " + esc(line) : ""}.</b><p class="sub" style="margin:0">Disponibile su richiesta con il Source service, indicando modello e taglia.</p><a class="btn" data-dm="miss" href="${IG}" target="_blank" rel="noopener">Richiesta su Instagram</a></div>`;
     $("t-want").innerHTML = '<option value="">Qualsiasi paio in pagina</option>' + L.map(p => `<option>${esc(p.nome)}</option>`).join("");
   }
 
@@ -362,7 +365,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 
   function qv(i, j) {
     cur = (i + M.length) % M.length; const p = M[cur];
-    pick = j ?? (p.taglie.length === 1 ? 0 : p.taglie.findIndex(t => t.eu === size)); const t = p.taglie[pick];
+    pick = j ?? (p.taglie.length === 1 ? 0 : p.taglie.findIndex(t => SZ.has(t.eu))); const t = p.taglie[pick];
     $("qv").innerHTML = `<div class="ph" style="${bg(p)}" role="img" aria-label="${esc(p.nome)}">${M.length > 1 ? `<button class="iv-nav l" data-nav="-1" aria-label="Modello precedente">${CHEV}</button><button class="iv-nav r" data-nav="1" aria-label="Modello successivo">${CHEV}</button>` : ""}</div>
       <div class="iv-in"><button class="btn sm ghost x" data-x aria-label="Chiudi">✕</button><span class="lbl">${esc(p.line)}</span><h2 id="qv-h">${esc(p.nome)}</h2>
         <div class="row"><span class="lbl">Taglia${t ? " · condizione " + esc(t.cond) : ""}</span><div class="iv-sz">${p.taglie.map((x, k) => `<button data-p="${k}" aria-pressed="${k === pick}">${esc(x.eu)}<small>${esc(x.cond)}${x.arrivo ? " · in arrivo" : ""}</small></button>`).join("")}</div></div>
@@ -378,7 +381,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     hi: () => "Ciao! Ho visto lo stock sulla tua pagina, vorrei qualche info.",
     pair: () => { const p = M[cur], t = p.taglie[pick]; return `Ciao! Mi interessa ${p.nome}, taglia EU ${t.eu}${t.us ? " / US " + t.us : ""} (${t.cond}). Mi mandi prezzo e foto delle condizioni?`; },
     src: () => `Ciao! Source service: cerco ${$("s-m").value.trim() || "[modello]"}, taglia EU ${$("s-z").value.trim() || "[taglia]"}.`,
-    miss: () => `Ciao! Source service: cerco la taglia EU ${size}. Modello: [scrivi il modello].`,
+    miss: () => `Ciao! Source service: cerco ${SZ.size > 1 ? "le taglie EU " + szTxt().replace(/EU /g, "") : "la taglia EU " + [...SZ][0]}. Modello: [scrivi il modello].`,
     trade: () => `Ciao! Vorrei proporti un trade. Mi interessa: ${$("t-want").value || "un paio della tua pagina"}. Offro: ${$("t-m").value.trim() || "[modello e condizione]"}, taglia EU ${$("t-z").value.trim() || "[taglia]"}. Ti mando le foto in DM.`
   };
   document.addEventListener("click", e => {
@@ -397,13 +400,12 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     else if (g("[data-sclose]")) sheet("ms", false);
     else if (g("[data-st]")) { stab = g("[data-st]").dataset.st; search(); }
     else if (g("[data-sl]")) { line = g("[data-sl]").dataset.sl; cond = stab; sheet("ms", false); draw(); $("stock").scrollIntoView(); }
-    else if (g("[data-r]")) { const s = g("[data-r]").dataset.r; $("ms").hidden = true; line = "Tutte"; draw(); let i = M.findIndex(p => p.slug === s); if (i < 0) { size = ""; draw(); i = M.findIndex(p => p.slug === s); } qv(i); }
+    else if (g("[data-r]")) { const s = g("[data-r]").dataset.r; $("ms").hidden = true; line = "Tutte"; draw(); let i = M.findIndex(p => p.slug === s); if (i < 0) { SZ.clear(); draw(); i = M.findIndex(p => p.slug === s); } qv(i); }
     else if (g("[data-filters]")) { fv = ""; draw(); sheet("fs", true); }
     else if (g("[data-fclose]") || t.id === "fs") sheet("fs", false);
-    else if (g("[data-reset]")) { line = "Tutte"; size = ""; cond = "all"; draw(); }
-    else if (g("[data-fback][data-z]")) { size = g("[data-z]").dataset.z; fv = ""; draw(); }
-    else if (g("[data-z]")) { const z = g("[data-z]").dataset.z; size = z === size ? "" : z; draw(); }
-    else if (g("#clr")) { size = ""; draw(); }
+    else if (g("[data-reset]")) { line = "Tutte"; SZ.clear(); cond = "all"; draw(); }
+    else if (g("[data-z]")) { const z = g("[data-z]").dataset.z; if (!z) SZ.clear(); else SZ.has(z) ? SZ.delete(z) : SZ.add(z); draw(); }
+    else if (g("#clr")) { SZ.clear(); draw(); }
     else if (g("[data-c]")) { cond = g("[data-c]").dataset.c; if (g("[data-fback]")) fv = ""; draw(); }
     else if (g("[data-o]")) { ord = g("[data-o]").dataset.o; draw(); }
     else if (g(".tile[data-i]")) qv(+g(".tile").dataset.i);
