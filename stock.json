@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T20:00:00+01:00",
+ "aggiornato": "2026-12-06T20:45:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -125,18 +125,6 @@
     }
    ],
    "img": "bf/nitro"
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Canary Yellow",
-   "slug": "jordan-1-low-og-travis-scott-canary-yellow",
-   "taglie": [
-    {
-     "eu": "40.5",
-     "cond": "VNDS",
-     "us": "7.5"
-    }
-   ],
-   "img": "bf/canary"
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Fragment",
