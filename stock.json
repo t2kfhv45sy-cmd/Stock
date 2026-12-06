@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T20:45:00+01:00",
+ "aggiornato": "2026-12-07T00:06:25+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -139,6 +139,18 @@
    "img": "bf/fraglow"
   },
   {
+   "nome": "Jordan 1 Low OG Travis Scott Fragment 2.0",
+   "slug": "jordan-1-low-og-travis-scott-fragment-2-0",
+   "taglie": [
+    {
+     "eu": "44.5",
+     "cond": "9.5/10",
+     "us": "10.5"
+    }
+   ],
+   "img": "bf/frag2"
+  },
+  {
    "nome": "Jordan 1 Low OG Travis Scott Medium Olive",
    "slug": "jordan-1-low-og-travis-scott-medium-olive",
    "taglie": [
@@ -263,11 +275,6 @@
      "eu": "43",
      "cond": "DS",
      "us": "9.5"
-    },
-    {
-     "eu": "45",
-     "cond": "DS",
-     "us": "11"
     }
    ],
    "img": "bf/velvet"
@@ -455,6 +462,18 @@
     }
    ],
    "img": "bf/gta-black"
+  },
+  {
+   "nome": "Nike Air Max 1 Travis Scott Saturn Gold",
+   "slug": "nike-air-max-1-travis-scott-saturn-gold",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    }
+   ],
+   "img": "bf/saturn"
   },
   {
    "nome": "Nike Air Max 1/97 Sean Wotherspoon",
