@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T16:15:00+01:00",
+ "aggiornato": "2026-12-06T20:00:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -67,6 +67,12 @@
      "eu": "41",
      "cond": "DS",
      "us": "8"
+    },
+    {
+     "eu": "41",
+     "cond": "VNDS",
+     "us": "8",
+     "arrivo": true
     },
     {
      "eu": "42.5",
@@ -150,7 +156,7 @@
    "taglie": [
     {
      "eu": "43",
-     "cond": "9.5/10",
+     "cond": "VNDS",
      "us": "9.5"
     }
    ],
@@ -260,6 +266,23 @@
     }
    ],
    "img": "bf/tropical"
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Velvet Brown",
+   "slug": "jordan-1-low-og-travis-scott-velvet-brown",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5"
+    },
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11"
+    }
+   ],
+   "img": "bf/velvet"
   },
   {
    "nome": "Jordan 3 Fragment",
@@ -432,6 +455,18 @@
     }
    ],
    "img": "bf/cactus"
+  },
+  {
+   "nome": "Nike Air Force 1 Travis Scott x GTA VI Black Fire Pink",
+   "slug": "nike-air-force-1-travis-scott-x-gta-vi-black-fire-pink",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9"
+    }
+   ],
+   "img": "bf/gta-black"
   },
   {
    "nome": "Nike Air Max 1/97 Sean Wotherspoon",
