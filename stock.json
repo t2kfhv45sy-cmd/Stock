@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T00:06:25+01:00",
+ "aggiornato": "2026-12-08T12:40:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -367,18 +367,6 @@
    "img": "bf/unc"
   },
   {
-   "nome": "Jordan 4 SB Pine Green",
-   "slug": "jordan-4-sb-pine-green",
-   "taglie": [
-    {
-     "eu": "44",
-     "cond": "DS",
-     "us": "10"
-    }
-   ],
-   "img": "bf/pine"
-  },
-  {
    "nome": "Jumpman Jack Travis Scott Chase B",
    "slug": "jumpman-jack-travis-scott-chase-b",
    "taglie": [
@@ -435,6 +423,11 @@
      "eu": "42",
      "cond": "9.5/10",
      "us": "8.5"
+    },
+    {
+     "eu": "45",
+     "cond": "DS",
+     "us": "11"
     }
    ],
    "img": "bf/jj-sail"
