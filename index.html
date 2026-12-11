@@ -13,6 +13,7 @@
 <meta name="theme-color" content="#f5efe4">
 <link rel="icon" href="img/logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>if (Date.now() < Date.parse("2026-12-21T00:00:00+01:00")) document.documentElement.classList.add("xmas") // Natale 2026: dal 21/12 la pagina torna normale da sola</script>
 <style>
 /* Pagina stock per i clienti: stessi token e componenti dell'Inventory di K&T Control Center (carta, Schibsted Grotesk, foto su bianco alla Kith). Nessun prezzo. */
 :root{
@@ -219,10 +220,31 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 .acts .hint{grid-column:1/-1}
 .panel p{text-wrap:pretty}
 .iv-nav:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* ---------- Natale 2026 (classe .xmas, fino al 20/12): verde abete, rosso bacca, neve ferma ---------- */
+:root:not(.xmas) .xm,:root.xmas .nx{display:none!important}
+:root.xmas{--slab:#173f2c;--slab-ink:#f4ead6;--slab-mut:#a9c2ae;--accent:#b3202a;--accent-btn:#b3202a;--accent-text:#9a1b24;--soft:#f7dedc;--good:#1d6b3f;--good-soft:#dcefe1}
+:root.xmas[data-theme="dark"]{--slab:#0e2a1d;--accent:#ff6b66;--accent-btn:#ff6b66;--accent-ink:#2a0605;--accent-text:#ff8a85;--soft:#3a1515}
+@media (prefers-color-scheme:dark){:root.xmas:not([data-theme="light"]){--slab:#0e2a1d;--accent:#ff6b66;--accent-btn:#ff6b66;--accent-ink:#2a0605;--accent-text:#ff8a85;--soft:#3a1515}}
+.xmb,:root.xmas .band .panel{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cg fill='white' fill-opacity='.55'%3E%3Ccircle cx='14' cy='22' r='1.6'/%3E%3Ccircle cx='87' cy='12' r='1'/%3E%3Ccircle cx='138' cy='69' r='2.2'/%3E%3Ccircle cx='195' cy='27' r='1.3'/%3E%3Ccircle cx='264' cy='90' r='1.8'/%3E%3Ccircle cx='315' cy='45' r='1'/%3E%3Ccircle cx='45' cy='144' r='1.2'/%3E%3Ccircle cx='105' cy='195' r='2'/%3E%3Ccircle cx='177' cy='156' r='1'/%3E%3Ccircle cx='240' cy='225' r='1.5'/%3E%3Ccircle cx='333' cy='177' r='2.4'/%3E%3Ccircle cx='30' cy='270' r='2'/%3E%3Ccircle cx='144' cy='300' r='1.3'/%3E%3Ccircle cx='210' cy='339' r='1'/%3E%3Ccircle cx='300' cy='294' r='1.6'/%3E%3Ccircle cx='348' cy='348' r='1.1'/%3E%3Ccircle cx='75' cy='354' r='1.4'/%3E%3Ccircle cx='280' cy='150' r='1'/%3E%3Ccircle cx='20' cy='330' r='1'/%3E%3C/g%3E%3Cg stroke='white' stroke-opacity='.5' stroke-width='1.4' stroke-linecap='round'%3E%3Cg transform='translate(52 80)'%3E%3Cpath d='M0 -6V6M-5.2 -3.0L5.2 3.0M-5.2 3.0L5.2 -3.0'/%3E%3C/g%3E%3Cg transform='translate(290 128)'%3E%3Cpath d='M0 -5V5M-4.3 -2.5L4.3 2.5M-4.3 2.5L4.3 -2.5'/%3E%3C/g%3E%3Cg transform='translate(170 262)'%3E%3Cpath d='M0 -7V7M-6.1 -3.5L6.1 3.5M-6.1 3.5L6.1 -3.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 0 0/360px 360px,var(--slab);animation:snow 50s linear infinite}
+.xmb{color:var(--slab-ink);border-radius:var(--r-card);padding:clamp(20px,4vw,36px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px 32px;align-items:center}
+.xmb .lbl{color:var(--slab-mut)}.xmb h1{color:#fff;margin:6px 0 8px;font-size:clamp(32px,5vw,52px)}.xmb p{margin:0;max-width:46ch;font-size:16px;color:var(--slab-ink)}
+.xmb-c{justify-self:end;text-align:right;display:grid;gap:6px;justify-items:end}.xmb-l{width:clamp(120px,14vw,168px);height:auto;margin-bottom:4px}
+@keyframes snow{to{background-position:0 720px,0 0}}
+@media (prefers-reduced-motion:reduce){.xmb,:root.xmas .band .panel{animation:none}}
+:root.xmas .band .panel{color:var(--slab-ink);border-color:transparent}:root.xmas .band .panel h2{color:#fff}:root.xmas .band .panel p,:root.xmas .band .panel .lbl,:root.xmas .band .fl{color:var(--slab-mut)}
+:root.xmas .brand img{width:52px;border-radius:0}@media (max-width:760px){:root.xmas .brand img{width:40px}}
+.xc{display:flex;gap:8px;justify-content:flex-end}.xc span{display:grid;justify-items:center;min-width:64px;padding:10px 8px;border-radius:var(--r-ctl);background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);font-size:clamp(26px,3.4vw,34px);font-weight:700;line-height:1;letter-spacing:-.03em;color:#fff}
+.xc small{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--slab-mut);margin-top:6px}
+.xmb-r{grid-column:1/-1;list-style:none;margin:0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 20px}
+.xmb-r li{display:grid;gap:2px;font-size:13.5px;color:var(--slab-mut)}.xmb-r b{color:#fff;font-size:15px}
+.xmb-r li::before{content:"";width:18px;height:3px;border-radius:2px;background:#e8434b;margin-bottom:8px}
+@media (max-width:900px){.xmb-r{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.xmb{grid-template-columns:1fr}.xmb-l{display:none}.xmb-c{justify-self:start;text-align:left;justify-items:start}.xc{justify-content:flex-start}.xc span{min-width:58px}}
+@media (max-width:420px){.xmb-r{gap:14px 12px}.xmb-r li{font-size:12.5px}.xmb-r b{font-size:14px}}
 </style>
 </head>
 <body>
-<div class="bar gut"><div class="in-w"><b>Meet a Torino e dintorni</b><span>·</span><b>Spedizione in tutta Italia</b><span>·</span><b>Prezzo e foto delle condizioni in DM</b></div></div>
+<div class="bar gut"><div class="in-w xm"><b>Offerte di Natale fino a domenica 20</b><span>·</span><b>Spedizione lunedì 21, arriva prima di Natale</b><span>·</span><b>Meet a Torino fino al 24 mattina</b></div><div class="in-w nx"><b>Meet a Torino e dintorni</b><span>·</span><b>Spedizione in tutta Italia</b><span>·</span><b>Prezzo e foto delle condizioni in DM</b></div></div>
 <header class="top gut"><div class="in-w">
   <a class="brand" href="#stock"><img src="img/logo.webp" alt="">Kicks&amp;Threads</a>
   <nav class="nav" aria-label="Sezioni"><a href="#stock">Stock</a><a href="#source">Source</a><a href="#trade">Trade</a><a href="#come">Come funziona</a></nav>
@@ -232,6 +254,11 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 </div></header>
 
 <main class="gut"><div class="in-w" style="display:grid;gap:28px">
+  <section class="xm xmb" aria-labelledby="xm-h"><div><span class="lbl">13–20 dicembre · Kicks&amp;Threads</span><h1 class="h" id="xm-h">Offerte di Natale</h1>
+      <p>Ordina entro domenica 20 dicembre: spediamo lunedì 21 e il pacco arriva prima di Natale. Prezzo di Natale e foto in DM.</p></div>
+    <div class="xmb-c" aria-live="polite"><img class="xmb-l" src="img/logo-natale.webp" alt="Logo Kicks&amp;Threads con cappello di Natale"><span class="lbl" id="xc-l">Si parte tra</span><div class="xc" id="xc"></div></div>
+    <ul class="xmb-r"><li><b>Prezzo di Natale fisso</b>Su tutto quello prenotato entro domenica 20</li><li><b>Pagamento entro 24 ore</b>Poi il paio torna disponibile</li>
+      <li><b>Spedizione lunedì 21</b>Per le isole chiedi i tempi in DM</li><li><b>Meet a Torino e dintorni</b>Da domenica 20 a giovedì 24 mattina</li></ul></section>
   <section id="stock" style="display:grid;gap:18px;scroll-margin-top:80px">
     <div class="page-h"><div><span class="lbl" id="upd">Stock</span></div>
       <div class="tools"><span class="tl"><span class="lbl">Condizione</span><div class="seg" role="group" aria-label="Condizione" id="cond"></div></span><span class="tl"><span class="lbl">Ordina</span><div class="seg" role="group" aria-label="Ordina" id="ord"></div></span></div></div>
@@ -263,7 +290,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 
 </div></main>
 
-<footer class="gut"><div class="in-w"><p>Questa pagina non usa cookie. Le visite si contano solo in forma anonima.</p></div></footer>
+<footer class="gut"><div class="in-w"><p class="xm" style="color:var(--ink);font-weight:600;margin-bottom:4px">Buone feste da Kicks&amp;Threads</p><p>Questa pagina non usa cookie. Le visite si contano solo in forma anonima.</p></div></footer>
 
 <button class="mbar gut m-only" data-filters><span>Filtra e ordina<b id="fN"></b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
 <div class="msheet-s" id="fs" hidden><div class="msheet" role="dialog" aria-modal="true" aria-labelledby="fs-h"><div class="msheet-h"><b id="fs-h">Filtra e ordina</b><button class="btn sm ghost" data-fclose aria-label="Chiudi">✕</button></div><div class="msheet-b" id="fb"></div>
@@ -379,7 +406,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 
   const MSG = {
     hi: () => "Ciao! Ho visto lo stock sulla tua pagina, vorrei qualche info.",
-    pair: () => { const p = M[cur], t = p.taglie[pick]; return `Ciao! Mi interessa ${p.nome}, taglia EU ${t.eu}${t.us ? " / US " + t.us : ""} (${t.cond}). Mi mandi prezzo e foto delle condizioni?`; },
+    pair: () => { const p = M[cur], t = p.taglie[pick]; return `Ciao! Mi interessa ${p.nome}, taglia EU ${t.eu}${t.us ? " / US " + t.us : ""} (${t.cond}). Mi mandi prezzo e foto delle condizioni?${XM() ? " (offerte di Natale)" : ""}`; },
     src: () => `Ciao! Source service: cerco ${$("s-m").value.trim() || "[modello]"}, taglia EU ${$("s-z").value.trim() || "[taglia]"}.`,
     miss: () => `Ciao! Source service: cerco ${SZ.size > 1 ? "le taglie EU " + szTxt().replace(/EU /g, "") : "la taglia EU " + [...SZ][0]}. Modello: [scrivi il modello].`,
     trade: () => `Ciao! Vorrei proporti un trade. Mi interessa: ${$("t-want").value || "un paio della tua pagina"}. Offro: ${$("t-m").value.trim() || "[modello e condizione]"}, taglia EU ${$("t-z").value.trim() || "[taglia]"}. Ti mando le foto in DM.`
@@ -420,6 +447,19 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     const f = [...box.querySelectorAll("a[href],button:not([disabled]),input,[tabindex]:not([tabindex='-1'])")].filter(x => x.offsetParent !== null); if (!f.length) return;
     const a = f[0], z = f[f.length - 1]; if (e.shiftKey && (document.activeElement === a || !box.contains(document.activeElement))) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && (document.activeElement === z || !box.contains(document.activeElement))) { e.preventDefault(); a.focus(); } });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("dmc").hidden) return dmClose(); if (e.key === "Escape" && !$("ms").hidden) return sheet("ms", false); if (e.key === "Escape" && !$("fs").hidden) return sheet("fs", false); if ($("scrim").hidden) return; if (e.key === "Escape") close(); else if (e.key === "ArrowRight") qv(cur + 1); else if (e.key === "ArrowLeft") qv(cur - 1); });
+
+  // Natale 2026: conto alla rovescia all'apertura (13/12 10:00), poi alla chiusura (20/12 23:59)
+  const XS = Date.parse("2026-12-13T10:00:00+01:00"), XE = Date.parse("2026-12-21T00:00:00+01:00"), XM = () => Date.now() < XE;
+  function tick() {
+    if (!XM()) { document.documentElement.classList.remove("xmas"); return; }
+    const now = Date.now(), d = Math.max(0, (now < XS ? XS : XE) - now), g = Math.floor(d / 864e5), h = Math.floor(d / 36e5) % 24;
+    const u = [[g, g === 1 ? "giorno" : "giorni"], [h, h === 1 ? "ora" : "ore"], [Math.floor(d / 6e4) % 60, "min"]];
+    $("xc-l").textContent = now < XS ? "Si parte domenica alle 10 · mancano" : "Si chiude domenica 20 alle 23:59 · mancano";
+    $("xc").innerHTML = u.map(([v, l]) => `<span>${v}<small>${l}</small></span>`).join("");
+    setTimeout(tick, 30000);
+  }
+  if (XM()) { document.querySelector(".brand img").src = "img/logo-natale.webp"; document.querySelector("link[rel=icon]").href = "img/logo-natale.webp"; }
+  tick();
 
   function start(data) {
     window.VER = data.aggiornato;
