@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T19:30:00+01:00",
+ "aggiornato": "2026-12-12T23:00:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -9,13 +9,15 @@
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 259
+     "prezzo": 259,
+     "natale": 229
     },
     {
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 269
+     "prezzo": 269,
+     "natale": 239
     }
    ],
    "img": "bf/chicago"
@@ -24,6 +26,13 @@
    "nome": "Jordan 1 High OG Travis Scott Mocha",
    "slug": "jordan-1-high-og-travis-scott-mocha",
    "taglie": [
+    {
+     "eu": "42",
+     "cond": "9.5/10",
+     "us": "8.5",
+     "prezzo": 799,
+     "natale": 769
+    },
     {
      "eu": "43",
      "cond": "VNDS",
@@ -178,10 +187,18 @@
    "slug": "jordan-1-low-og-travis-scott-medium-olive",
    "taglie": [
     {
+     "eu": "42",
+     "cond": "DS",
+     "us": "8.5",
+     "prezzo": 659,
+     "natale": 629
+    },
+    {
      "eu": "43",
      "cond": "VNDS",
      "us": "9.5",
-     "prezzo": 499
+     "prezzo": 499,
+     "natale": 479
     }
    ],
    "img": "bf/olive"
@@ -208,7 +225,8 @@
      "eu": "43",
      "cond": "VNDS",
      "us": "9.5",
-     "prezzo": 649
+     "prezzo": 649,
+     "natale": 599
     },
     {
      "eu": "44",
@@ -234,7 +252,8 @@
      "eu": "41",
      "cond": "VNDS",
      "us": "8",
-     "prezzo": 929
+     "prezzo": 929,
+     "natale": 889
     }
    ],
    "img": "bf/revmocha"
@@ -247,25 +266,29 @@
      "eu": "42",
      "cond": "DS",
      "us": "8.5",
-     "prezzo": 409
+     "prezzo": 409,
+     "natale": 390
     },
     {
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 409
+     "prezzo": 409,
+     "natale": 390
     },
     {
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 409
+     "prezzo": 409,
+     "natale": 390
     },
     {
      "eu": "46",
      "cond": "DS",
      "us": "12",
-     "prezzo": 409
+     "prezzo": 409,
+     "natale": 390
     }
    ],
    "img": "bf/shy"
@@ -278,31 +301,36 @@
      "eu": "42.5",
      "cond": "DS",
      "us": "9",
-     "prezzo": 420
+     "prezzo": 420,
+     "natale": 390
     },
     {
      "eu": "44.5",
      "cond": "DS",
      "us": "10.5",
-     "prezzo": 419
+     "prezzo": 419,
+     "natale": 390
     },
     {
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 419
+     "prezzo": 419,
+     "natale": 390
     },
     {
      "eu": "45.5",
      "cond": "DS",
      "us": "11.5",
-     "prezzo": 419
+     "prezzo": 419,
+     "natale": 390
     },
     {
      "eu": "46",
      "cond": "DS",
      "us": "12",
-     "prezzo": 419
+     "prezzo": 419,
+     "natale": 390
     }
    ],
    "img": "bf/tropical"
@@ -329,7 +357,8 @@
      "eu": "43",
      "cond": "VNDS",
      "us": "9.5",
-     "prezzo": 259
+     "prezzo": 259,
+     "natale": 229
     }
    ],
    "img": "bf/j3frag"
@@ -348,7 +377,8 @@
      "eu": "44",
      "cond": "VNDS",
      "us": "10",
-     "prezzo": 230
+     "prezzo": 249,
+     "natale": 189
     },
     {
      "eu": "45",
@@ -446,25 +476,29 @@
      "eu": "42",
      "cond": "DS",
      "us": "8.5",
-     "prezzo": 189
+     "prezzo": 189,
+     "natale": 165
     },
     {
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 189
+     "prezzo": 189,
+     "natale": 165
     },
     {
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 189
+     "prezzo": 189,
+     "natale": 165
     },
     {
      "eu": "45.5",
      "cond": "DS",
      "us": "11.5",
-     "prezzo": 189
+     "prezzo": 189,
+     "natale": 165
     }
    ],
    "img": "bf/greenspark"
@@ -477,13 +511,15 @@
      "eu": "41",
      "cond": "VNDS",
      "us": "8",
-     "prezzo": 369
+     "prezzo": 369,
+     "natale": 319
     },
     {
      "eu": "42",
      "cond": "9.5/10",
      "us": "8.5",
-     "prezzo": 369
+     "prezzo": 369,
+     "natale": 319
     },
     {
      "eu": "45",
@@ -555,7 +591,8 @@
      "eu": "43",
      "cond": "9.5/10",
      "us": "9.5",
-     "prezzo": 339
+     "prezzo": 339,
+     "natale": 289
     },
     {
      "eu": "45",
@@ -607,7 +644,8 @@
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 349
+     "prezzo": 349,
+     "natale": 299
     }
    ],
    "img": "bf/sup-purple"
