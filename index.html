@@ -396,7 +396,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     $("grid").style.setProperty("--cols", cols);
     $("grid").innerHTML = M.map((p, i) => { const tz = p.taglie.map(t => t.eu), cs = [...new Set(p.taglie.map(t => t.cond))].join(", ");
       const tag = p.taglie.every(t => t.arrivo) ? '<span class="pill acc">In arrivo</span>' : p.lotto === 1 ? '<span class="pill acc">Ultimo paio</span>' : "";
-      const m = mp(p), badge = m && m.off ? `<span class="disc">${m.many && p.taglie.some(t => !off(t)) ? "fino a " : ""}−${m.off}%</span>` : "";
+      const m = mp(p), badge = ""; // niente percentuale di sconto: troppo bassa per fare appeal
       const band = (i === 0 || bandOf(M[i - 1]) !== bandOf(p)) ? `<div class="pband"><h3>${BANDS[bandOf(p)]}</h3><span>${M.filter(x => bandOf(x) === bandOf(p)).length} modelli</span></div>` : "";
       return `${band}<button class="tile" data-i="${i}" aria-label="Vista rapida: ${esc(p.nome)}${m ? ", da " + eu(m.lo) : ""}"><span class="ph" style="${bg(p)}">${badge}${tag}<span class="btn sm sec qv" aria-hidden="true">Vista rapida</span></span>
         <span class="ft"><b>${esc(p.nome)}</b>${pz(m && m.t, m && m.many)}<span class="lbl">EU ${tz.map(z => SZ.has(z) ? `<b>${esc(z)}</b>` : esc(z)).join(", ")} · ${esc(cs)}</span></span></button>`; }).join("")
@@ -448,7 +448,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     pick = j ?? (p.taglie.length === 1 ? 0 : p.taglie.findIndex(t => SZ.has(t.eu))); const t = p.taglie[pick];
     $("qv").innerHTML = `<div class="ph" style="${bg(p)}" role="img" aria-label="${esc(p.nome)}">${M.length > 1 ? `<button class="iv-nav l" data-nav="-1" aria-label="Modello precedente">${CHEV}</button><button class="iv-nav r" data-nav="1" aria-label="Modello successivo">${CHEV}</button>` : ""}</div>
       <div class="iv-in"><button class="btn sm ghost x" data-x aria-label="Chiudi">✕</button><span class="lbl">${esc(p.line)}</span><h2 id="qv-h">${esc(p.nome)}</h2>
-        ${t && PR(t) != null ? `<div class="qv-pz${SALE(t) ? " sale" : ""}">${SALE(t) && t.prezzo ? `<s>${eu(t.prezzo)}</s>` : ""}<b>${eu(XM() ? PR(t) : t.prezzo)}</b>${off(t) ? `<span class="pill acc">Prezzo di Natale −${off(t)}%</span>` : ""}</div>` : ""}
+        ${t && PR(t) != null ? `<div class="qv-pz${SALE(t) ? " sale" : ""}">${SALE(t) && t.prezzo ? `<s>${eu(t.prezzo)}</s>` : ""}<b>${eu(XM() ? PR(t) : t.prezzo)}</b>${off(t) ? `<span class="pill acc">Prezzo di Natale</span>` : ""}</div>` : ""}
         <div class="row"><span class="lbl">Taglia${t ? " · condizione " + esc(t.cond) : ""}</span><div class="iv-sz">${p.taglie.map((x, k) => `<button data-p="${k}" aria-pressed="${k === pick}">${esc(x.eu)}<small>${esc(x.cond)}${x.arrivo ? " · in arrivo" : ""}</small>${PR(x) != null ? `<small class="p${SALE(x) ? " sale" : ""}">${eu(XM() ? PR(x) : x.prezzo)}</small>` : ""}</button>`).join("")}</div></div>
         <div class="acts"><a class="btn" data-dm="pair" href="${IG}" target="_blank" rel="noopener" aria-disabled="${!t}">${t ? "Richiesta per questo paio" : "Selezionare una taglia"}</a>
           <button class="btn sec" data-copy ${t ? "" : "disabled"}>Copia messaggio</button><button class="btn sec" data-share>Condividi</button><p class="hint">Messaggio con modello, taglia e prezzo pronto da incollare su Instagram.</p>${XM() ? '<p class="terms">Prezzo di Natale fisso e non trattabile · spedizione esclusa · pagamento e chiusura in DM.</p>' : ""}</div></div>`;

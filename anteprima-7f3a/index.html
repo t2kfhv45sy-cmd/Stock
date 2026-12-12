@@ -145,7 +145,7 @@ function pdp() {
   return `<div class="wrap pdp"><div class="gal"><div class="ph" style="${img(p)}" role="img" aria-label="${esc(p.nome)}"></div></div>
     <div><div class="crumb"><button data-go="home">Home</button> / <button data-line="${esc(p.line)}">${esc(p.line)}</button></div>
       <h1>${esc(p.nome)}</h1>${v == null ? '<span class="pz"><b>Prezzo in DM</b></span>' : `<span class="pz${sale(t) ? " sale" : ""}">${sale(t) ? `<s>${eu(t.prezzo)}</s>` : ""}<b>${eu(v)}</b></span>`}
-      ${sale(t) ? `<span class="badge">Prezzo di Natale −${Math.round((1 - t.natale / t.prezzo) * 100)}%</span>` : ""}
+      ${sale(t) ? `<span class="badge">Prezzo di Natale</span>` : ""}
       <div class="sz" role="group" aria-label="Taglia">${p.taglie.map((x, i) => `<button data-sz="${i}" aria-pressed="${i === sel}" class="${sale(x) ? "sale" : ""}"><b>${esc(x.eu)}</b><small>${esc(x.cond)}${x.arrivo ? " · in arrivo" : ""}</small>${pr(x) != null ? `<br><small class="p">${eu(pr(x))}</small>` : ""}</button>`).join("")}</div>
       <div class="msg" id="msg">${esc(msg)}</div>
       <div class="acts"><button class="btn red" data-copy>Copia messaggio</button><a class="btn ghost" href="https://ig.me/m/kicks_and_threads" target="_blank" rel="noopener">Scrivimi su Instagram</a></div>
