@@ -252,22 +252,22 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 .terms{font-size:12.5px;color:var(--mut);margin:0}
 /* lucchetto (12/12): schermata d'ingresso con password, solo scenografia: stock.json resta pubblico */
 #lock{position:fixed;inset:0;z-index:300;color:var(--slab-ink);display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:24px;overflow:auto}
-#lock[hidden]{display:none}.lk{width:min(440px,100%);display:grid;gap:14px;text-align:center}.lk>*{min-width:0}.lk img,.lk small{justify-self:center}
+#lock[hidden]{display:none}.lk{width:min(440px,100%);display:grid;gap:14px;text-align:center}.lk>*{min-width:0}.lk img{justify-self:center}
 .lk img{width:150px;height:auto}.lk .lbl{color:var(--slab-mut)}.lk h1{margin:0;color:#fff;font-size:clamp(34px,8vw,48px);line-height:1.05;letter-spacing:-.03em}
 .lk p{margin:0;color:var(--slab-ink);font-size:16px}.lk .xc{justify-content:center}
 .lk form{display:flex;gap:8px;width:100%;margin-top:6px}.lk input{flex:1;min-width:0;font:inherit;font-size:16px;padding:13px 14px;border-radius:var(--r-ctl);border:0;background:#fff;color:#14110f}
 .lk button{all:unset;cursor:pointer;padding:13px 20px;border-radius:var(--r-ctl);background:var(--accent-btn);color:#fff;font-weight:700}.lk button:focus-visible,.lk input:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.lk .err{color:#ffb3ae;font-weight:600;min-height:1.4em}.lk small{color:var(--slab-mut);font-size:12.5px;max-width:36ch}
+.lk .err{color:#ffb3ae;font-weight:600;min-height:1.4em}.lk-v{position:fixed;left:0;right:0;bottom:max(14px,env(safe-area-inset-bottom));padding:0 12px;color:var(--slab-mut);font-size:clamp(10px,3.1vw,13px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 .vetrina{color:var(--ink);font-weight:600}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 </style>
 </head>
 <body>
-<div id="lock" role="dialog" aria-modal="true" aria-labelledby="lk-h"><div class="lk"><img src="img/logo-natale.webp" alt="Kicks&amp;Threads"><span class="lbl">13–20 dicembre · Kicks&amp;Threads</span>
-  <h1 id="lk-h"><span class="xm">Offerte di Natale</span><span class="nx">Stock Kicks&amp;Threads</span></h1><p>Lo stock con i prezzi si sblocca con la password.</p>
+<div id="lock" role="dialog" aria-modal="true" aria-labelledby="lk-h"><div class="lk"><img src="img/logo-natale.webp" alt="Kicks&amp;Threads"><span class="lbl">13–20 dicembre</span>
+  <h1 id="lk-h"><span class="xm">Offerte di Natale</span><span class="nx">Stock</span></h1>
   <span class="lbl" id="lk-l">La password arriva nel canale tra</span><div class="xc" id="lk-c"></div>
   <form id="lk-f" autocomplete="off"><label for="lk-p" class="sr">Password</label><input id="lk-p" type="password" placeholder="Password" autocapitalize="off" spellcheck="false"><button type="submit">Entra</button></form>
-  <span class="err" id="lk-e" role="alert"></span><small>Il sito è solo una vetrina: non si compra e non si paga da qui. Prezzo, foto e pagamento in DM su Instagram.</small></div></div>
+  <span class="err" id="lk-e" role="alert"></span><small class="lk-v">Il sito è solo una vetrina: non si compra e non si paga da qui.</small></div></div>
 <script>try { if (localStorage.getItem("kt-lock") === "natale26") document.getElementById("lock").hidden = true; } catch (e) {} if (!document.getElementById("lock").hidden) document.documentElement.style.overflow = "hidden";</script>
 <div class="bar gut"><div class="in-w xm"><b>Offerte di Natale fino a domenica 20</b><span>·</span><b>Spedizione lunedì 21, arriva prima di Natale</b><span>·</span><b>Meet a Torino fino al 24 mattina</b></div><div class="in-w nx"><b>Meet a Torino e dintorni</b><span>·</span><b>Spedizione in tutta Italia</b><span>·</span><b>Prezzo e foto delle condizioni in DM</b></div></div>
 <header class="top gut"><div class="in-w">
@@ -279,7 +279,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 </div></header>
 
 <main class="gut"><div class="in-w" style="display:grid;gap:28px">
-  <section class="xm xmb" aria-labelledby="xm-h"><div><span class="lbl">13–20 dicembre · Kicks&amp;Threads</span><h1 class="h" id="xm-h">Offerte di Natale</h1>
+  <section class="xm xmb" aria-labelledby="xm-h"><div><span class="lbl">13–20 dicembre</span><h1 class="h" id="xm-h">Offerte di Natale</h1>
       <p>Ordina entro domenica 20 dicembre: spediamo lunedì 21 e il pacco arriva prima di Natale. Prezzi qui sotto, foto e pagamento in DM.</p></div>
     <div class="xmb-c" aria-live="polite"><img class="xmb-l" src="img/logo-natale.webp" alt="Logo Kicks&amp;Threads con cappello di Natale"><span class="lbl" id="xc-l">Si parte tra</span><div class="xc" id="xc"></div></div>
     <ul class="xmb-r"><li><b>Prezzo di Natale fisso</b>Su tutto quello prenotato entro domenica 20</li><li><b>Pagamento entro 24 ore</b>Poi il paio torna disponibile</li>
@@ -315,7 +315,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 
 </div></main>
 
-<footer class="gut"><div class="in-w"><p class="xm" style="color:var(--ink);font-weight:600;margin-bottom:4px">Buone feste da Kicks&amp;Threads</p><p class="vetrina">Questo sito è solo una vetrina: non è un sito di vendita e non è possibile effettuare pagamenti dal link. Prezzo, foto e pagamento si concordano in DM su Instagram.</p><p>Questa pagina non usa cookie. Le visite si contano solo in forma anonima.</p></div></footer>
+<footer class="gut"><div class="in-w"><p class="xm" style="color:var(--ink);font-weight:600;margin-bottom:4px">Buone feste</p><p class="vetrina">Questo sito è solo una vetrina: non è un sito di vendita e non è possibile effettuare pagamenti dal link. Prezzo, foto e pagamento si concordano in DM su Instagram.</p><p>Questa pagina non usa cookie. Le visite si contano solo in forma anonima.</p></div></footer>
 
 <button class="mbar gut m-only" data-filters><span>Filtra e ordina<b id="fN"></b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
 <div class="msheet-s" id="fs" hidden><div class="msheet" role="dialog" aria-modal="true" aria-labelledby="fs-h"><div class="msheet-h"><b id="fs-h">Filtra e ordina</b><button class="btn sm ghost" data-fclose aria-label="Chiudi">✕</button></div><div class="msheet-b" id="fb"></div>
@@ -519,7 +519,7 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
     L = (data.paia || []).filter(p => p.taglie && p.taglie.length).map(p => ({ ...p, line: lineOf(p.nome) }));
     Z = [...new Set(L.flatMap(p => p.taglie.map(t => t.eu)))].sort((a, b) => a - b);
     L.forEach(p => p.taglie.forEach(t => { if (t.us) US[t.eu] = t.us; }));
-    if (data.aggiornato) $("upd").textContent = "Kicks&Threads · Torino · stock aggiornato il " + new Date(data.aggiornato).toLocaleDateString("it-IT", { day: "numeric", month: "long" });
+    if (data.aggiornato) $("upd").textContent = "Torino · stock aggiornato il " + new Date(data.aggiornato).toLocaleDateString("it-IT", { day: "numeric", month: "long" });
     draw();
     const h = location.hash.match(/^#p-(.+)$/); if (h) { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} const i = M.findIndex(p => p.slug === h[1]); if (i >= 0) qv(i); }
   }
