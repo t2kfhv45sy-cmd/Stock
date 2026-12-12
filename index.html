@@ -271,11 +271,11 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 </head>
 <body>
 <div id="lock" role="dialog" aria-modal="true" aria-labelledby="lk-h"><div class="lk"><img src="img/logo-natale.webp" alt="Kicks&amp;Threads"><span class="lbl">13–20 dicembre</span>
-  <h1 id="lk-h"><span class="xm">Offerte di Natale</span><span class="nx">Stock</span></h1>
+  <h1 id="lk-h"><span class="xm">Offerte di Natale</span><span class="nx">Stock</span></h1><p id="lk-w" hidden>Il drop di Natale si apre alle 23.</p>
   <span class="lbl" id="lk-l">La password arriva nel canale tra</span><div class="xc" id="lk-c"></div>
   <form id="lk-f" autocomplete="off"><label for="lk-p" class="sr">Password</label><input id="lk-p" type="password" placeholder="Password" autocapitalize="off" spellcheck="false"><button type="submit">Entra</button></form>
   <span class="err" id="lk-e" role="alert"></span><small class="lk-v">Il sito è solo una vetrina: non si compra e non si paga da qui.</small></div></div>
-<script>try { if (localStorage.getItem("kt-lock") === "natale26") document.getElementById("lock").hidden = true; } catch (e) {} if (!document.getElementById("lock").hidden) document.documentElement.style.overflow = "hidden";</script>
+<script>try { if (localStorage.getItem("kt-lock") === "natale26" && Date.now() >= Date.parse("2026-12-12T23:00:00+01:00")) document.getElementById("lock").hidden = true; } catch (e) {} if (!document.getElementById("lock").hidden) document.documentElement.style.overflow = "hidden";</script>
 <div class="bar gut"><div class="in-w xm"><b>Offerte di Natale fino a domenica 20</b><span>·</span><b>Spedizione lunedì 21, arriva prima di Natale</b><span>·</span><b>Meet a Torino fino al 24 mattina</b></div><div class="in-w nx"><b>Meet a Torino e dintorni</b><span>·</span><b>Spedizione in tutta Italia</b><span>·</span><b>Prezzo e foto delle condizioni in DM</b></div></div>
 <header class="top gut"><div class="in-w">
   <a class="brand" href="#stock"><img src="img/logo.webp" alt="">Kicks&amp;Threads</a>
@@ -517,17 +517,23 @@ footer{border-top:1px solid var(--line);padding-block:20px calc(96px + env(safe-
 
   // lucchetto: password uguale per tutti, data nel canale; resta sbloccato in quel browser (shortcut: chi legge il codice entra lo stesso, è voluto)
   const PASS = "natale26", PT = Date.parse("2026-12-12T23:00:00+01:00");
+  let early = false; try { early = localStorage.getItem("kt-lock") === PASS; } catch (x) {} // password già data prima delle 23
+  const open = () => { $("lock").hidden = true; document.documentElement.style.overflow = ""; };
+  function waitView() { $("lk-h").textContent = "Password giusta, orario sbagliato"; $("lk-w").hidden = false; $("lk-f").hidden = true; $("lk-e").textContent = ""; }
   function lockTick() {
     if ($("lock").hidden) return; const d = PT - Date.now();
-    $("lk-l").textContent = d > 0 ? "La password arriva nel canale tra" : "La password è nel canale Instagram";
+    if (d <= 0 && early) return open(); // alle 23 si apre da solo per chi aveva già la password
+    $("lk-l").textContent = d > 0 ? (early ? "Il drop si apre tra" : "La password arriva nel canale tra") : "La password è nel canale Instagram";
     $("lk-c").hidden = d <= 0; if (d > 0) { const h = Math.floor(d / 36e5), m = Math.floor(d / 6e4) % 60, s2 = Math.floor(d / 1e3) % 60;
       $("lk-c").innerHTML = [[h, h === 1 ? "ora" : "ore"], [m, "min"], [s2, "sec"]].map(([v, l]) => `<span>${v}<small>${l}</small></span>`).join(""); }
     setTimeout(lockTick, 1000);
   }
   $("lk-f").addEventListener("submit", e => { e.preventDefault(); const v = $("lk-p").value.trim().toLowerCase();
     if (v !== PASS) { $("lk-e").textContent = "Password sbagliata, riprova."; $("lk-p").select(); return; }
-    try { localStorage.setItem("kt-lock", PASS); } catch (x) {} $("lock").hidden = true; document.documentElement.style.overflow = ""; });
-  lockTick(); if (!$("lock").hidden) $("lk-p").focus();
+    try { localStorage.setItem("kt-lock", PASS); } catch (x) {} early = true;
+    if (Date.now() < PT) waitView(); else open(); });
+  if (early && Date.now() < PT) waitView();
+  lockTick(); if (!$("lock").hidden && !early) $("lk-p").focus();
 
   function start(data) {
     window.VER = data.aggiornato;
