@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T23:30:00+01:00",
+ "aggiornato": "2026-12-12T19:30:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -8,12 +8,14 @@
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 259
     },
     {
      "eu": "44",
      "cond": "DS",
-     "us": "10"
+     "us": "10",
+     "prezzo": 269
     }
    ],
    "img": "bf/chicago"
@@ -25,7 +27,9 @@
     {
      "eu": "43",
      "cond": "VNDS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 799,
+     "natale": 719
     }
    ],
    "img": "bf/high-mocha"
@@ -37,7 +41,9 @@
     {
      "eu": "42.5",
      "cond": "9.5/10",
-     "us": "9"
+     "us": "9",
+     "prezzo": 409,
+     "natale": 329
     }
    ],
    "img": "bf/blacktoe"
@@ -49,12 +55,14 @@
     {
      "eu": "42.5",
      "cond": "DS",
-     "us": "9"
+     "us": "9",
+     "prezzo": 493
     },
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 493
     }
    ],
    "img": "bf/sportroyale"
@@ -66,33 +74,40 @@
     {
      "eu": "41",
      "cond": "DS",
-     "us": "8"
+     "us": "8",
+     "prezzo": 239
     },
     {
      "eu": "41",
      "cond": "VNDS",
      "us": "8",
-     "arrivo": true
+     "arrivo": true,
+     "prezzo": 159,
+     "natale": 119
     },
     {
      "eu": "42.5",
      "cond": "DS",
-     "us": "9"
+     "us": "9",
+     "prezzo": 239
     },
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 239
     },
     {
      "eu": "44",
      "cond": "DS",
-     "us": "10"
+     "us": "10",
+     "prezzo": 239
     },
     {
      "eu": "44.5",
      "cond": "DS",
-     "us": "10.5"
+     "us": "10.5",
+     "prezzo": 239
     }
    ],
    "img": "bf/varsity"
@@ -104,12 +119,14 @@
     {
      "eu": "42.5",
      "cond": "DS",
-     "us": "9"
+     "us": "9",
+     "prezzo": 400
     },
     {
      "eu": "44",
      "cond": "DS",
-     "us": "10"
+     "us": "10",
+     "prezzo": 400
     }
    ],
    "img": "bf/alaska"
@@ -121,7 +138,9 @@
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 219,
+     "natale": 205
     }
    ],
    "img": "bf/nitro"
@@ -133,7 +152,9 @@
     {
      "eu": "42",
      "cond": "VNDS",
-     "us": "8.5"
+     "us": "8.5",
+     "prezzo": 999,
+     "natale": 849
     }
    ],
    "img": "bf/fraglow"
@@ -145,7 +166,9 @@
     {
      "eu": "44.5",
      "cond": "9.5/10",
-     "us": "10.5"
+     "us": "10.5",
+     "prezzo": 599,
+     "natale": 519
     }
    ],
    "img": "bf/frag2"
@@ -157,7 +180,8 @@
     {
      "eu": "43",
      "cond": "VNDS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 499
     }
    ],
    "img": "bf/olive"
@@ -169,7 +193,9 @@
     {
      "eu": "42.5",
      "cond": "DS",
-     "us": "9"
+     "us": "9",
+     "prezzo": 1799,
+     "natale": 1399
     }
    ],
    "img": "bf/mocha-low"
@@ -181,12 +207,14 @@
     {
      "eu": "43",
      "cond": "VNDS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 649
     },
     {
      "eu": "44",
      "cond": "PADS",
-     "us": "10"
+     "us": "10",
+     "prezzo": 689
     }
    ],
    "img": "bf/phantom"
@@ -198,12 +226,15 @@
     {
      "eu": "41",
      "cond": "9.5/10",
-     "us": "8"
+     "us": "8",
+     "prezzo": 879,
+     "natale": 829
     },
     {
      "eu": "41",
      "cond": "VNDS",
-     "us": "8"
+     "us": "8",
+     "prezzo": 929
     }
    ],
    "img": "bf/revmocha"
@@ -215,22 +246,26 @@
     {
      "eu": "42",
      "cond": "DS",
-     "us": "8.5"
+     "us": "8.5",
+     "prezzo": 409
     },
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 409
     },
     {
      "eu": "44",
      "cond": "DS",
-     "us": "10"
+     "us": "10",
+     "prezzo": 409
     },
     {
      "eu": "46",
      "cond": "DS",
-     "us": "12"
+     "us": "12",
+     "prezzo": 409
     }
    ],
    "img": "bf/shy"
@@ -242,27 +277,32 @@
     {
      "eu": "42.5",
      "cond": "DS",
-     "us": "9"
+     "us": "9",
+     "prezzo": 420
     },
     {
      "eu": "44.5",
      "cond": "DS",
-     "us": "10.5"
+     "us": "10.5",
+     "prezzo": 419
     },
     {
      "eu": "45",
      "cond": "DS",
-     "us": "11"
+     "us": "11",
+     "prezzo": 419
     },
     {
      "eu": "45.5",
      "cond": "DS",
-     "us": "11.5"
+     "us": "11.5",
+     "prezzo": 419
     },
     {
      "eu": "46",
      "cond": "DS",
-     "us": "12"
+     "us": "12",
+     "prezzo": 419
     }
    ],
    "img": "bf/tropical"
@@ -274,7 +314,9 @@
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 539,
+     "natale": 449
     }
    ],
    "img": "bf/velvet"
@@ -286,7 +328,8 @@
     {
      "eu": "43",
      "cond": "VNDS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 259
     }
    ],
    "img": "bf/j3frag"
@@ -298,17 +341,21 @@
     {
      "eu": "41",
      "cond": "DS",
-     "us": "8"
+     "us": "8",
+     "prezzo": 399
     },
     {
      "eu": "44",
      "cond": "VNDS",
-     "us": "10"
+     "us": "10",
+     "prezzo": 230
     },
     {
      "eu": "45",
      "cond": "DS",
-     "us": "11"
+     "us": "11",
+     "prezzo": 349,
+     "natale": 319
     }
    ],
    "img": "bf/medellin"
@@ -320,7 +367,8 @@
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 269
     }
    ],
    "img": "bf/rio"
@@ -332,22 +380,26 @@
     {
      "eu": "42",
      "cond": "DS",
-     "us": "8.5"
+     "us": "8.5",
+     "prezzo": 199
     },
     {
      "eu": "44",
      "cond": "DS",
-     "us": "10"
+     "us": "10",
+     "prezzo": 199
     },
     {
      "eu": "44.5",
      "cond": "DS",
-     "us": "10.5"
+     "us": "10.5",
+     "prezzo": 199
     },
     {
      "eu": "45",
      "cond": "DS",
-     "us": "11"
+     "us": "11",
+     "prezzo": 199
     }
    ],
    "img": "bf/seoul"
@@ -360,7 +412,9 @@
      "eu": "44",
      "cond": "9.5/10",
      "us": "10",
-     "arrivo": true
+     "arrivo": true,
+     "prezzo": 299,
+     "natale": 229
     }
    ],
    "img": "bf/unc"
@@ -372,12 +426,14 @@
     {
      "eu": "44",
      "cond": "DS",
-     "us": "10"
+     "us": "10",
+     "prezzo": 239
     },
     {
      "eu": "45.5",
      "cond": "DS",
-     "us": "11.5"
+     "us": "11.5",
+     "prezzo": 239
     }
    ],
    "img": "bf/chaseb"
@@ -389,22 +445,26 @@
     {
      "eu": "42",
      "cond": "DS",
-     "us": "8.5"
+     "us": "8.5",
+     "prezzo": 189
     },
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 189
     },
     {
      "eu": "45",
      "cond": "DS",
-     "us": "11"
+     "us": "11",
+     "prezzo": 189
     },
     {
      "eu": "45.5",
      "cond": "DS",
-     "us": "11.5"
+     "us": "11.5",
+     "prezzo": 189
     }
    ],
    "img": "bf/greenspark"
@@ -416,17 +476,20 @@
     {
      "eu": "41",
      "cond": "VNDS",
-     "us": "8"
+     "us": "8",
+     "prezzo": 369
     },
     {
      "eu": "42",
      "cond": "9.5/10",
-     "us": "8.5"
+     "us": "8.5",
+     "prezzo": 369
     },
     {
      "eu": "45",
      "cond": "DS",
-     "us": "11"
+     "us": "11",
+     "prezzo": 409
     }
    ],
    "img": "bf/jj-sail"
@@ -438,7 +501,9 @@
     {
      "eu": "45.5",
      "cond": "PADS",
-     "us": "11.5"
+     "us": "11.5",
+     "prezzo": 399,
+     "natale": 339
     }
    ],
    "img": "bf/cactus"
@@ -462,7 +527,8 @@
     {
      "eu": "42.5",
      "cond": "DS",
-     "us": "9"
+     "us": "9",
+     "prezzo": 299
     }
    ],
    "img": "bf/saturn"
@@ -474,7 +540,9 @@
     {
      "eu": "42",
      "cond": "PADS",
-     "us": "8.5"
+     "us": "8.5",
+     "prezzo": 659,
+     "natale": 539
     }
    ],
    "img": "bf/sw"
@@ -486,12 +554,14 @@
     {
      "eu": "43",
      "cond": "9.5/10",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 339
     },
     {
      "eu": "45",
      "cond": "VNDS",
-     "us": "11"
+     "us": "11",
+     "prezzo": 389
     }
    ],
    "img": "bf/lobster"
@@ -503,12 +573,14 @@
     {
      "eu": "43",
      "cond": "9.5/10",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 289
     },
     {
      "eu": "44.5",
      "cond": "DS",
-     "us": "10.5"
+     "us": "10.5",
+     "prezzo": 329
     }
    ],
    "img": "bf/parra"
@@ -520,7 +592,9 @@
     {
      "eu": "43",
      "cond": "9.5/10",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 150,
+     "natale": 99
     }
    ],
    "img": "bf/sup-black"
@@ -532,7 +606,8 @@
     {
      "eu": "43",
      "cond": "DS",
-     "us": "9.5"
+     "us": "9.5",
+     "prezzo": 349
     }
    ],
    "img": "bf/sup-purple"
