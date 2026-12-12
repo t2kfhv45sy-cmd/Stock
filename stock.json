@@ -20,7 +20,9 @@
      "natale": 239
     }
    ],
-   "img": "bf/chicago"
+   "img": "bf/chicago",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jordan 1 High OG Travis Scott Mocha",
@@ -41,7 +43,9 @@
      "natale": 719
     }
    ],
-   "img": "bf/high-mocha"
+   "img": "bf/high-mocha",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jordan 1 High OG Union LA Black Toe",
@@ -55,7 +59,9 @@
      "natale": 329
     }
    ],
-   "img": "bf/blacktoe"
+   "img": "bf/blacktoe",
+   "arrivo": "2026-05-29",
+   "mano": true
   },
   {
    "nome": "Jordan 1 High OG Union LA x Fragment Sport Royale",
@@ -74,7 +80,9 @@
      "prezzo": 493
     }
    ],
-   "img": "bf/sportroyale"
+   "img": "bf/sportroyale",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jordan 1 High OG Union LA x Fragment Varsity Red",
@@ -119,7 +127,9 @@
      "prezzo": 239
     }
    ],
-   "img": "bf/varsity"
+   "img": "bf/varsity",
+   "arrivo": "2026-12-05",
+   "mano": true
   },
   {
    "nome": "Jordan 1 High OG VAA Alaska",
@@ -138,7 +148,9 @@
      "prezzo": 400
     }
    ],
-   "img": "bf/alaska"
+   "img": "bf/alaska",
+   "arrivo": "2026-10-24",
+   "mano": false
   },
   {
    "nome": "Jordan 1 Low OG Nigel Sylvester Nitro",
@@ -152,7 +164,9 @@
      "natale": 205
     }
    ],
-   "img": "bf/nitro"
+   "img": "bf/nitro",
+   "arrivo": "2026-11-19",
+   "mano": true
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Fragment",
@@ -166,7 +180,9 @@
      "natale": 849
     }
    ],
-   "img": "bf/fraglow"
+   "img": "bf/fraglow",
+   "arrivo": "2026-11-27",
+   "mano": false
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Fragment 2.0",
@@ -180,7 +196,9 @@
      "natale": 519
     }
    ],
-   "img": "bf/frag2"
+   "img": "bf/frag2",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Medium Olive",
@@ -201,7 +219,9 @@
      "natale": 479
     }
    ],
-   "img": "bf/olive"
+   "img": "bf/olive",
+   "arrivo": "2026-12-06",
+   "mano": false
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Mocha",
@@ -215,7 +235,9 @@
      "natale": 1399
     }
    ],
-   "img": "bf/mocha-low"
+   "img": "bf/mocha-low",
+   "arrivo": "2026-10-24",
+   "mano": false
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Phantom",
@@ -235,7 +257,9 @@
      "prezzo": 689
     }
    ],
-   "img": "bf/phantom"
+   "img": "bf/phantom",
+   "arrivo": "2026-11-27",
+   "mano": false
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Reverse Mocha",
@@ -256,7 +280,9 @@
      "natale": 889
     }
    ],
-   "img": "bf/revmocha"
+   "img": "bf/revmocha",
+   "arrivo": "2026-11-25",
+   "mano": true
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Shy Pink",
@@ -291,7 +317,9 @@
      "natale": 390
     }
    ],
-   "img": "bf/shy"
+   "img": "bf/shy",
+   "arrivo": "2026-10-23",
+   "mano": false
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Tropical Pink",
@@ -333,7 +361,9 @@
      "natale": 390
     }
    ],
-   "img": "bf/tropical"
+   "img": "bf/tropical",
+   "arrivo": "2026-11-05",
+   "mano": false
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Velvet Brown",
@@ -347,7 +377,9 @@
      "natale": 449
     }
    ],
-   "img": "bf/velvet"
+   "img": "bf/velvet",
+   "arrivo": "2026-12-06",
+   "mano": false
   },
   {
    "nome": "Jordan 3 Fragment",
@@ -361,7 +393,9 @@
      "natale": 229
     }
    ],
-   "img": "bf/j3frag"
+   "img": "bf/j3frag",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jordan 3 J Balvin Medellín",
@@ -388,7 +422,9 @@
      "natale": 319
     }
    ],
-   "img": "bf/medellin"
+   "img": "bf/medellin",
+   "arrivo": "2026-11-27",
+   "mano": true
   },
   {
    "nome": "Jordan 3 J Balvin Rio",
@@ -401,7 +437,9 @@
      "prezzo": 269
     }
    ],
-   "img": "bf/rio"
+   "img": "bf/rio",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jordan 3 Seoul 2.0",
@@ -432,7 +470,9 @@
      "prezzo": 199
     }
    ],
-   "img": "bf/seoul"
+   "img": "bf/seoul",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jordan 4 Retro University Blue",
@@ -447,7 +487,9 @@
      "natale": 229
     }
    ],
-   "img": "bf/unc"
+   "img": "bf/unc",
+   "arrivo": "2026-12-04",
+   "mano": true
   },
   {
    "nome": "Jumpman Jack Travis Scott Chase B",
@@ -466,7 +508,9 @@
      "prezzo": 239
     }
    ],
-   "img": "bf/chaseb"
+   "img": "bf/chaseb",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jumpman Jack Travis Scott Green Spark",
@@ -501,7 +545,9 @@
      "natale": 165
     }
    ],
-   "img": "bf/greenspark"
+   "img": "bf/greenspark",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Jumpman Jack Travis Scott Sail",
@@ -528,7 +574,9 @@
      "prezzo": 409
     }
    ],
-   "img": "bf/jj-sail"
+   "img": "bf/jj-sail",
+   "arrivo": "2026-11-27",
+   "mano": false
   },
   {
    "nome": "Nike Air Force 1 Travis Scott Cactus Jack",
@@ -542,7 +590,9 @@
      "natale": 339
     }
    ],
-   "img": "bf/cactus"
+   "img": "bf/cactus",
+   "arrivo": "2026-11-17",
+   "mano": false
   },
   {
    "nome": "Nike Air Force 1 Travis Scott x GTA VI Black Fire Pink",
@@ -554,7 +604,9 @@
      "us": "9"
     }
    ],
-   "img": "bf/gta-black"
+   "img": "bf/gta-black",
+   "arrivo": null,
+   "mano": false
   },
   {
    "nome": "Nike Air Max 1 Travis Scott Saturn Gold",
@@ -567,7 +619,9 @@
      "prezzo": 299
     }
    ],
-   "img": "bf/saturn"
+   "img": "bf/saturn",
+   "arrivo": "2026-11-27",
+   "mano": false
   },
   {
    "nome": "Nike Air Max 1/97 Sean Wotherspoon",
@@ -581,7 +635,9 @@
      "natale": 539
     }
    ],
-   "img": "bf/sw"
+   "img": "bf/sw",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Nike SB Dunk Low Orange Lobster",
@@ -601,7 +657,9 @@
      "prezzo": 389
     }
    ],
-   "img": "bf/lobster"
+   "img": "bf/lobster",
+   "arrivo": "2026-11-25",
+   "mano": false
   },
   {
    "nome": "Nike SB Dunk Low Parra Abstract",
@@ -620,7 +678,9 @@
      "prezzo": 329
     }
    ],
-   "img": "bf/parra"
+   "img": "bf/parra",
+   "arrivo": "2026-11-27",
+   "mano": false
   },
   {
    "nome": "Nike SB Dunk Low Supreme 94 Black",
@@ -634,7 +694,9 @@
      "natale": 99
     }
    ],
-   "img": "bf/sup-black"
+   "img": "bf/sup-black",
+   "arrivo": "2026-10-27",
+   "mano": false
   },
   {
    "nome": "Nike SB Dunk Low Supreme 94 Purple",
@@ -648,7 +710,9 @@
      "natale": 299
     }
    ],
-   "img": "bf/sup-purple"
+   "img": "bf/sup-purple",
+   "arrivo": "2026-11-25",
+   "mano": false
   }
  ]
 }
