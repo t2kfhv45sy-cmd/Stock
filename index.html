@@ -30,19 +30,11 @@ a{color:inherit}button{font:inherit;color:inherit}img{display:block;max-width:10
 .btn.red{background:var(--red);color:#fff}.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .vetrina{font-size:12.5px;color:var(--mut)}
-#lock{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;text-align:center}
-#lock .lk{max-width:420px;width:100%;display:grid;gap:14px;justify-items:center}#lock h1{font-size:clamp(40px,9vw,64px);line-height:.95;letter-spacing:-.04em;margin:0;color:#fff}
-#lock form{display:flex;gap:8px;width:100%}#lock input{flex:1;min-width:0;height:48px;border-radius:6px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;padding:0 14px;font:inherit;font-size:16px}#lock input::placeholder{color:var(--g-mut)}
-#lock .err{color:#ffd2d2;min-height:1.2em;margin:0;font-weight:600}#lock small{color:var(--g-mut);font-size:12.5px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .priv{margin-top:6px;max-width:68ch}.priv summary{cursor:pointer;font-size:12.5px;color:var(--mut);text-decoration:underline;list-style:none}.priv summary::-webkit-details-marker{display:none}.priv h3{font-size:16px;margin:16px 0 6px}.priv p,.priv li{font-size:14px;line-height:1.55;color:var(--mut)}.priv ul{padding-left:18px;margin:6px 0}
 main{min-height:60vh}footer{margin-top:64px;padding:40px 0 56px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-<div id="lock" class="snow" role="dialog" aria-modal="true" aria-labelledby="lk-h"><div class="lk"><img src="img/logo-natale.webp" alt="Kicks&amp;Threads" width="120"><h1 id="lk-h">Offerte di Natale</h1>
-  <form id="lk-f" autocomplete="off"><label for="lk-p" class="sr">Password</label><input id="lk-p" type="password" placeholder="Password" autocapitalize="off" spellcheck="false"><button class="btn red" type="submit">Entra</button></form>
-  <p class="err" id="lk-e" role="alert"></p><small>La password è nel canale Instagram. Il sito è solo una vetrina: non si compra e non si paga da qui.</small></div></div>
-<script>try { if (Date.now() >= Date.parse("2026-12-15T00:00:00+01:00") || sessionStorage.getItem("kt-lock") === "natale26") document.getElementById("lock").remove(); } catch (e) {} if (document.getElementById("lock")) document.documentElement.style.overflow = "hidden";</script>
 <div id="app"></div>
 
 
@@ -288,7 +280,7 @@ function foot() {
   <li><b>Cosa fa il sito.</b> È solo una vetrina: niente account, niente pagamenti, nessun modulo che invii dati. Il pulsante «Copia messaggio» prepara soltanto un testo da incollare in DM. I messaggi su Instagram seguono l'informativa di Instagram (Meta).</li>
   <li><b>Hosting.</b> Il sito è pubblicato su GitHub Pages (GitHub). Come ogni hosting, GitHub riceve l'indirizzo IP e i dati tecnici del browser di chi apre la pagina, per mostrarla e per sicurezza.</li>
   <li><b>Statistiche.</b> Le visite si contano con Cloudflare Web Analytics, in forma aggregata e senza cookie. Servono solo a sapere quante persone aprono la pagina.</li>
-  <li><b>Nel tuo browser.</b> Nessun cookie. Restano solo due informazioni tecniche, salvate dopo una tua azione: il tema chiaro o scuro, se lo cambi, e lo sblocco della password. Le cancelli cancellando i dati del sito dal browser.</li>
+  <li><b>Nel tuo browser.</b> Nessun cookie. Resta solo un'informazione tecnica, salvata dopo una tua azione: il tema chiaro o scuro, se lo cambi. La cancelli cancellando i dati del sito dal browser.</li>
   <li><b>Niente profilazione.</b> Nessuna pubblicità, nessun pixel, nessun tracciamento tra siti. Font e immagini sono caricati dal sito stesso.</li>
   <li><b>I tuoi diritti.</b> Per informazioni o per chiedere la cancellazione di un dato scrivi in DM su Instagram. Puoi anche fare reclamo al Garante per la protezione dei dati personali (garanteprivacy.it).</li></ul></details></div></footer>`;
 }
@@ -355,9 +347,6 @@ fetch("stock.json").then(r => r.json()).then(d => { const SALE_ONLY = true; // 1
   M = d.paia.map(p => ({ ...p, taglie: p.taglie.filter(t => !SALE_ONLY || (t.natale != null && t.prezzo != null && t.natale < t.prezzo)) })).filter(p => p.taglie.length).map(model).map(enrich); draw(); }).catch(() => { app.innerHTML = '<p class="empty">Stock non disponibile.</p>'; });
 }
 </script>
-<script>{const f=document.getElementById("lk-f");if(f){document.getElementById("lk-p").focus();f.addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("lk-p").value.trim().toLowerCase();
-  if(v!=="natale26"){document.getElementById("lk-e").textContent="Password sbagliata, riprova.";document.getElementById("lk-p").select();return}
-  try{sessionStorage.setItem("kt-lock","natale26")}catch(x){} document.getElementById("lock").remove();document.documentElement.style.overflow=""})}}</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35e983d73639495bb39932077483a879"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
