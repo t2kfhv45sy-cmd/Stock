@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T12:20:00+01:00",
+ "aggiornato": "2026-12-13T21:05:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -594,7 +594,8 @@
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 409
+     "prezzo": 409,
+     "natale": 379
     }
    ],
    "img": "bf/jj-sail",
