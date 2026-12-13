@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T12:10:00+01:00",
+ "aggiornato": "2026-12-13T12:20:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -750,6 +750,22 @@
      "us": "8.5",
      "prezzo": 519,
      "natale": 499
+    }
+   ]
+  },
+  {
+   "nome": "Nike Air Max 1 Travis Scott Baroque Brown",
+   "slug": "nike-air-max-1-travis-scott-baroque-brown",
+   "img": "bf/baroque",
+   "arrivo": "2026-12-13",
+   "mano": false,
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "9.5/10",
+     "us": "9.5",
+     "prezzo": 309,
+     "natale": 269
     }
    ]
   }
