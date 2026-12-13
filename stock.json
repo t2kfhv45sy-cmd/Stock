@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T23:00:00+01:00",
+ "aggiornato": "2026-12-13T12:10:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -92,7 +92,8 @@
      "eu": "41",
      "cond": "DS",
      "us": "8",
-     "prezzo": 239
+     "prezzo": 239,
+     "natale": 199
     },
     {
      "eu": "41",
@@ -106,25 +107,29 @@
      "eu": "42.5",
      "cond": "DS",
      "us": "9",
-     "prezzo": 239
+     "prezzo": 239,
+     "natale": 199
     },
     {
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 239
+     "prezzo": 239,
+     "natale": 199
     },
     {
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 239
+     "prezzo": 239,
+     "natale": 199
     },
     {
      "eu": "44.5",
      "cond": "DS",
      "us": "10.5",
-     "prezzo": 239
+     "prezzo": 239,
+     "natale": 209
     }
    ],
    "img": "bf/varsity",
@@ -212,15 +217,29 @@
      "natale": 629
     },
     {
+     "eu": "42.5",
+     "cond": "PADS",
+     "us": "9",
+     "prezzo": 549,
+     "natale": 519
+    },
+    {
      "eu": "43",
      "cond": "VNDS",
      "us": "9.5",
      "prezzo": 499,
      "natale": 479
+    },
+    {
+     "eu": "45.5",
+     "cond": "9.5/10",
+     "us": "11.5",
+     "prezzo": 569,
+     "natale": 529
     }
    ],
    "img": "bf/olive",
-   "arrivo": "2026-12-06",
+   "arrivo": "2026-12-13",
    "mano": false
   },
   {
@@ -375,10 +394,17 @@
      "us": "9.5",
      "prezzo": 539,
      "natale": 449
+    },
+    {
+     "eu": "44",
+     "cond": "VNDS",
+     "us": "10",
+     "prezzo": 409,
+     "natale": 359
     }
    ],
    "img": "bf/velvet",
-   "arrivo": "2026-12-06",
+   "arrivo": "2026-12-13",
    "mano": false
   },
   {
@@ -449,25 +475,29 @@
      "eu": "42",
      "cond": "DS",
      "us": "8.5",
-     "prezzo": 199
+     "prezzo": 199,
+     "natale": 189
     },
     {
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 199
+     "prezzo": 199,
+     "natale": 189
     },
     {
      "eu": "44.5",
      "cond": "DS",
      "us": "10.5",
-     "prezzo": 199
+     "prezzo": 199,
+     "natale": 179
     },
     {
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 199
+     "prezzo": 199,
+     "natale": 179
     }
    ],
    "img": "bf/seoul",
@@ -553,13 +583,6 @@
    "nome": "Jumpman Jack Travis Scott Sail",
    "slug": "jumpman-jack-travis-scott-sail",
    "taglie": [
-    {
-     "eu": "41",
-     "cond": "VNDS",
-     "us": "8",
-     "prezzo": 369,
-     "natale": 319
-    },
     {
      "eu": "42",
      "cond": "9.5/10",
@@ -713,6 +736,22 @@
    "img": "bf/sup-purple",
    "arrivo": "2026-11-25",
    "mano": false
+  },
+  {
+   "nome": "Jordan 4 x Off-White Sail",
+   "slug": "jordan-4-x-off-white-sail",
+   "img": "bf/j4-ow-sail",
+   "arrivo": "2026-12-13",
+   "mano": false,
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "9.5/10",
+     "us": "8.5",
+     "prezzo": 519,
+     "natale": 499
+    }
+   ]
   }
  ]
 }
