@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T12:00:00+01:00",
+ "aggiornato": "2026-12-15T00:30:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -28,6 +28,13 @@
    "nome": "Jordan 1 High OG Travis Scott Mocha",
    "slug": "jordan-1-high-og-travis-scott-mocha",
    "taglie": [
+    {
+     "eu": "41",
+     "cond": "VNDS",
+     "us": "8",
+     "prezzo": 799,
+     "natale": 599
+    },
     {
      "eu": "42",
      "cond": "9.5/10",
@@ -71,13 +78,15 @@
      "eu": "42.5",
      "cond": "DS",
      "us": "9",
-     "prezzo": 493
+     "prezzo": 529,
+     "natale": 499
     },
     {
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 493
+     "prezzo": 529,
+     "natale": 509
     }
    ],
    "img": "bf/sportroyale",
@@ -101,7 +110,7 @@
      "us": "8",
      "arrivo": true,
      "prezzo": 159,
-     "natale": 119
+     "natale": 129
     },
     {
      "eu": "42.5",
@@ -183,6 +192,12 @@
      "us": "8.5",
      "prezzo": 999,
      "natale": 849
+    },
+    {
+     "eu": "44",
+     "cond": "PADS",
+     "us": "10",
+     "prezzo": 1499
     }
    ],
    "img": "bf/fraglow",
@@ -523,13 +538,15 @@
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 239
+     "prezzo": 239,
+     "natale": 209
     },
     {
      "eu": "45.5",
      "cond": "DS",
      "us": "11.5",
-     "prezzo": 239
+     "prezzo": 239,
+     "natale": 229
     }
    ],
    "img": "bf/chaseb",
@@ -583,13 +600,6 @@
      "us": "8.5",
      "prezzo": 369,
      "natale": 319
-    },
-    {
-     "eu": "45",
-     "cond": "DS",
-     "us": "11",
-     "prezzo": 409,
-     "natale": 379
     }
    ],
    "img": "bf/jj-sail",
@@ -620,7 +630,8 @@
      "eu": "42.5",
      "cond": "DS",
      "us": "9",
-     "prezzo": 299
+     "prezzo": 299,
+     "natale": 285
     }
    ],
    "img": "bf/saturn",
@@ -631,6 +642,13 @@
    "nome": "Nike Air Max 1/97 Sean Wotherspoon",
    "slug": "nike-air-max-1-97-sean-wotherspoon",
    "taglie": [
+    {
+     "eu": "42",
+     "cond": "9.5/10",
+     "us": "8.5",
+     "prezzo": 499,
+     "natale": 439
+    },
     {
      "eu": "42",
      "cond": "PADS",
@@ -658,7 +676,8 @@
      "eu": "45",
      "cond": "VNDS",
      "us": "11",
-     "prezzo": 389
+     "prezzo": 389,
+     "natale": 345
     }
    ],
    "img": "bf/lobster",
@@ -673,13 +692,15 @@
      "eu": "43",
      "cond": "9.5/10",
      "us": "9.5",
-     "prezzo": 289
+     "prezzo": 289,
+     "natale": 260
     },
     {
      "eu": "44.5",
      "cond": "DS",
      "us": "10.5",
-     "prezzo": 329
+     "prezzo": 329,
+     "natale": 315
     }
    ],
    "img": "bf/parra",
@@ -721,25 +742,22 @@
   {
    "nome": "Jordan 4 x Off-White Sail",
    "slug": "jordan-4-x-off-white-sail",
-   "img": "bf/j4-ow-sail",
-   "arrivo": "2026-12-13",
-   "mano": false,
    "taglie": [
     {
      "eu": "42",
      "cond": "9.5/10",
      "us": "8.5",
      "prezzo": 519,
-     "natale": 499
+     "natale": 489
     }
-   ]
+   ],
+   "img": "bf/j4-ow-sail",
+   "arrivo": "2026-12-13",
+   "mano": false
   },
   {
    "nome": "Nike Air Max 1 Travis Scott Baroque Brown",
    "slug": "nike-air-max-1-travis-scott-baroque-brown",
-   "img": "bf/baroque",
-   "arrivo": "2026-12-13",
-   "mano": false,
    "taglie": [
     {
      "eu": "43",
@@ -748,7 +766,10 @@
      "prezzo": 309,
      "natale": 269
     }
-   ]
+   ],
+   "img": "bf/baroque",
+   "arrivo": "2026-12-13",
+   "mano": false
   },
   {
    "nome": "Jordan 4 Fire Red",
@@ -758,7 +779,8 @@
      "eu": "46",
      "cond": "9.5/10",
      "us": "12",
-     "prezzo": 285
+     "prezzo": 285,
+     "natale": 255
     }
    ],
    "img": "bf/firered",
@@ -773,7 +795,8 @@
      "eu": "44",
      "cond": "VNDS",
      "us": "10",
-     "prezzo": 1290
+     "prezzo": 1049,
+     "natale": 849
     }
    ],
    "img": "bf/sb-travis",
@@ -788,11 +811,56 @@
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 263
+     "prezzo": 269
     }
    ],
    "img": "bf/futura",
    "arrivo": "2026-12-06",
+   "mano": false
+  },
+  {
+   "nome": "Nike SB Dunk Low Grateful Dead Green",
+   "slug": "nike-sb-dunk-low-grateful-dead-green",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "9.5/10",
+     "us": "10",
+     "prezzo": 827
+    }
+   ],
+   "img": "bf/gd-green",
+   "arrivo": "2026-12-06",
+   "mano": false
+  },
+  {
+   "nome": "Nike Dunk Low Off-White Lot 22",
+   "slug": "nike-dunk-low-off-white-lot-22",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "9.5/10",
+     "us": "9.5",
+     "prezzo": 272
+    }
+   ],
+   "img": "bf/ow-lot22",
+   "arrivo": "2026-12-13",
+   "mano": false
+  },
+  {
+   "nome": "Nike Dunk Low Off-White Lot 23",
+   "slug": "nike-dunk-low-off-white-lot-23",
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "9.5/10",
+     "us": "9.5",
+     "prezzo": 243
+    }
+   ],
+   "img": "bf/ow-lot23",
+   "arrivo": "2026-12-13",
    "mano": false
   }
  ]
