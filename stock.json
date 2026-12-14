@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T21:05:00+01:00",
+ "aggiornato": "2026-12-14T12:00:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -428,12 +428,6 @@
    "slug": "jordan-3-j-balvin-medell-n",
    "taglie": [
     {
-     "eu": "41",
-     "cond": "DS",
-     "us": "8",
-     "prezzo": 399
-    },
-    {
      "eu": "44",
      "cond": "VNDS",
      "us": "10",
@@ -619,20 +613,6 @@
    "mano": false
   },
   {
-   "nome": "Nike Air Force 1 Travis Scott x GTA VI Black Fire Pink",
-   "slug": "nike-air-force-1-travis-scott-x-gta-vi-black-fire-pink",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "DS",
-     "us": "9"
-    }
-   ],
-   "img": "bf/gta-black",
-   "arrivo": null,
-   "mano": false
-  },
-  {
    "nome": "Nike Air Max 1 Travis Scott Saturn Gold",
    "slug": "nike-air-max-1-travis-scott-saturn-gold",
    "taglie": [
@@ -769,6 +749,51 @@
      "natale": 269
     }
    ]
+  },
+  {
+   "nome": "Jordan 4 Fire Red",
+   "slug": "jordan-4-fire-red",
+   "taglie": [
+    {
+     "eu": "46",
+     "cond": "9.5/10",
+     "us": "12",
+     "prezzo": 285
+    }
+   ],
+   "img": "bf/firered",
+   "arrivo": "2026-11-25",
+   "mano": false
+  },
+  {
+   "nome": "Nike SB Dunk Low Travis Scott",
+   "slug": "nike-sb-dunk-low-travis-scott",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "VNDS",
+     "us": "10",
+     "prezzo": 1290
+    }
+   ],
+   "img": "bf/sb-travis",
+   "arrivo": "2026-12-06",
+   "mano": false
+  },
+  {
+   "nome": "Nike SB Dunk Low Futura Laboratories",
+   "slug": "nike-sb-dunk-low-futura-laboratories",
+   "taglie": [
+    {
+     "eu": "44",
+     "cond": "DS",
+     "us": "10",
+     "prezzo": 263
+    }
+   ],
+   "img": "bf/futura",
+   "arrivo": "2026-12-06",
+   "mano": false
   }
  ]
 }

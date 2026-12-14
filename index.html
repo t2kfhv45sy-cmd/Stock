@@ -343,7 +343,7 @@ document.addEventListener("click", e => {
   if ("copy" in d) { const m = $("#msg").textContent; (navigator.clipboard ? navigator.clipboard.writeText(m) : Promise.reject()).then(() => toast("Messaggio copiato"), () => toast("Copia il testo dal riquadro")); }
 });
 function toast(m) { const x = document.createElement("div"); x.className = "toast"; x.textContent = m; document.body.append(x); setTimeout(() => x.remove(), 2200); }
-fetch("stock.json").then(r => r.json()).then(d => { const SALE_ONLY = true; // 12/12: solo taglie con prezzo di Natale; da domani false per tutto lo stock
+fetch("stock.json").then(r => r.json()).then(d => { const SALE_ONLY = false; // 14/12: tutto lo stock; true = solo le taglie con prezzo di Natale
   M = d.paia.map(p => ({ ...p, taglie: p.taglie.filter(t => !SALE_ONLY || (t.natale != null && t.prezzo != null && t.natale < t.prezzo)) })).filter(p => p.taglie.length).map(model).map(enrich); draw(); }).catch(() => { app.innerHTML = '<p class="empty">Stock non disponibile.</p>'; });
 }
 </script>
