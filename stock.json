@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T00:30:00+01:00",
+ "aggiornato": "2026-12-16T12:40:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -187,17 +187,10 @@
    "slug": "jordan-1-low-og-travis-scott-fragment",
    "taglie": [
     {
-     "eu": "42",
-     "cond": "VNDS",
-     "us": "8.5",
-     "prezzo": 999,
-     "natale": 849
-    },
-    {
      "eu": "44",
      "cond": "PADS",
      "us": "10",
-     "prezzo": 1499
+     "prezzo": 1349
     }
    ],
    "img": "bf/fraglow",
@@ -326,13 +319,6 @@
      "eu": "42",
      "cond": "DS",
      "us": "8.5",
-     "prezzo": 409,
-     "natale": 390
-    },
-    {
-     "eu": "43",
-     "cond": "DS",
-     "us": "9.5",
      "prezzo": 409,
      "natale": 390
     },
@@ -653,8 +639,7 @@
      "eu": "42",
      "cond": "PADS",
      "us": "8.5",
-     "prezzo": 659,
-     "natale": 539
+     "prezzo": 659
     }
    ],
    "img": "bf/sw",
@@ -779,8 +764,8 @@
      "eu": "46",
      "cond": "9.5/10",
      "us": "12",
-     "prezzo": 285,
-     "natale": 255
+     "prezzo": 219,
+     "natale": 169
     }
    ],
    "img": "bf/firered",
@@ -862,6 +847,102 @@
    "img": "bf/ow-lot23",
    "arrivo": "2026-12-13",
    "mano": false
+  },
+  {
+   "nome": "Jordan 4 Nigel Sylvester Brick After Brick",
+   "slug": "jordan-4-nigel-sylvester-brick-after-brick",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9",
+     "prezzo": 219,
+     "natale": 179
+    }
+   ],
+   "img": "bf/brick-after",
+   "arrivo": "2026-12-16",
+   "mano": true
+  },
+  {
+   "nome": "Jordan 4 A Ma Maniére While You Were Sleeping",
+   "slug": "jordan-4-a-ma-maniere-while-you-were-sleeping",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "VNDS",
+     "us": "9",
+     "prezzo": 180,
+     "natale": 150
+    }
+   ],
+   "img": "bf/j4-amm-wyws",
+   "arrivo": "2026-12-16",
+   "mano": true
+  },
+  {
+   "nome": "Jordan 3 A Ma Maniére Diffused Blue",
+   "slug": "jordan-3-a-ma-maniere-diffused-blue",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "VNDS",
+     "us": "9",
+     "prezzo": 180,
+     "natale": 130
+    }
+   ],
+   "img": "bf/j3-diffused",
+   "arrivo": "2026-12-16",
+   "mano": true
+  },
+  {
+   "nome": "Nike Mind 001 Bronze Eclipse",
+   "slug": "nike-mind-001-bronze-eclipse",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "DS",
+     "us": "9",
+     "prezzo": 120,
+     "natale": 80
+    }
+   ],
+   "img": "bf/mind001",
+   "arrivo": "2026-12-16",
+   "mano": true
+  },
+  {
+   "nome": "Nike SB Dunk Low Yuto Horigome Matcha",
+   "slug": "nike-sb-dunk-low-yuto-horigome-matcha",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "VNDS",
+     "us": "9",
+     "prezzo": 130,
+     "natale": 90
+    }
+   ],
+   "img": "bf/yuto-matcha",
+   "arrivo": "2026-12-16",
+   "mano": true
+  },
+  {
+   "nome": "Nike Air Force 1 A Ma Maniére While You Were Sleeping",
+   "slug": "nike-air-force-1-a-ma-maniere-while-you-were-sleeping",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "VNDS",
+     "us": "9",
+     "prezzo": 100,
+     "natale": 70
+    }
+   ],
+   "img": "bf/af1-amm-wyws",
+   "arrivo": "2026-12-16",
+   "mano": true
   }
  ]
 }
