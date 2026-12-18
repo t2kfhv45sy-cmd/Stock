@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T17:25:00+01:00",
+ "aggiornato": "2026-12-18T15:05:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -34,13 +34,6 @@
      "us": "8",
      "prezzo": 799,
      "natale": 599
-    },
-    {
-     "eu": "42",
-     "cond": "9.5/10",
-     "us": "8.5",
-     "prezzo": 799,
-     "natale": 769
     },
     {
      "eu": "43",
@@ -214,6 +207,22 @@
    "mano": false
   },
   {
+   "nome": "Jordan 1 Low OG Travis Scott Canary Yellow",
+   "slug": "jordan-1-low-og-travis-scott-canary-yellow",
+   "img": "bf/canary",
+   "arrivo": "2026-12-16",
+   "mano": true,
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "DS",
+     "us": "9.5",
+     "prezzo": 429,
+     "natale": 389
+    }
+   ]
+  },
+  {
    "nome": "Jordan 1 Low OG Travis Scott Medium Olive",
    "slug": "jordan-1-low-og-travis-scott-medium-olive",
    "taglie": [
@@ -223,13 +232,6 @@
      "us": "8.5",
      "prezzo": 659,
      "natale": 629
-    },
-    {
-     "eu": "42.5",
-     "cond": "PADS",
-     "us": "9",
-     "prezzo": 549,
-     "natale": 519
     },
     {
      "eu": "43",
@@ -270,6 +272,13 @@
    "nome": "Jordan 1 Low OG Travis Scott Phantom",
    "slug": "jordan-1-low-og-travis-scott-phantom",
    "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "9/10",
+     "us": "9",
+     "prezzo": 499,
+     "natale": 429
+    },
     {
      "eu": "43",
      "cond": "VNDS",
@@ -312,46 +321,9 @@
    "mano": true
   },
   {
-   "nome": "Jordan 1 Low OG Travis Scott Shy Pink",
-   "slug": "jordan-1-low-og-travis-scott-shy-pink",
-   "taglie": [
-    {
-     "eu": "42",
-     "cond": "DS",
-     "us": "8.5",
-     "prezzo": 409,
-     "natale": 390
-    },
-    {
-     "eu": "44",
-     "cond": "DS",
-     "us": "10",
-     "prezzo": 409,
-     "natale": 390
-    },
-    {
-     "eu": "46",
-     "cond": "DS",
-     "us": "12",
-     "prezzo": 409,
-     "natale": 390
-    }
-   ],
-   "img": "bf/shy",
-   "arrivo": "2026-10-23",
-   "mano": false
-  },
-  {
    "nome": "Jordan 1 Low OG Travis Scott Tropical Pink",
    "slug": "jordan-1-low-og-travis-scott-tropical-pink",
    "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "DS",
-     "us": "9",
-     "prezzo": 420,
-     "natale": 390
-    },
     {
      "eu": "44.5",
      "cond": "DS",
@@ -389,13 +361,6 @@
    "nome": "Jordan 1 Low OG Travis Scott Velvet Brown",
    "slug": "jordan-1-low-og-travis-scott-velvet-brown",
    "taglie": [
-    {
-     "eu": "43",
-     "cond": "DS",
-     "us": "9.5",
-     "prezzo": 539,
-     "natale": 449
-    },
     {
      "eu": "44",
      "cond": "VNDS",
@@ -735,22 +700,6 @@
    "mano": false
   },
   {
-   "nome": "Nike Air Max 1 Travis Scott Baroque Brown",
-   "slug": "nike-air-max-1-travis-scott-baroque-brown",
-   "taglie": [
-    {
-     "eu": "43",
-     "cond": "9.5/10",
-     "us": "9.5",
-     "prezzo": 309,
-     "natale": 269
-    }
-   ],
-   "img": "bf/baroque",
-   "arrivo": "2026-12-13",
-   "mano": false
-  },
-  {
    "nome": "Jordan 4 Fire Red",
    "slug": "jordan-4-fire-red",
    "taglie": [
@@ -871,22 +820,6 @@
     }
    ],
    "img": "bf/j4-amm-wyws",
-   "arrivo": "2026-12-16",
-   "mano": true
-  },
-  {
-   "nome": "Jordan 3 A Ma Maniére Diffused Blue",
-   "slug": "jordan-3-a-ma-maniere-diffused-blue",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "VNDS",
-     "us": "9",
-     "prezzo": 180,
-     "natale": 130
-    }
-   ],
-   "img": "bf/j3-diffused",
    "arrivo": "2026-12-16",
    "mano": true
   },
