@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T15:05:00+01:00",
+ "aggiornato": "2026-12-19T09:55:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -223,6 +223,22 @@
    ]
   },
   {
+   "nome": "Jordan 1 Low OG Travis Scott Olive",
+   "slug": "jordan-1-low-og-travis-scott-olive",
+   "img": "bf/olive-og",
+   "arrivo": "2026-12-18",
+   "mano": false,
+   "taglie": [
+    {
+     "eu": "43",
+     "cond": "9.5/10",
+     "us": "9.5",
+     "prezzo": 699,
+     "natale": 619
+    }
+   ]
+  },
+  {
    "nome": "Jordan 1 Low OG Travis Scott Medium Olive",
    "slug": "jordan-1-low-og-travis-scott-medium-olive",
    "taglie": [
@@ -272,6 +288,13 @@
    "nome": "Jordan 1 Low OG Travis Scott Phantom",
    "slug": "jordan-1-low-og-travis-scott-phantom",
    "taglie": [
+    {
+     "eu": "42",
+     "cond": "VNDS",
+     "us": "8.5",
+     "prezzo": 599,
+     "natale": 519
+    },
     {
      "eu": "42.5",
      "cond": "9/10",
@@ -420,7 +443,8 @@
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 269
+     "prezzo": 269,
+     "natale": 239
     }
    ],
    "img": "bf/rio",
@@ -618,10 +642,10 @@
     },
     {
      "eu": "45",
-     "cond": "VNDS",
+     "cond": "DS",
      "us": "11",
-     "prezzo": 389,
-     "natale": 345
+     "prezzo": 429,
+     "natale": 379
     }
    ],
    "img": "bf/lobster",
@@ -723,7 +747,7 @@
      "eu": "44",
      "cond": "VNDS",
      "us": "10",
-     "prezzo": 1049,
+     "prezzo": 949,
      "natale": 849
     }
    ],
