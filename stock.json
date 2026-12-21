@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T09:55:00+01:00",
+ "aggiornato": "2026-12-21T14:15:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -218,7 +218,8 @@
      "cond": "DS",
      "us": "9.5",
      "prezzo": 429,
-     "natale": 389
+     "natale": 389,
+     "arrivo": true
     }
    ]
   },
@@ -266,22 +267,6 @@
    ],
    "img": "bf/olive",
    "arrivo": "2026-12-13",
-   "mano": false
-  },
-  {
-   "nome": "Jordan 1 Low OG Travis Scott Mocha",
-   "slug": "jordan-1-low-og-travis-scott-mocha",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "DS",
-     "us": "9",
-     "prezzo": 1799,
-     "natale": 1399
-    }
-   ],
-   "img": "bf/mocha-low",
-   "arrivo": "2026-10-24",
    "mano": false
   },
   {
@@ -386,9 +371,9 @@
    "taglie": [
     {
      "eu": "44",
-     "cond": "VNDS",
+     "cond": "9.5/10",
      "us": "10",
-     "prezzo": 409,
+     "prezzo": 389,
      "natale": 359
     }
    ],
@@ -496,7 +481,6 @@
      "eu": "44",
      "cond": "9.5/10",
      "us": "10",
-     "arrivo": true,
      "prezzo": 299,
      "natale": 229
     }
@@ -778,7 +762,7 @@
      "eu": "44",
      "cond": "9.5/10",
      "us": "10",
-     "prezzo": 827
+     "prezzo": 649
     }
    ],
    "img": "bf/gd-green",
@@ -816,22 +800,6 @@
    "mano": false
   },
   {
-   "nome": "Jordan 4 Nigel Sylvester Brick After Brick",
-   "slug": "jordan-4-nigel-sylvester-brick-after-brick",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "DS",
-     "us": "9",
-     "prezzo": 219,
-     "natale": 179
-    }
-   ],
-   "img": "bf/brick-after",
-   "arrivo": "2026-12-16",
-   "mano": true
-  },
-  {
    "nome": "Jordan 4 A Ma Maniére While You Were Sleeping",
    "slug": "jordan-4-a-ma-maniere-while-you-were-sleeping",
    "taglie": [
@@ -840,7 +808,8 @@
      "cond": "VNDS",
      "us": "9",
      "prezzo": 180,
-     "natale": 150
+     "natale": 150,
+     "arrivo": true
     }
    ],
    "img": "bf/j4-amm-wyws",
@@ -856,26 +825,11 @@
      "cond": "DS",
      "us": "9",
      "prezzo": 120,
-     "natale": 80
+     "natale": 80,
+     "arrivo": true
     }
    ],
    "img": "bf/mind001",
-   "arrivo": "2026-12-16",
-   "mano": true
-  },
-  {
-   "nome": "Nike SB Dunk Low Yuto Horigome Matcha",
-   "slug": "nike-sb-dunk-low-yuto-horigome-matcha",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "VNDS",
-     "us": "9",
-     "prezzo": 130,
-     "natale": 90
-    }
-   ],
-   "img": "bf/yuto-matcha",
    "arrivo": "2026-12-16",
    "mano": true
   },
@@ -888,7 +842,8 @@
      "cond": "VNDS",
      "us": "9",
      "prezzo": 100,
-     "natale": 70
+     "natale": 70,
+     "arrivo": true
     }
    ],
    "img": "bf/af1-amm-wyws",
