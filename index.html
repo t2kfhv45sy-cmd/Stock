@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kicks&amp;Threads · Offerte di Natale</title>
+<title>Kicks&amp;Threads · Sneakers</title>
 <meta name="description" content="Kicks&amp;Threads · sneakers disponibili ora: modelli, taglie, condizioni e prezzi. Foto e pagamento in DM su Instagram.">
-<meta property="og:title" content="Kicks&amp;Threads · Offerte di Natale">
+<meta property="og:title" content="Kicks&amp;Threads · Sneakers">
 <meta property="og:description" content="Sneakers disponibili ora a Torino o con spedizione. Foto e pagamento in DM.">
 <meta property="og:image" content="https://t2kfhv45sy-cmd.github.io/Stock/img/logo-natale.webp">
 <link rel="icon" href="img/logo-natale.webp">
@@ -183,7 +183,7 @@ function menus() {
   const recent = () => M.filter(isNew).sort(byNew);
   const facetList = key => facets(key).map(([v, n]) => li(v, fa(key, v), n)).join("");
   return {
-    nuovo: { main: [["new", "New in"], ["sale", "Offerte di Natale"], ["all", "Stock completo"]],
+    nuovo: { main: [["new", "New in"], ["all", "Stock completo"]],
       pics: s => (s === "sale" ? [...M].sort((a, b) => b.off - a.off) : s === "all" ? [...M].sort((a, b) => (b.lo ?? 0) - (a.lo ?? 0)) : recent()).slice(0, 4) },
     sneakers: { main: [["all", "Vedi tutto", M.length], ["new", "New in ›"], ["mod", "Modello ›"], ["brand", "Brand ›"], ["collabs", "Collab ›"], ["z", "Taglia ›"]],
       sub: s => s === "new" ? recent().slice(0, 5).map(p => li(p.nome, `data-p="${esc(p.slug)}"`)).join("") + li("Tutti i nuovi arrivi", fa("new", 1))
@@ -209,7 +209,7 @@ function drawerHtml() {
   const ul = items => `<ul>${items.join("")}</ul>`;
   const fl = key => ul(facets(key).map(([v, n]) => li(v, fa(key, v), n)));
   return `<div class="k-drawer" role="dialog" aria-label="Menu"><div class="top"><b>Menu</b><button class="chip" data-close>Chiudi</button></div>
-    ${det("Nuovo", ul([li("New in", fa("new", 1)), li("Offerte di Natale", "data-sale"), li("Stock completo", 'data-cat="sneakers"')]))}
+    ${det("Nuovo", ul([li("New in", fa("new", 1)), li("Stock completo", 'data-cat="sneakers"')]))}
     ${det("Sneakers", ul([li("Vedi tutto", 'data-cat="sneakers"')]) + det("Modello", fl("mod")) + det("Brand", fl("brand")) + det("Collab", fl("collabs")) + det("Taglia", ul(sizes().map(z => li("EU " + z, fa("z", z))))))}
     ${det("Borse", ul([li("Vedi tutto", "data-wip"), li("New in", "data-wip"), li("Modello", "data-wip")]) + det("Brand", ul(BAG_BRANDS.map(b => li(b, "data-wip")))) + ul([li("Collab", "data-wip")]))}
     ${det("Regali", ul(BANDS.map(b => li(b[1], `data-band="${b[0]}"`))))}
@@ -251,7 +251,7 @@ function kith() {
   if (V.p === "cat" || V.cat) return head + listPlain(card) + foot();
   const shoes = ["high-mocha", "olive", "lobster"].map(n => `<div style="background-image:url(img/cut/${n}.webp)"></div>`).join("");
   const cover = `<section class="k-cover${PHOTOS.hero ? " photo" : " snow"}"${PHOTOS.hero ? ` style="background-image:url(${PHOTOS.hero})"` : ""}>${PHOTOS.hero ? "" : `<div class="ph-shoes" aria-hidden="true">${shoes}</div>`}
-    <div><h1>Offerte di Natale</h1><p>Dal 13 al 20 dicembre, prezzi di Natale sulle paia in mano e in conto.</p><button class="btn red" data-sale>Scopri le offerte</button></div></section>`;
+    <div><h1>Stock completo</h1><p>Paia in mano e in conto vendita. Meet a Torino o spedizione in tutta Italia.</p><button class="btn red" data-cat="sneakers">Scopri lo stock</button></div></section>`;
   const tile = (k, title, cta, attrs, shoe) => `<button aria-label="${esc(title || ({ travis: "Travis Scott" }[k] || ""))} — ${cta}" class="k-tile${PHOTOS[k] ? "" : " snow"}" ${attrs}${PHOTOS[k] ? ` style="background-image:url(${PHOTOS[k]})"` : ""}>${PHOTOS[k] ? "" : `<div class="ph-shoe" style="background-image:url(img/cut/${shoe}.webp)"></div>`}<div>${title ? `<h3>${title}</h3>` : ""}<span>${cta}</span></div></button>`;
   const duo = `<div class="wrap k-duo">${tile("travis", "", "Shop now", 'data-f="collabs" data-v="Travis Scott"', "revmocha")}${tile("regali", "Guida regali", "Scegli per budget", 'data-band=""', "chicago")}</div>`;
   const blocks = ["Travis Scott", "Jordan 1 High", "SB Dunk", "Jordan 3"].map(l => { const L = M.filter(p => p.line === l); return L.length ? `<section class="k-block wrap"><div class="hd"><h2>${esc(l)}</h2><button class="btn ghost" data-line="${esc(l)}">Shop now</button></div>${rail(L)}</section>` : ""; }).join("");
@@ -264,7 +264,7 @@ function listPlain(card) {
   if (F.gift) return giftPage();
   const L = list(), title = F.line || F.mod || F.brand || F.collabs || (F.new ? "New in" : F.mano === "mano" ? "Pronta consegna" : F.mano === "conto" ? "In conto vendita" : F.sale ? "Offerte di Natale" : F.band ? BANDS.find(b => b[0] === F.band)[1] : F.z ? "Taglia EU " + F.z : "Sneakers");
   return `<main class="wrap" style="padding-top:26px"><h1 style="font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;margin:0 0 4px">${esc(title)}</h1><p style="color:var(--mut);margin:0 0 14px">${L.length} modelli</p>
-    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px"><button class="chip" data-fl="" aria-pressed="${!F.line}">Tutte</button>${lines().map(l => `<button class="chip" data-fl="${esc(l)}" aria-pressed="${F.line === l}">${esc(l)}</button>`).join("")}<button class="chip" data-fs aria-pressed="${F.sale}">Prezzi di Natale</button></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px"><button class="chip" data-fl="" aria-pressed="${!F.line}">Tutte</button>${lines().map(l => `<button class="chip" data-fl="${esc(l)}" aria-pressed="${F.line === l}">${esc(l)}</button>`).join("")}</div>
     <div class="k-grid">${L.map(card).join("") || '<p class="empty">Nessun paio con questi filtri.</p>'}</div></main>`;
 }
 
