@@ -105,7 +105,8 @@ main{min-height:60vh}footer{margin-top:64px;padding:40px 0 56px;border-top:1px s
 .pdp .sz button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.pdp .sz .sale small.p{color:var(--red-t);font-weight:700}
 .pdp .msg{background:var(--sunk);border-radius:6px;padding:12px 14px;font-size:14px;margin:12px 0}
 .pdp .acts{display:flex;gap:10px;flex-wrap:wrap}.pdp ul{padding-left:18px;color:var(--mut);font-size:14px}
-@media (max-width:760px){.pdp{grid-template-columns:minmax(0,1fr)}}
+.pdp .back{display:none}
+@media (max-width:760px){.pdp{grid-template-columns:minmax(0,1fr)}.pdp .back{all:unset;display:inline-flex;align-items:center;min-height:44px;margin:-12px 0 -14px;font-weight:600;cursor:pointer;justify-self:start}.pdp .back:focus-visible{outline:2px solid var(--ink);outline-offset:2px}}
 .empty{padding:60px 20px;text-align:center;color:var(--mut)}
 .toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:8px;font-weight:600;z-index:99}
 </style>
@@ -119,7 +120,7 @@ const LINES = [[/travis/i, "Travis Scott"], [/jordan 1 (retro )?high/i, "Jordan 
 const lineOf = n => (LINES.find(([r]) => r.test(n)) || [0, "Altro"])[1];
 const CATS = [["sneakers", "Sneakers"], ["borse", "Borse"], ["accessori", "Accessori"]]; // shortcut: borse e accessori vuote finché non arriva il primo articolo
 const BANDS = [["u250", "Sotto i 250€", 0, 250], ["250", "Da 250 a 400€", 250, 400], ["400", "Da 400 a 700€", 400, 700], ["700", "Oltre 700€", 700, 1e9]];
-let V = { p: "home" }, M = [], F = { line: "", z: "", band: "", sale: false, q: "", sort: "rec", mod: "", brand: "", collabs: "", new: false, mano: "" }, sel = 0;
+let V = { p: "home" }, M = [], F = { line: "", z: "", band: "", sale: false, q: "", sort: "rec", mod: "", brand: "", collabs: "", new: false, mano: "" }, sel = 0, prev = null; // prev: vista da cui si è aperto il prodotto, per il tasto Indietro
 
 // 21/12: sconti di Natale finiti, prezzi pieni. Il tema natalizio resta fino al 6/1; i prezzi "natale" in stock.json vengono ignorati
 const pr = t => t.prezzo ?? null, sale = () => false;
@@ -148,7 +149,7 @@ function pdp() {
   const p = M.find(x => x.slug === V.slug); if (!p) return go({ p: "home" });
   const t = p.taglie[sel], v = pr(t);
   const msg = `Ciao! Mi interessano le ${p.nome} in taglia ${t.eu} EU${t.us ? " / " + t.us + " US" : ""}, condizione ${t.cond}${v != null ? ", a " + eu(v) : ""}. Sono ancora disponibili? Mi mandi qualche foto reale?`;
-  return `<div class="wrap pdp"><div class="gal"><div class="ph" style="${img(p)}" role="img" aria-label="${esc(p.nome)}"></div></div>
+  return `<div class="wrap pdp"><button class="back" data-back>← Indietro</button><div class="gal"><div class="ph" style="${img(p)}" role="img" aria-label="${esc(p.nome)}"></div></div>
     <div><div class="crumb"><button data-go="home">Home</button> / <button data-line="${esc(p.line)}">${esc(p.line)}</button></div>
       <h1>${esc(p.nome)}</h1>${v == null ? '<span class="pz"><b>Prezzo in DM</b></span>' : `<span class="pz${sale(t) ? " sale" : ""}">${sale(t) ? `<s>${eu(t.prezzo)}</s>` : ""}<b>${eu(v)}</b></span>`}
       ${sale(t) ? `<span class="badge">Prezzo di Natale</span>` : ""}
@@ -329,7 +330,8 @@ document.addEventListener("click", e => {
   if (d.szQ != null) { V.z = V.z === d.szQ ? "" : d.szQ; t.parentElement.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.szQ === V.z)); $("#res").innerHTML = searchResults(); return; }
   if (d.arr) { const row = t.parentElement.querySelector(".k-row"); row.scrollBy({ left: +d.arr * row.clientWidth * .8, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); return; }
   menu = ""; drawer = false;
-  if (d.p != null) { const m = M.find(x => x.slug === d.p), i = F.sale && m?.saleBest ? m.taglie.indexOf(m.saleBest) : 0; go({ p: "pdp", slug: d.p }); if (i) { sel = i; draw(); } return; }
+  if ("back" in d) { const b = prev || { V: { p: "home" }, F, y: 0 }; prev = null; F = b.F; go(b.V); return scrollTo(0, b.y); }
+  if (d.p != null) { if (V.p !== "pdp") prev = { V, F: { ...F }, y: scrollY }; const m = M.find(x => x.slug === d.p), i = F.sale && m?.saleBest ? m.taglie.indexOf(m.saleBest) : 0; go({ p: "pdp", slug: d.p }); if (i) { sel = i; draw(); } return; }
   if (d.go) { clearF(); return go({ p: d.go }); }
   if (d.f) { clearF(); if (d.f === "new") F.new = true; else if (d.f === "mano") F.mano = "mano"; else if (d.f === "conto") F.mano = "conto"; else F[d.f] = d.v; return go({ p: "cat" }); }
   if (d.cat) { clearF(); return go({ p: "cat", cat: d.cat }); }
