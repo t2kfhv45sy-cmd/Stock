@@ -121,7 +121,8 @@ const CATS = [["sneakers", "Sneakers"], ["borse", "Borse"], ["accessori", "Acces
 const BANDS = [["u250", "Sotto i 250€", 0, 250], ["250", "Da 250 a 400€", 250, 400], ["400", "Da 400 a 700€", 400, 700], ["700", "Oltre 700€", 700, 1e9]];
 let V = { p: "home" }, M = [], F = { line: "", z: "", band: "", sale: false, q: "", sort: "rec", mod: "", brand: "", collabs: "", new: false, mano: "" }, sel = 0;
 
-const pr = t => t.natale ?? t.prezzo ?? null, sale = t => t.natale != null && t.prezzo != null && t.natale < t.prezzo;
+// 21/12: sconti di Natale finiti, prezzi pieni. Il tema natalizio resta fino al 6/1; i prezzi "natale" in stock.json vengono ignorati
+const pr = t => t.prezzo ?? null, sale = () => false;
 function model(p) {
   const T = p.taglie.filter(t => pr(t) != null), v = T.map(pr), lo = v.length ? Math.min(...v) : null, best = T.find(t => pr(t) === lo);
   const off = Math.max(0, ...p.taglie.filter(sale).map(t => Math.round((1 - t.natale / t.prezzo) * 100)));
