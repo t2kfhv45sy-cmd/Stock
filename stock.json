@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T14:15:00+01:00",
+ "aggiornato": "2026-12-21T17:30:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -9,15 +9,13 @@
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 259,
-     "natale": 229
+     "prezzo": 249
     },
     {
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 269,
-     "natale": 239
+     "prezzo": 249
     }
    ],
    "img": "bf/chicago",
@@ -32,19 +30,17 @@
      "eu": "41",
      "cond": "VNDS",
      "us": "8",
-     "prezzo": 799,
-     "natale": 599
+     "prezzo": 799
     },
     {
      "eu": "43",
      "cond": "VNDS",
      "us": "9.5",
-     "prezzo": 799,
-     "natale": 719
+     "prezzo": 799
     }
    ],
    "img": "bf/high-mocha",
-   "arrivo": "2026-11-25",
+   "arrivo": "2026-12-14",
    "mano": false
   },
   {
@@ -71,15 +67,13 @@
      "eu": "42.5",
      "cond": "DS",
      "us": "9",
-     "prezzo": 529,
-     "natale": 499
+     "prezzo": 529
     },
     {
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 529,
-     "natale": 509
+     "prezzo": 529
     }
    ],
    "img": "bf/sportroyale",
@@ -94,8 +88,7 @@
      "eu": "41",
      "cond": "DS",
      "us": "8",
-     "prezzo": 239,
-     "natale": 199
+     "prezzo": 239
     },
     {
      "eu": "41",
@@ -109,29 +102,25 @@
      "eu": "42.5",
      "cond": "DS",
      "us": "9",
-     "prezzo": 239,
-     "natale": 199
+     "prezzo": 239
     },
     {
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 239,
-     "natale": 199
+     "prezzo": 239
     },
     {
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 239,
-     "natale": 199
+     "prezzo": 239
     },
     {
      "eu": "44.5",
      "cond": "DS",
      "us": "10.5",
-     "prezzo": 239,
-     "natale": 209
+     "prezzo": 239
     }
    ],
    "img": "bf/varsity",
@@ -187,7 +176,7 @@
     }
    ],
    "img": "bf/fraglow",
-   "arrivo": "2026-11-27",
+   "arrivo": "2026-12-13",
    "mano": false
   },
   {
@@ -198,8 +187,7 @@
      "eu": "44.5",
      "cond": "9.5/10",
      "us": "10.5",
-     "prezzo": 599,
-     "natale": 519
+     "prezzo": 599
     }
    ],
    "img": "bf/frag2",
@@ -234,8 +222,7 @@
      "eu": "43",
      "cond": "9.5/10",
      "us": "9.5",
-     "prezzo": 699,
-     "natale": 619
+     "prezzo": 699
     }
    ]
   },
@@ -247,22 +234,13 @@
      "eu": "42",
      "cond": "DS",
      "us": "8.5",
-     "prezzo": 659,
-     "natale": 629
-    },
-    {
-     "eu": "43",
-     "cond": "VNDS",
-     "us": "9.5",
-     "prezzo": 499,
-     "natale": 479
+     "prezzo": 659
     },
     {
      "eu": "45.5",
      "cond": "9.5/10",
      "us": "11.5",
-     "prezzo": 569,
-     "natale": 529
+     "prezzo": 569
     }
    ],
    "img": "bf/olive",
@@ -277,22 +255,19 @@
      "eu": "42",
      "cond": "VNDS",
      "us": "8.5",
-     "prezzo": 599,
-     "natale": 519
+     "prezzo": 599
     },
     {
      "eu": "42.5",
      "cond": "9/10",
      "us": "9",
-     "prezzo": 499,
-     "natale": 429
+     "prezzo": 499
     },
     {
      "eu": "43",
      "cond": "VNDS",
      "us": "9.5",
-     "prezzo": 649,
-     "natale": 599
+     "prezzo": 649
     },
     {
      "eu": "44",
@@ -302,7 +277,7 @@
     }
    ],
    "img": "bf/phantom",
-   "arrivo": "2026-11-27",
+   "arrivo": "2026-12-18",
    "mano": false
   },
   {
@@ -315,10 +290,16 @@
      "us": "8",
      "prezzo": 879,
      "natale": 829
+    },
+    {
+     "eu": "42",
+     "cond": "9.5/10",
+     "us": "8.5",
+     "prezzo": 879
     }
    ],
    "img": "bf/revmocha",
-   "arrivo": "2026-11-25",
+   "arrivo": "2026-12-21",
    "mano": true
   },
   {
@@ -329,29 +310,25 @@
      "eu": "44.5",
      "cond": "DS",
      "us": "10.5",
-     "prezzo": 419,
-     "natale": 390
+     "prezzo": 419
     },
     {
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 419,
-     "natale": 390
+     "prezzo": 419
     },
     {
      "eu": "45.5",
      "cond": "DS",
      "us": "11.5",
-     "prezzo": 419,
-     "natale": 390
+     "prezzo": 419
     },
     {
      "eu": "46",
      "cond": "DS",
      "us": "12",
-     "prezzo": 419,
-     "natale": 390
+     "prezzo": 419
     }
    ],
    "img": "bf/tropical",
@@ -366,28 +343,11 @@
      "eu": "44",
      "cond": "9.5/10",
      "us": "10",
-     "prezzo": 389,
-     "natale": 359
+     "prezzo": 389
     }
    ],
    "img": "bf/velvet",
    "arrivo": "2026-12-13",
-   "mano": false
-  },
-  {
-   "nome": "Jordan 3 Fragment",
-   "slug": "jordan-3-fragment",
-   "taglie": [
-    {
-     "eu": "43",
-     "cond": "VNDS",
-     "us": "9.5",
-     "prezzo": 259,
-     "natale": 229
-    }
-   ],
-   "img": "bf/j3frag",
-   "arrivo": "2026-11-25",
    "mano": false
   },
   {
@@ -398,8 +358,7 @@
      "eu": "44",
      "cond": "VNDS",
      "us": "10",
-     "prezzo": 249,
-     "natale": 189
+     "prezzo": 249
     },
     {
      "eu": "45",
@@ -421,8 +380,7 @@
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 269,
-     "natale": 239
+     "prezzo": 269
     }
    ],
    "img": "bf/rio",
@@ -437,29 +395,25 @@
      "eu": "42",
      "cond": "DS",
      "us": "8.5",
-     "prezzo": 199,
-     "natale": 189
+     "prezzo": 199
     },
     {
      "eu": "44",
      "cond": "DS",
      "us": "10",
-     "prezzo": 199,
-     "natale": 189
+     "prezzo": 199
     },
     {
      "eu": "44.5",
      "cond": "DS",
      "us": "10.5",
-     "prezzo": 199,
-     "natale": 179
+     "prezzo": 199
     },
     {
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 199,
-     "natale": 179
+     "prezzo": 199
     }
    ],
    "img": "bf/seoul",
@@ -483,29 +437,6 @@
    "mano": true
   },
   {
-   "nome": "Jumpman Jack Travis Scott Chase B",
-   "slug": "jumpman-jack-travis-scott-chase-b",
-   "taglie": [
-    {
-     "eu": "44",
-     "cond": "DS",
-     "us": "10",
-     "prezzo": 239,
-     "natale": 209
-    },
-    {
-     "eu": "45.5",
-     "cond": "DS",
-     "us": "11.5",
-     "prezzo": 239,
-     "natale": 229
-    }
-   ],
-   "img": "bf/chaseb",
-   "arrivo": "2026-11-25",
-   "mano": false
-  },
-  {
    "nome": "Jumpman Jack Travis Scott Green Spark",
    "slug": "jumpman-jack-travis-scott-green-spark",
    "taglie": [
@@ -513,29 +444,25 @@
      "eu": "42",
      "cond": "DS",
      "us": "8.5",
-     "prezzo": 189,
-     "natale": 165
+     "prezzo": 189
     },
     {
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 189,
-     "natale": 165
+     "prezzo": 189
     },
     {
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 189,
-     "natale": 165
+     "prezzo": 189
     },
     {
      "eu": "45.5",
      "cond": "DS",
      "us": "11.5",
-     "prezzo": 189,
-     "natale": 165
+     "prezzo": 189
     }
    ],
    "img": "bf/greenspark",
@@ -550,12 +477,17 @@
      "eu": "42",
      "cond": "9.5/10",
      "us": "8.5",
-     "prezzo": 369,
-     "natale": 319
+     "prezzo": 329
+    },
+    {
+     "eu": "43",
+     "cond": "VNDS",
+     "us": "9.5",
+     "prezzo": 329
     }
    ],
    "img": "bf/jj-sail",
-   "arrivo": "2026-11-27",
+   "arrivo": "2026-12-13",
    "mano": false
   },
   {
@@ -566,8 +498,7 @@
      "eu": "45.5",
      "cond": "PADS",
      "us": "11.5",
-     "prezzo": 399,
-     "natale": 339
+     "prezzo": 399
     }
    ],
    "img": "bf/cactus",
@@ -582,8 +513,7 @@
      "eu": "42.5",
      "cond": "DS",
      "us": "9",
-     "prezzo": 299,
-     "natale": 285
+     "prezzo": 299
     }
    ],
    "img": "bf/saturn",
@@ -598,12 +528,11 @@
      "eu": "42",
      "cond": "9.5/10",
      "us": "8.5",
-     "prezzo": 499,
-     "natale": 439
+     "prezzo": 499
     }
    ],
    "img": "bf/sw",
-   "arrivo": "2026-11-25",
+   "arrivo": "2026-12-14",
    "mano": false
   },
   {
@@ -614,15 +543,13 @@
      "eu": "43",
      "cond": "9.5/10",
      "us": "9.5",
-     "prezzo": 339,
-     "natale": 289
+     "prezzo": 299
     },
     {
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 429,
-     "natale": 379
+     "prezzo": 399
     }
    ],
    "img": "bf/lobster",
@@ -637,15 +564,13 @@
      "eu": "43",
      "cond": "9.5/10",
      "us": "9.5",
-     "prezzo": 289,
-     "natale": 260
+     "prezzo": 289
     },
     {
      "eu": "44.5",
      "cond": "DS",
      "us": "10.5",
-     "prezzo": 329,
-     "natale": 315
+     "prezzo": 329
     }
    ],
    "img": "bf/parra",
@@ -660,8 +585,7 @@
      "eu": "43",
      "cond": "9.5/10",
      "us": "9.5",
-     "prezzo": 150,
-     "natale": 99
+     "prezzo": 129
     }
    ],
    "img": "bf/sup-black",
@@ -676,8 +600,7 @@
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 349,
-     "natale": 299
+     "prezzo": 349
     }
    ],
    "img": "bf/sup-purple",
@@ -692,8 +615,7 @@
      "eu": "42",
      "cond": "9.5/10",
      "us": "8.5",
-     "prezzo": 519,
-     "natale": 489
+     "prezzo": 519
     }
    ],
    "img": "bf/j4-ow-sail",
@@ -708,8 +630,7 @@
      "eu": "46",
      "cond": "9.5/10",
      "us": "12",
-     "prezzo": 219,
-     "natale": 169
+     "prezzo": 179
     }
    ],
    "img": "bf/firered",
@@ -724,8 +645,7 @@
      "eu": "44",
      "cond": "VNDS",
      "us": "10",
-     "prezzo": 949,
-     "natale": 849
+     "prezzo": 949
     }
    ],
    "img": "bf/sb-travis",
@@ -741,6 +661,12 @@
      "cond": "DS",
      "us": "10",
      "prezzo": 269
+    },
+    {
+     "eu": "44.5",
+     "cond": "VNDS",
+     "us": "10.5",
+     "prezzo": 199
     }
    ],
    "img": "bf/futura",
@@ -842,6 +768,21 @@
    "img": "bf/af1-amm-wyws",
    "arrivo": "2026-12-16",
    "mano": true
+  },
+  {
+   "nome": "Jordan 1 Low OG Travis Scott Mocha",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "9+/10",
+     "us": "8.5",
+     "prezzo": 869
+    }
+   ],
+   "slug": "jordan-1-low-og-travis-scott-mocha",
+   "img": "bf/mocha-low",
+   "arrivo": "2026-12-21",
+   "mano": false
   }
  ]
 }
