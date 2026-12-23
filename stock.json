@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T17:30:00+01:00",
+ "aggiornato": "2026-12-23T14:45:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -578,21 +578,6 @@
    "mano": false
   },
   {
-   "nome": "Nike SB Dunk Low Supreme 94 Black",
-   "slug": "nike-sb-dunk-low-supreme-94-black",
-   "taglie": [
-    {
-     "eu": "43",
-     "cond": "9.5/10",
-     "us": "9.5",
-     "prezzo": 129
-    }
-   ],
-   "img": "bf/sup-black",
-   "arrivo": "2026-10-27",
-   "mano": false
-  },
-  {
    "nome": "Nike SB Dunk Low Supreme 94 Purple",
    "slug": "nike-sb-dunk-low-supreme-94-purple",
    "taglie": [
@@ -732,23 +717,6 @@
     }
    ],
    "img": "bf/j4-amm-wyws",
-   "arrivo": "2026-12-16",
-   "mano": true
-  },
-  {
-   "nome": "Nike Mind 001 Bronze Eclipse",
-   "slug": "nike-mind-001-bronze-eclipse",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "DS",
-     "us": "9",
-     "prezzo": 120,
-     "natale": 80,
-     "arrivo": true
-    }
-   ],
-   "img": "bf/mind001",
    "arrivo": "2026-12-16",
    "mano": true
   },
