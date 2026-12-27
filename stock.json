@@ -1,10 +1,16 @@
 {
- "aggiornato": "2026-12-27T17:15:00+01:00",
+ "aggiornato": "2026-12-27T17:20:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
    "slug": "jordan-1-high-og-chicago-lost-found",
    "taglie": [
+    {
+     "eu": "42",
+     "cond": "PADS",
+     "us": "8.5",
+     "prezzo": 209
+    },
     {
      "eu": "43",
      "cond": "DS",
@@ -19,7 +25,7 @@
     }
    ],
    "img": "bf/chicago",
-   "arrivo": "2026-11-25",
+   "arrivo": "2026-12-27",
    "mano": false
   },
   {
@@ -158,16 +164,28 @@
      "us": "9.5",
      "prezzo": 219,
      "natale": 205
+    },
+    {
+     "eu": "43",
+     "cond": "VNDS",
+     "us": "9.5",
+     "prezzo": 159
     }
    ],
    "img": "bf/nitro",
-   "arrivo": "2026-11-19",
+   "arrivo": "2026-12-27",
    "mano": true
   },
   {
    "nome": "Jordan 1 Low OG Travis Scott Fragment",
    "slug": "jordan-1-low-og-travis-scott-fragment",
    "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "9+/10",
+     "us": "9",
+     "prezzo": 929
+    },
     {
      "eu": "44",
      "cond": "PADS",
@@ -176,7 +194,7 @@
     }
    ],
    "img": "bf/fraglow",
-   "arrivo": "2026-12-13",
+   "arrivo": "2026-12-27",
    "mano": false
   },
   {
@@ -718,7 +736,7 @@
      "eu": "42",
      "cond": "VNDS",
      "us": "8.5",
-     "prezzo": 277
+     "prezzo": 349
     }
    ],
    "mano": false
@@ -733,7 +751,7 @@
      "eu": "42.5",
      "cond": "VNDS",
      "us": "9",
-     "prezzo": 186
+     "prezzo": 189
     }
    ],
    "mano": false
