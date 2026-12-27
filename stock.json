@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T14:45:00+01:00",
+ "aggiornato": "2026-12-27T17:15:00+01:00",
  "paia": [
   {
    "nome": "Jordan 1 High OG Chicago Lost & Found",
@@ -27,20 +27,20 @@
    "slug": "jordan-1-high-og-travis-scott-mocha",
    "taglie": [
     {
-     "eu": "41",
-     "cond": "VNDS",
-     "us": "8",
-     "prezzo": 799
-    },
-    {
      "eu": "43",
      "cond": "VNDS",
      "us": "9.5",
      "prezzo": 799
+    },
+    {
+     "eu": "46",
+     "cond": "9.5/10",
+     "us": "12",
+     "prezzo": 819
     }
    ],
    "img": "bf/high-mocha",
-   "arrivo": "2026-12-14",
+   "arrivo": "2026-12-27",
    "mano": false
   },
   {
@@ -94,9 +94,9 @@
      "eu": "41",
      "cond": "VNDS",
      "us": "8",
-     "arrivo": true,
      "prezzo": 159,
-     "natale": 129
+     "natale": 129,
+     "arrivo": true
     },
     {
      "eu": "42.5",
@@ -180,21 +180,6 @@
    "mano": false
   },
   {
-   "nome": "Jordan 1 Low OG Travis Scott Fragment 2.0",
-   "slug": "jordan-1-low-og-travis-scott-fragment-2-0",
-   "taglie": [
-    {
-     "eu": "44.5",
-     "cond": "9.5/10",
-     "us": "10.5",
-     "prezzo": 599
-    }
-   ],
-   "img": "bf/frag2",
-   "arrivo": "2026-11-25",
-   "mano": false
-  },
-  {
    "nome": "Jordan 1 Low OG Travis Scott Canary Yellow",
    "slug": "jordan-1-low-og-travis-scott-canary-yellow",
    "img": "bf/canary",
@@ -252,6 +237,12 @@
    "slug": "jordan-1-low-og-travis-scott-phantom",
    "taglie": [
     {
+     "eu": "41",
+     "cond": "9.5/10",
+     "us": "8",
+     "prezzo": 671
+    },
+    {
      "eu": "42",
      "cond": "VNDS",
      "us": "8.5",
@@ -277,7 +268,7 @@
     }
    ],
    "img": "bf/phantom",
-   "arrivo": "2026-12-18",
+   "arrivo": "2026-12-27",
    "mano": false
   },
   {
@@ -478,12 +469,6 @@
      "cond": "9.5/10",
      "us": "8.5",
      "prezzo": 329
-    },
-    {
-     "eu": "43",
-     "cond": "VNDS",
-     "us": "9.5",
-     "prezzo": 329
     }
    ],
    "img": "bf/jj-sail",
@@ -544,12 +529,6 @@
      "cond": "9.5/10",
      "us": "9.5",
      "prezzo": 299
-    },
-    {
-     "eu": "45",
-     "cond": "DS",
-     "us": "11",
-     "prezzo": 399
     }
    ],
    "img": "bf/lobster",
@@ -612,14 +591,14 @@
    "slug": "jordan-4-fire-red",
    "taglie": [
     {
-     "eu": "46",
+     "eu": "42",
      "cond": "9.5/10",
-     "us": "12",
-     "prezzo": 179
+     "us": "8.5",
+     "prezzo": 210
     }
    ],
    "img": "bf/firered",
-   "arrivo": "2026-11-25",
+   "arrivo": "2026-12-27",
    "mano": false
   },
   {
@@ -646,12 +625,6 @@
      "cond": "DS",
      "us": "10",
      "prezzo": 269
-    },
-    {
-     "eu": "44.5",
-     "cond": "VNDS",
-     "us": "10.5",
-     "prezzo": 199
     }
    ],
    "img": "bf/futura",
@@ -704,23 +677,6 @@
    "mano": false
   },
   {
-   "nome": "Jordan 4 A Ma Maniére While You Were Sleeping",
-   "slug": "jordan-4-a-ma-maniere-while-you-were-sleeping",
-   "taglie": [
-    {
-     "eu": "42.5",
-     "cond": "VNDS",
-     "us": "9",
-     "prezzo": 180,
-     "natale": 150,
-     "arrivo": true
-    }
-   ],
-   "img": "bf/j4-amm-wyws",
-   "arrivo": "2026-12-16",
-   "mano": true
-  },
-  {
    "nome": "Nike Air Force 1 A Ma Maniére While You Were Sleeping",
    "slug": "nike-air-force-1-a-ma-maniere-while-you-were-sleeping",
    "taglie": [
@@ -728,8 +684,8 @@
      "eu": "42.5",
      "cond": "VNDS",
      "us": "9",
-     "prezzo": 100,
-     "natale": 70,
+     "prezzo": 110,
+     "natale": 79,
      "arrivo": true
     }
    ],
@@ -750,6 +706,36 @@
    "slug": "jordan-1-low-og-travis-scott-mocha",
    "img": "bf/mocha-low",
    "arrivo": "2026-12-21",
+   "mano": false
+  },
+  {
+   "nome": "Adidas Gazelle Sean Wotherspoon",
+   "slug": "adidas-gazelle-sean-wotherspoon",
+   "img": "bf/gazelle-sw",
+   "arrivo": "2026-12-27",
+   "taglie": [
+    {
+     "eu": "42",
+     "cond": "VNDS",
+     "us": "8.5",
+     "prezzo": 277
+    }
+   ],
+   "mano": false
+  },
+  {
+   "nome": "Nike SB Dunk Low Albino & Preto",
+   "slug": "nike-sb-dunk-low-albino-preto",
+   "img": "bf/albino",
+   "arrivo": "2026-12-27",
+   "taglie": [
+    {
+     "eu": "42.5",
+     "cond": "VNDS",
+     "us": "9",
+     "prezzo": 186
+    }
+   ],
    "mano": false
   }
  ]
