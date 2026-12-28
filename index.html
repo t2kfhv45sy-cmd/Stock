@@ -98,7 +98,7 @@ main{min-height:60vh}footer{margin-top:64px;padding:40px 0 56px;border-top:1px s
 <style>
 /* ---------- pagina del modello (uguale nelle quattro direzioni, cambia solo il vestito) ---------- */
 .pdp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-top:24px}
-.pdp .gal .ph{border-radius:8px}.pdp .gal{align-self:start;position:sticky;top:96px}.pdp .real{width:100%;border-radius:8px;margin-top:10px}.pdp .crumb{font-size:13px;color:var(--mut);margin-bottom:10px}.pdp .crumb button{all:unset;cursor:pointer;text-decoration:underline}
+.pdp .gal .ph{border-radius:8px}.pdp .gal{align-self:start;position:sticky;top:96px}.pdp .crumb{font-size:13px;color:var(--mut);margin-bottom:10px}.pdp .crumb button{all:unset;cursor:pointer;text-decoration:underline}
 .pdp h1{font-size:clamp(26px,3.4vw,40px);line-height:1.05;letter-spacing:-.03em;margin:0 0 10px}.pdp .pz{font-size:24px;display:block;margin-bottom:6px}
 .pdp .sz{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px;margin:18px 0}
 .pdp .sz button{border:1.5px solid var(--line);background:var(--card);border-radius:6px;padding:10px 6px;cursor:pointer;text-align:center;line-height:1.25}.pdp .sz button b{display:block;font-size:16px}.pdp .sz button small{font-size:12px;color:var(--mut)}
@@ -144,20 +144,19 @@ function list() {
 const vetrina = '<p class="vetrina">Questo sito è solo una vetrina: non è un sito di vendita e non è possibile effettuare pagamenti dal link. Prezzo, foto e pagamento si concordano in DM su Instagram.</p>';
 const soon = c => `<section class="snow" style="min-height:62vh;display:grid;place-items:center;text-align:center;padding:48px 20px"><div><h1 style="font-size:clamp(40px,7vw,88px);line-height:.95;letter-spacing:-.04em;margin:0 0 14px;color:#fff">Work in progress</h1><p style="max-width:40ch;margin:0 auto 22px;font-size:17px">Questa sezione sta arrivando. Se cerchi un modello preciso scrivimi in DM.</p><a class="btn red" href="https://ig.me/m/kicks_and_threads" target="_blank" rel="noopener">Scrivimi su Instagram</a></div></section>`;
 
-const link = p => location.origin + location.pathname + "#" + p.slug; // link diretto al paio, per stories e canale
 // ---------- pagina del modello ----------
 function pdp() {
   const p = M.find(x => x.slug === V.slug); if (!p) return go({ p: "home" });
   const t = p.taglie[sel], v = pr(t);
-  const msg = `Ciao! Mi interessano le ${p.nome} in taglia ${t.eu} EU${t.us ? " / " + t.us + " US" : ""}, condizione ${t.cond}${v != null ? ", a " + eu(v) : ""}. Sono ancora disponibili?${t.foto ? "" : " Mi mandi qualche foto reale?"} ${link(p)}`;
-  return `<div class="wrap pdp"><button class="back" data-back>‹ Indietro</button><div class="gal">${t.foto ? `<span class="badge">Foto reali del paio</span>${t.foto.map((f, i) => `<img class="real" src="img/reali/${esc(f)}" alt="${esc(p.nome)} EU ${esc(t.eu)}, foto reale ${i + 1}" loading="${i ? "lazy" : "eager"}">`).join("")}` : `<div class="ph" style="${img(p)}" role="img" aria-label="${esc(p.nome)}"></div>`}</div>
+  const msg = `Ciao! Mi interessano le ${p.nome} in taglia ${t.eu} EU${t.us ? " / " + t.us + " US" : ""}, condizione ${t.cond}${v != null ? ", a " + eu(v) : ""}. Sono ancora disponibili? Mi mandi qualche foto reale?`;
+  return `<div class="wrap pdp"><button class="back" data-back>‹ Indietro</button><div class="gal"><div class="ph" style="${img(p)}" role="img" aria-label="${esc(p.nome)}"></div></div>
     <div><div class="crumb"><button data-go="home">Home</button> / <button data-line="${esc(p.line)}">${esc(p.line)}</button></div>
       <h1>${esc(p.nome)}</h1>${v == null ? '<span class="pz"><b>Prezzo in DM</b></span>' : `<span class="pz${sale(t) ? " sale" : ""}">${sale(t) ? `<s>${eu(t.prezzo)}</s>` : ""}<b>${eu(v)}</b></span>`}
       ${sale(t) ? `<span class="badge">Prezzo di Natale</span>` : ""}
       <div class="sz" role="group" aria-label="Taglia">${p.taglie.map((x, i) => `<button data-sz="${i}" aria-pressed="${i === sel}" class="${sale(x) ? "sale" : ""}"><b>${esc(x.eu)}</b><small>${esc(x.cond)}${x.arrivo ? " · in arrivo" : ""}</small>${pr(x) != null ? `<br><small class="p">${eu(pr(x))}</small>` : ""}</button>`).join("")}</div>
       <div class="msg" id="msg">${esc(msg)}</div>
-      <div class="acts"><a class="btn red" data-dm href="https://ig.me/m/kicks_and_threads?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Chiedi questo paio in DM</a><button class="btn ghost" data-share>Condividi</button></div><p class="vetrina">Il messaggio qui sopra si copia da solo: se in chat non lo trovi già scritto, tieni premuto e incolla.</p>
-      <ul>${sale(t) ? "<li>Prezzo di Natale fisso e non trattabile, spedizione esclusa.</li>" : ""}<li>Spedizione in tutta Italia, esclusa dal prezzo, oppure meet a Torino.</li></ul></div></div>`;
+      <div class="acts"><button class="btn red" data-copy>Copia messaggio</button><a class="btn ghost" href="https://ig.me/m/kicks_and_threads" target="_blank" rel="noopener">Scrivimi su Instagram</a></div>
+      <ul>${sale(t) ? "<li>Prezzo di Natale fisso e non trattabile, spedizione esclusa.</li>" : ""}<li>Spedizione lunedì 21 se paghi entro domenica 20, meet a Torino fino al 24 mattina.</li></ul></div></div>`;
 }
 
 // ---------- Kith (scelta il 12/12) ----------
@@ -175,7 +174,7 @@ const enrich = p => Object.assign(p, { mod: (MODS.find(([r]) => r.test(p.nome)) 
 const count = f => M.filter(f).length;
 const facets = key => { const m = new Map(); M.forEach(p => [].concat(p[key]).forEach(v => m.set(v, (m.get(v) || 0) + 1))); const ord = key === "mod" ? v => MODS.findIndex(x => x[1] === v) : () => 0; return [...m].sort((a, b) => ord(a[0]) - ord(b[0]) || b[1] - a[1] || a[0].localeCompare(b[0])); };
 // nelle Offerte di Natale la scheda mostra la taglia scontata, non la più economica
-const card = p => `<button class="k-card" data-p="${esc(p.slug)}"><div class="ph" style="${img(p)}" role="img" aria-label="${esc(p.nome)}"></div><div class="nm">${esc(p.nome)}</div>${p.taglie.some(t => t.foto) ? '<span class="vetrina">Foto reali</span>' : ""}${price(F.sale && p.saleBest ? { ...p, best: p.saleBest, many: p.taglie.filter(sale).length > 1 } : p)}</button>`;
+const card = p => `<button class="k-card" data-p="${esc(p.slug)}"><div class="ph" style="${img(p)}" role="img" aria-label="${esc(p.nome)}"></div><div class="nm">${esc(p.nome)}</div>${price(F.sale && p.saleBest ? { ...p, best: p.saleBest, many: p.taglie.filter(sale).length > 1 } : p)}</button>`;
 const li = (label, attrs, n, cur) => `<li><button ${attrs}${cur ? ' aria-current="true"' : ""}><span>${esc(label)}</span></button></li>`;
 const fa = (k, v) => `data-f="${k}" data-v="${esc(v)}"`;
 
@@ -243,7 +242,7 @@ function searchPage() {
 }
 
 function kith() {
-  const head = `<div class="k-bar"><span class="lg">Meet a Torino o spedizione in tutta Italia · scegli il paio e scrivimi in DM con un tocco</span><span class="sm">Scegli il paio e scrivimi in DM</span></div>
+  const head = `<div class="k-bar"><span class="lg">Meet a Torino o spedizione in tutta Italia · ordina entro domenica 20 per riceverlo prima di Natale</span><span class="sm">Ordina entro domenica 20, arriva prima di Natale</span></div>
     <header class="k-head" id="k-head"><div class="wrap" style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center">
     <div><nav>${[["nuovo", "Nuovo"], ["sneakers", "Sneakers"], ["borse", "Borse"], ["regali", "Regali"]].map(([k, l]) => `<button data-menu="${k}" aria-expanded="${menu === k}">${l}</button>`).join("")}</nav><button class="k-burger" data-burger aria-label="Apri il menu">Menu</button></div>
     <button data-go="home" style="all:unset;cursor:pointer;justify-self:center" aria-label="Torna alla home"><img src="img/logo-natale.webp" alt="Kicks&amp;Threads"></button><div class="ic"><button data-search>Cerca</button><a href="https://ig.me/m/kicks_and_threads" target="_blank" rel="noopener" style="text-decoration:none">DM</a></div></div>${megaMenu()}</header>${drawerHtml()}`;
@@ -278,9 +277,9 @@ function giftPage() {
 
 function foot() {
   return `<footer><div class="wrap" style="display:grid;gap:10px"><b>Buone feste</b>${vetrina}<details class="priv" id="privacy"><summary>Informativa privacy</summary>
-  <h3>Informativa privacy</h3><p>Aggiornata il 28 dicembre 2026.</p>
+  <h3>Informativa privacy</h3><p>Aggiornata il 12 dicembre 2026.</p>
   <ul><li><b>Chi gestisce il sito.</b> Kicks&amp;Threads, Torino. Contatto: Instagram <a href="https://www.instagram.com/kicks_and_threads" target="_blank" rel="noopener">@kicks_and_threads</a>.</li>
-  <li><b>Cosa fa il sito.</b> È solo una vetrina: niente account, niente pagamenti, nessun modulo che invii dati. Il pulsante «Chiedi questo paio in DM» copia un testo e apre la chat di Instagram: lo invii tu. I messaggi su Instagram seguono l'informativa di Instagram (Meta).</li>
+  <li><b>Cosa fa il sito.</b> È solo una vetrina: niente account, niente pagamenti, nessun modulo che invii dati. Il pulsante «Copia messaggio» prepara soltanto un testo da incollare in DM. I messaggi su Instagram seguono l'informativa di Instagram (Meta).</li>
   <li><b>Hosting.</b> Il sito è pubblicato su GitHub Pages (GitHub). Come ogni hosting, GitHub riceve l'indirizzo IP e i dati tecnici del browser di chi apre la pagina, per mostrarla e per sicurezza.</li>
   <li><b>Statistiche.</b> Le visite si contano con Cloudflare Web Analytics, in forma aggregata e senza cookie. Servono solo a sapere quante persone aprono la pagina.</li>
   <li><b>Nel tuo browser.</b> Nessun cookie. Resta solo un'informazione tecnica, salvata dopo una tua azione: il tema chiaro o scuro, se lo cambi. La cancelli cancellando i dati del sito dal browser.</li>
@@ -298,12 +297,9 @@ function syncRails() {
 }
 function draw() {
   app.innerHTML = kith(); syncRails();
-  history.replaceState(null, "", V.p === "pdp" ? "#" + V.slug : location.pathname + location.search);
   const q = $("#q"); if (q && V.focus) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); V.focus = false; }
 }
 addEventListener("resize", syncRails);
-const fromHash = () => { const slug = location.hash.slice(1); if (M.some(p => p.slug === slug)) go({ p: "pdp", slug }); };
-addEventListener("hashchange", fromHash);
 const clearF = () => { F = { line: "", z: "", band: "", sale: false, q: "", sort: F.sort, mod: "", brand: "", collabs: "", new: false, mano: "", gift: false }; };
 const openMenu = (k, s = "") => { if (menu === k && sub === s) return; menu = k; sub = s; const h = $("#k-head"); if (!h) return draw(); const old = $("#k-menu"); old && old.remove(); h.insertAdjacentHTML("beforeend", megaMenu()); h.querySelectorAll("nav>button").forEach(b => b.setAttribute("aria-expanded", b.dataset.menu === menu)); };
 const closeMenu = () => { if (!menu) return; menu = ""; sub = ""; $("#k-menu")?.remove(); document.querySelectorAll("#k-head nav>button").forEach(b => b.setAttribute("aria-expanded", "false")); };
@@ -317,7 +313,6 @@ document.addEventListener("mouseover", e => {
 document.addEventListener("keydown", e => { if (e.key === "Escape") { closeMenu(); if (drawer) { drawer = false; draw(); } } });
 document.addEventListener("input", e => { if (e.target.id === "q") { V.q = e.target.value; $("#res").innerHTML = searchResults(); } });
 document.addEventListener("click", e => {
-  if (e.target.closest("[data-dm]")) return copy($("#msg").textContent, "Messaggio copiato: incollalo in chat");
   const t = e.target.closest("button,input"); if (!t) return;
   const d = t.dataset;
   if (d.menu) { return menu === d.menu ? closeMenu() : openMenu(d.menu); }
@@ -348,12 +343,11 @@ document.addEventListener("click", e => {
   if (d.fb != null) { F.band = d.fb; return draw(); }
   if ("fs" in d) { F.sale = t.type === "checkbox" ? t.checked : !F.sale; return draw(); }
   if (d.sz != null) { sel = +d.sz; return draw(); }
-  if ("share" in d) { const p = M.find(x => x.slug === V.slug); return navigator.share ? navigator.share({ title: p.nome, url: link(p) }).catch(() => {}) : copy(link(p), "Link copiato"); }
+  if ("copy" in d) { const m = $("#msg").textContent; (navigator.clipboard ? navigator.clipboard.writeText(m) : Promise.reject()).then(() => toast("Messaggio copiato"), () => toast("Copia il testo dal riquadro")); }
 });
-const copy = (t, ok) => (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast(ok), () => toast("Copia il testo dal riquadro"));
 function toast(m) { const x = document.createElement("div"); x.className = "toast"; x.textContent = m; document.body.append(x); setTimeout(() => x.remove(), 2200); }
 fetch("stock.json").then(r => r.json()).then(d => { const SALE_ONLY = false; // 14/12: tutto lo stock; true = solo le taglie con prezzo di Natale
-  M = d.paia.map(p => ({ ...p, taglie: p.taglie.filter(t => !SALE_ONLY || (t.natale != null && t.prezzo != null && t.natale < t.prezzo)) })).filter(p => p.taglie.length).map(model).map(enrich); location.hash ? (fromHash(), V.p === "home" && draw()) : draw(); }).catch(() => { app.innerHTML = '<p class="empty">Stock non disponibile.</p>'; });
+  M = d.paia.map(p => ({ ...p, taglie: p.taglie.filter(t => !SALE_ONLY || (t.natale != null && t.prezzo != null && t.natale < t.prezzo)) })).filter(p => p.taglie.length).map(model).map(enrich); draw(); }).catch(() => { app.innerHTML = '<p class="empty">Stock non disponibile.</p>'; });
 }
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "35e983d73639495bb39932077483a879"}'></script><!-- End Cloudflare Web Analytics -->
