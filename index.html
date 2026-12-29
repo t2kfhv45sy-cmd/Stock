@@ -654,7 +654,7 @@ document.addEventListener("click", e => { if (moved) { moved = false; e.preventD
 const copy = (x, ok) => (navigator.clipboard ? navigator.clipboard.writeText(x) : Promise.reject()).then(() => toast(ok), () => toast("Qui non riesco a copiare: seleziona il testo"));
 function toast(m) { const x = document.createElement("div"); x.className = "toast"; x.textContent = m; document.body.append(x); setTimeout(() => x.remove(), 2200); }
 // link diretto a un paio: …/Stock/#slug
-const fromHash = () => { const slug = location.hash.slice(1); if (!history.state?.V && M.some(p => p.slug === slug)) go({ p: "pdp", slug }); };
+const fromHash = () => { const slug = location.hash.slice(1); if (!history.state?.V && M.some(p => p.slug === slug)) { V = { p: "pdp", slug }; sel = 0; draw(); scrollTo(0, 0); } };
 addEventListener("hashchange", fromHash);
 document.documentElement.classList.toggle("late", late());
 fetch("stock.json").then(r => r.json()).then(d => { const SALE_ONLY = false; // 14/12: tutto lo stock; true = solo le taglie con prezzo di Natale
