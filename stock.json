@@ -57,8 +57,7 @@
      "eu": "42.5",
      "cond": "9.5/10",
      "us": "9",
-     "prezzo": 409,
-     "natale": 329
+     "prezzo": 409
     }
    ],
    "img": "bf/blacktoe",
@@ -101,7 +100,6 @@
      "cond": "VNDS",
      "us": "8",
      "prezzo": 159,
-     "natale": 129,
      "arrivo": true
     },
     {
@@ -162,8 +160,7 @@
      "eu": "43",
      "cond": "DS",
      "us": "9.5",
-     "prezzo": 219,
-     "natale": 205
+     "prezzo": 219
     },
     {
      "eu": "43",
@@ -209,7 +206,6 @@
      "cond": "DS",
      "us": "9.5",
      "prezzo": 429,
-     "natale": 389,
      "arrivo": true
     }
    ]
@@ -297,8 +293,7 @@
      "eu": "41",
      "cond": "9.5/10",
      "us": "8",
-     "prezzo": 879,
-     "natale": 829
+     "prezzo": 879
     },
     {
      "eu": "42",
@@ -373,8 +368,7 @@
      "eu": "45",
      "cond": "DS",
      "us": "11",
-     "prezzo": 349,
-     "natale": 319
+     "prezzo": 349
     }
    ],
    "img": "bf/medellin",
@@ -437,8 +431,7 @@
      "eu": "44",
      "cond": "9.5/10",
      "us": "10",
-     "prezzo": 299,
-     "natale": 229
+     "prezzo": 299
     }
    ],
    "img": "bf/unc",
@@ -703,7 +696,6 @@
      "cond": "VNDS",
      "us": "9",
      "prezzo": 110,
-     "natale": 79,
      "arrivo": true
     }
    ],
